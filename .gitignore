@@ -1,0 +1,13 @@
+# SolidCraft backups
+*.bak
+
+# Slicer outputs
+*.gcode
+*.bgcode
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.tmp
