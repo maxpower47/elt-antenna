@@ -1,0 +1,33 @@
+{
+  "model_id": "cmx6irwul009m8e8qjvp0a12l",
+  "title": "3/4\" PVC Boom Radio Mount (Quansheng UV-K1 / Universal HT Belt-Clip Dock)",
+  "category_id": "cmwkumokl002111vl4voxf8eh",
+  "description_file": "README.md",
+  "tags": [
+    "Radio",
+    "Hamradio",
+    "Amatureradio",
+    "Ht",
+    "Mount",
+    "Holder",
+    "Clip",
+    "Quansheng",
+    "UV-K1",
+    "PVC",
+    "Yagi",
+    "ELT",
+    "CAP",
+    "Nosupports",
+    "Petg"
+  ],
+  "files": [
+    "radio_mount.3mf",
+    "radio_mount.step",
+    "radio_mount.sc"
+  ],
+  "images": [
+    "cover_1.png",
+    "cover_2.png",
+    "preview.png"
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "base_profile": "scripts/profiles/bambu_x2d_04_petg.json",
+  "bed_size": [256.0, 256.0],
+  "defaults": {
+    "layer_height": "0.2",
+    "initial_layer_print_height": "0.2",
+    "wall_loops": "4",
+    "top_shell_layers": "5",
+    "bottom_shell_layers": "5",
+    "sparse_infill_density": "30%",
+    "sparse_infill_pattern": "gyroid",
+    "enable_support": "0",
+    "support_type": "tree(auto)",
+    "support_on_build_plate_only": "1",
+    "brim_type": "outer_only",
+    "brim_width": "8",
+    "seam_position": "aligned"
+  },
+  "files": {
+    "parts/radio-mount/radio_mount.3mf": {
+      "title": "3/4\" PVC Boom Radio Mount",
+      "plate_name": "Radio Mount (PETG)",
+      "global": {
+        "sparse_infill_density": "25%",
+        "sparse_infill_pattern": "gyroid",
+        "wall_loops": "4",
+        "enable_support": "0",
+        "brim_type": "auto_brim"
+      }
+    },
+    "parts/driven-hinge-hub/rear_hub.3mf": {
+      "title": "Driven Element Hub - Rear Hub",
+      "plate_name": "Rear Hub (PETG)",
+      "global": {
+        "sparse_infill_density": "30%",
+        "sparse_infill_pattern": "gyroid",
+        "wall_loops": "4",
+        "enable_support": "1",
+        "support_type": "tree(auto)",
+        "support_on_build_plate_only": "1",
+        "brim_type": "outer_only"
+      }
+    },
+    "parts/driven-hinge-hub/front_hinge.3mf": {
+      "title": "Driven Element Hub - Front Hinge",
+      "plate_name": "Front Hinge (PETG)",
+      "global": {
+        "sparse_infill_density": "30%",
+        "sparse_infill_pattern": "gyroid",
+        "wall_loops": "4",
+        "enable_support": "0",
+        "brim_type": "outer_only"
+      }
+    },
+    "parts/driven-hinge-hub/lock_collar.3mf": {
+      "title": "Driven Element Hub - Bayonet Lock Collar",
+      "plate_name": "Bayonet Lock Collar (PETG)",
+      "global": {
+        "sparse_infill_density": "30%",
+        "sparse_infill_pattern": "gyroid",
+        "wall_loops": "4",
+        "enable_support": "0",
+        "brim_type": "outer_only"
+      }
+    },
+    "parts/driven-hinge-hub/feed_cover.3mf": {
+      "title": "Driven Element Hub - Feedpoint & Hairpin Cover",
+      "plate_name": "Feedpoint & Hairpin Cover (PETG)",
+      "global": {
+        "sparse_infill_density": "25%",
+        "sparse_infill_pattern": "gyroid",
+        "wall_loops": "4",
+        "enable_support": "0",
+        "brim_type": "no_brim"
+      }
+    },
+    "parts/driven-hinge-hub/hinge_pin.3mf": {
+      "title": "Driven Element Hub - Hinge Pin",
+      "plate_name": "Hinge Pin (PETG 100%)",
+      "global": {
+        "sparse_infill_density": "100%",
+        "sparse_infill_pattern": "zig-zag",
+        "wall_loops": "10",
+        "enable_support": "0",
+        "brim_type": "no_brim"
+      }
+    },
+    "parts/driven-hinge-hub/driven_hinge_hub_all.3mf": {
+      "title": "Driven Element Folding Hinge Hub (Complete Plate)",
+      "plate_name": "Driven Hinge Hub Plate (PETG)",
+      "global": {
+        "sparse_infill_density": "30%",
+        "sparse_infill_pattern": "gyroid",
+        "wall_loops": "4",
+        "enable_support": "1",
+        "support_type": "tree(auto)",
+        "support_on_build_plate_only": "1",
+        "brim_type": "outer_only"
+      },
+      "objects": {
+        "FrontHinge": {
+          "enable_support": "0"
+        },
+        "LockCollar": {
+          "enable_support": "0"
+        },
+        "FeedCover": {
+          "sparse_infill_density": "25%",
+          "enable_support": "0",
+          "brim_type": "no_brim"
+        },
+        "HingePin": {
+          "sparse_infill_density": "100%",
+          "sparse_infill_pattern": "zig-zag",
+          "wall_loops": "10",
+          "enable_support": "0",
+          "brim_type": "no_brim"
+        }
+      }
+    },
+    "parts/element-hubs/reflector_hub.3mf": {
+      "title": "Reflector Element Hub (Through-Boom)",
+      "plate_name": "Reflector Hub (PETG)",
+      "global": {
+        "sparse_infill_density": "30%",
+        "sparse_infill_pattern": "gyroid",
+        "wall_loops": "4",
+        "enable_support": "1",
+        "support_type": "tree(auto)",
+        "support_on_build_plate_only": "1",
+        "brim_type": "outer_only"
+      }
+    },
+    "parts/element-hubs/director_hub.3mf": {
+      "title": "Director Element Hub (End Cap)",
+      "plate_name": "Director Hub (PETG)",
+      "global": {
+        "sparse_infill_density": "30%",
+        "sparse_infill_pattern": "gyroid",
+        "wall_loops": "4",
+        "enable_support": "1",
+        "support_type": "tree(auto)",
+        "support_on_build_plate_only": "1",
+        "brim_type": "outer_only"
+      }
+    },
+    "parts/element-hubs/element_hubs_all.3mf": {
+      "title": "Reflector & Director Element Hubs (Complete Plate)",
+      "plate_name": "Reflector & Director Hubs (PETG)",
+      "global": {
+        "sparse_infill_density": "30%",
+        "sparse_infill_pattern": "gyroid",
+        "wall_loops": "4",
+        "enable_support": "1",
+        "support_type": "tree(auto)",
+        "support_on_build_plate_only": "1",
+        "brim_type": "outer_only"
+      }
+    },
+    "parts/fold-clip/fold_clip.3mf": {
+      "title": "Folded Boom Retention Clip (90-Degree Rotating)",
+      "plate_name": "Fold Clip (PETG)",
+      "global": {
+        "sparse_infill_density": "30%",
+        "sparse_infill_pattern": "gyroid",
+        "wall_loops": "4",
+        "enable_support": "0",
+        "brim_type": "no_brim"
+      }
+    },
+    "all_parts_plate.3mf": {
+      "title": "ELT Antenna - All Printed Parts Plate",
+      "plate_name": "All ELT Antenna Parts (PETG)",
+      "global": {
+        "sparse_infill_density": "30%",
+        "sparse_infill_pattern": "gyroid",
+        "wall_loops": "4",
+        "enable_support": "1",
+        "support_type": "tree(auto)",
+        "support_on_build_plate_only": "1",
+        "brim_type": "outer_only"
+      },
+      "objects": {
+        "FrontHinge": {
+          "enable_support": "0"
+        },
+        "LockCollar": {
+          "enable_support": "0"
+        },
+        "FeedCover": {
+          "sparse_infill_density": "25%",
+          "enable_support": "0",
+          "brim_type": "no_brim"
+        },
+        "RadioMount": {
+          "sparse_infill_density": "25%",
+          "enable_support": "0"
+        },
+        "FoldClip": {
+          "enable_support": "0",
+          "brim_type": "no_brim"
+        },
+        "HingePin": {
+          "sparse_infill_density": "100%",
+          "sparse_infill_pattern": "zig-zag",
+          "wall_loops": "10",
+          "enable_support": "0",
+          "brim_type": "no_brim"
+        }
+      }
+    }
+  }
+}

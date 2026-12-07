@@ -21,6 +21,36 @@ parts/
 | Part | Description | Status |
 |---|---|---|
 | [radio-mount](parts/radio-mount/) | Tool-free snap-on 3/4" PVC C-clip with captive zip-tie channels and universal flat-on-top HT belt-clip dock (sized for Quansheng UV-K1 and similar HTs) | Ready to print |
+| [driven-hinge-hub](parts/driven-hinge-hub/) | 3/4" PVC-cross-style driven element hub (`0.5"` center divider, blade stowage loops, RG-8X strain relief, molded hairpin match clips & snap-on `FeedCover` shielding solder joints + hairpin) and 100% 3D-printed effortless 185°-folding boom hinge with zero-tilt helical-cam bayonet `LockCollar` & horizontal snap-barb pin | Ready to print |
+| [element-hubs](parts/element-hubs/) | Compact `76 mm` 3/4" PVC reflector (double-socket tee with self-supporting internal pipe stop & top arched-overpass RG-8X coax guide above the blade stowage zone) and director (single-socket end hub with `25 mm` chamfered ground-rest nose bumper) hubs for single-piece 1" tape measure blades with offset unobstructed curved saddle, 5 grip ribs, zip-tie grooves & matching top stowage loops | Ready to print |
+| [fold-clip](parts/fold-clip/) | 1-piece support-free 90°-rotating retention clip that zip-ties loosely to one boom pipe and swings up to snap-capture the folded second pipe (`0.50"–0.57"` gap compliant, captive curved zip-tie tunnel) | Ready to print |
+
+## Print Plates
+
+- **[all_parts_plate.3mf](all_parts_plate.3mf)** — All 9 antenna parts (`RearHub`, `FrontHinge`, `LockCollar`, `FeedCover`, `HingePin`, `RadioMount`, `ReflectorHub`, `DirectorHub`, and `FoldClip`) arranged non-overlapping on one `256 × 256 mm` Bambu Studio X2D PETG plate at `Z = 0` with per-object slicer overrides.
+
+## Boom Assembly & 3/4" PVC Pipe Cut List
+
+Calculated directly from each hub's internal pipe-stop coordinates for **`19.5"` (`495.3 mm`) center-to-center element spacing** (Reflector ↔ Driven = `19.5"`, Driven ↔ Director = `19.5"`), assuming `ReflectorHub` is mounted with its flat `90°` internal pipe-stop side (`+Y`, tapered front blade guide cheek) facing **forward** toward the driven hub:
+
+```text
+  [Handle] === (ReflectorHub) ====== Rear Boom ====== (RearHub | Hinge | FrontHinge) ==== Front Boom ==== (DirectorHub)
+                     | <----------- 19.5" (495.3 mm) ----------> | <------------- 19.5" (495.3 mm) -------------> |
+```
+
+| PVC Pipe Section | Cut Length (mm) | Cut Length (in) | Exact Socket Seating (Each End) | Exposed PVC |
+|---|---|---|---|---|
+| **Rear Boom** (`ReflectorHub` → `RearHub`) | **`553.8 mm`** | **`21 13/16"`** (`21.80"`) | `43.5 mm` (`1.71"`) into `ReflectorHub` front flat stop + `106.5 mm` (`4.19"`) through `RearHub` (`60.5 mm` past driven CL) | `403.8 mm` (`15 7/8"`) |
+| **Front Boom** (`FrontHinge` → `DirectorHub`) | **`427.8 mm`** | **`16 13/16"`** (`16.84"`) | `64.0 mm` (`2.52"`) into `FrontHinge` stop (`77.5 mm` ahead of driven CL) + `55.5 mm` (`2.19"`) into `DirectorHub` (`10.0 mm` past director CL) | `308.3 mm` (`12 1/8"`) |
+| **Rear Handle** (behind `ReflectorHub`) | **`254–305 mm`** | **`10"–12"`** *(preference)* | `38.2 mm` (`1.50"`) into `ReflectorHub` rear `45°` internal cone stop | `~8.5"–10.5"` |
+
+### Notes & Custom Spacing Formulas
+- **Total 3/4" Sch 40 PVC needed:** `~49"–51"` (`~1.25–1.30 m`) — cuts easily from one standard 5 ft or 10 ft stick.
+- **If `ReflectorHub` is flipped 180°** (coax guide facing rearward toward the handle): the rear boom seats against the `45°` cone stop instead of the flat stop (`3.8 mm` earlier), so cut the **Rear Boom** to **`550.0 mm` (`21 5/8"`)**.
+- **For any other center-to-center element spacing $S$ (in mm):**
+  - $\text{Rear Boom} = S + 58.5\text{ mm}$ (`S + 2.304"`) *(standard orientation; or $S + 54.7\text{ mm}$ if `ReflectorHub` is flipped)*
+  - $\text{Front Boom} = S - 67.5\text{ mm}$ (`S - 2.657"`)
+- **Assembled & folded lengths (at `19.5"` spacing):** `42 3/8"` (`1076 mm`) from director protective nose tip (`41 mm` / `1.6"` past director CL) to reflector rear collet (plus handle); when folded 180° up at the hinge, the `18.4"` (`467 mm`) front boom tucks cleanly inside the `24.0"` (`609 mm`) rear boom.
 
 ## General Printing Notes
 
