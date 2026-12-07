@@ -8,7 +8,7 @@ Snaps onto the rear boom pipe with a **captive zip-tie tunnel & recessed groove*
 
 ## Included Files
 
-- `fold_clip.3mf` — Print-ready Bambu Studio X2D PETG `.3mf` (`35.6 × 72.5 × 24.0 mm`, pre-oriented flat at `Z = 0`, 100% support-free)
+- `fold_clip.3mf` — Print-ready Bambu Studio X2D PETG `.3mf` (`35.6 × 70.1 × 24.0 mm`, pre-oriented flat at `Z = 0`, 100% support-free)
 - `fold_clip.sc` — Parametric SolidCraft source design (3 sketches at 0 DOF, 9 features with 0 warnings/errors)
 - `fold_clip.step` — STEP CAD exchange file
 

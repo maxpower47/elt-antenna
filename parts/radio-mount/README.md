@@ -34,8 +34,8 @@ Universal flat-on-top handheld radio mount for a horizontal **3/4" Schedule 40 P
 | `ziptie_d` | `1.6 mm` | 1.0–2.2 mm | Outer zip-tie groove depth |
 | `ziptie_slot_h` | `2.4 mm` | 1.8–3.2 mm | Radial height of zip-tie pass-through tunnel |
 
-## Print Settings
+## Print Settings (Baked into `.3mf` for Bambu Lab X2D 0.4 mm PETG)
 
 - **Orientation:** Standing on its flat end face (`Z = 0` to `56.0 mm`, already oriented in `radio_mount.3mf`) so continuous perimeters wrap around the C-clip arms.
 - **Supports:** None required (45° chamfered zip-tie grooves, straight bridge across clip tunnel).
-- **Recommended:** PETG or ASA, `0.2 mm` layer height, `4` walls/perimeters, `25%` gyroid infill.
+- **Settings:** **PETG** (or ASA), `0.20 mm` layer height, `4` wall loops, `5` top/bottom shells, `25%` gyroid infill, auto brim.

@@ -18,6 +18,12 @@ parts/
 
 ## Parts
 
+| [Driven Element Hub & Hinge v3](parts/driven-hinge-hub/) | [Reflector & Director Hubs](parts/element-hubs/) |
+| :---: | :---: |
+| [![Driven Element Hub & Hinge v3](parts/driven-hinge-hub/cover_1.png)](parts/driven-hinge-hub/) | [![Reflector & Director Hubs](parts/element-hubs/cover_1.png)](parts/element-hubs/) |
+| **[Folded Boom Retention Clip](parts/fold-clip/)** | **[3/4" PVC Boom Radio Mount](parts/radio-mount/)** |
+| [![Folded Boom Retention Clip](parts/fold-clip/cover_1.png)](parts/fold-clip/) | [![3/4" PVC Boom Radio Mount](parts/radio-mount/cover_1.png)](parts/radio-mount/) |
+
 | Part | Description | Status |
 |---|---|---|
 | [radio-mount](parts/radio-mount/) | Tool-free snap-on 3/4" PVC C-clip with captive zip-tie channels and universal flat-on-top HT belt-clip dock (sized for Quansheng UV-K1 and similar HTs) | Ready to print |
@@ -54,5 +60,6 @@ Calculated directly from each hub's internal pipe-stop coordinates for **`19.5"`
 
 ## General Printing Notes
 
-- **Material:** PETG or ASA recommended for outdoor field durability and clip spring retention (PLA also works for indoor/test prints).
-- **Pre-oriented 3MFs:** Every `.3mf` is exported with SolidCraft's print face laid flat at `Z = 0` for optimal layer-line strength and support-free printing.
+- **Material:** Plain **PETG** or **ASA** is recommended for outdoor field durability, RF transparency at `121.5 MHz`, and springy C-clip/snap-fit retention.
+- **Using PETG-CF:** Carbon-fiber PETG works great for **`LockCollar`** (and optionally `FrontHinge`, `ReflectorHub`, and `DirectorHub`), but avoid it on **`RearHub` & `FeedCover`** (chopped carbon fibers are a lossy dielectric at VHF and can detune the `0.5"` feedpoint/hairpin match) and on flexing snap parts (**`HingePin`, `FoldClip`, `RadioMount`**).
+- **Pre-oriented & baked `.3mf` files:** Every `.3mf` is pre-oriented on its flat print face at `Z = 0` and pre-baked with Bambu Lab X2D `0.4 mm` PETG slicer settings (layer height, walls, infill, supports, and per-object overrides).
