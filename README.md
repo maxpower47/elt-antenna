@@ -18,22 +18,24 @@ parts/
 
 ## Parts
 
-| [Driven Element Hub & Hinge v3](parts/driven-hinge-hub/) | [Reflector & Director Hubs](parts/element-hubs/) |
-| :---: | :---: |
-| [![Driven Element Hub & Hinge v3](parts/driven-hinge-hub/cover_1.png)](parts/driven-hinge-hub/) | [![Reflector & Director Hubs](parts/element-hubs/cover_1.png)](parts/element-hubs/) |
-| **[Folded Boom Retention Clip](parts/fold-clip/)** | **[3/4" PVC Boom Radio Mount](parts/radio-mount/)** |
-| [![Folded Boom Retention Clip](parts/fold-clip/cover_1.png)](parts/fold-clip/) | [![3/4" PVC Boom Radio Mount](parts/radio-mount/cover_1.png)](parts/radio-mount/) |
+| [Driven Element Hub & Hinge v3](parts/driven-hinge-hub/) | [Reflector & Director Hubs](parts/element-hubs/) | [Folding 45° DF Handle](parts/folding-handle/) |
+| :---: | :---: | :---: |
+| [![Driven Element Hub & Hinge v3](parts/driven-hinge-hub/cover_1.png)](parts/driven-hinge-hub/) | [![Reflector & Director Hubs](parts/element-hubs/cover_1.png)](parts/element-hubs/) | [![Folding 45° DF Handle](parts/folding-handle/cover_1.png)](parts/folding-handle/) |
+| **[Folded Boom Retention Clip](parts/fold-clip/)** | **[3/4" PVC Boom Radio Mount](parts/radio-mount/)** | |
+| [![Folded Boom Retention Clip](parts/fold-clip/cover_1.png)](parts/fold-clip/) | [![3/4" PVC Boom Radio Mount](parts/radio-mount/cover_1.png)](parts/radio-mount/) | |
 
 | Part | Description | Status |
 |---|---|---|
-| [radio-mount](parts/radio-mount/) | Tool-free snap-on 3/4" PVC C-clip with captive zip-tie channels and universal flat-on-top HT belt-clip dock (sized for Quansheng UV-K1 and similar HTs) | Ready to print |
+| [radio-mount](parts/radio-mount/) | Standalone tool-free snap-on 3/4" PVC C-clip with captive zip-tie channels and universal flat-on-top HT belt-clip dock (optional if using `folding-handle`) | Ready to print |
 | [driven-hinge-hub](parts/driven-hinge-hub/) | 3/4" PVC-cross-style driven element hub (`0.5"` center divider, blade stowage loops, RG-8X strain relief, molded hairpin match clips & snap-on `FeedCover` shielding solder joints + hairpin) and 100% 3D-printed effortless 185°-folding boom hinge with zero-tilt helical-cam bayonet `LockCollar` & horizontal snap-barb pin | Ready to print |
 | [element-hubs](parts/element-hubs/) | Compact `76 mm` 3/4" PVC reflector (double-socket tee with self-supporting internal pipe stop & top arched-overpass RG-8X coax guide above the blade stowage zone) and director (single-socket end hub with `25 mm` chamfered ground-rest nose bumper) hubs for single-piece 1" tape measure blades with offset unobstructed curved saddle, 5 grip ribs, zip-tie grooves & matching top stowage loops | Ready to print |
 | [fold-clip](parts/fold-clip/) | 1-piece support-free 90°-rotating retention clip that zip-ties loosely to one boom pipe and swings up to snap-capture the folded second pipe (`0.50"–0.57"` gap compliant, captive curved zip-tie tunnel) | Ready to print |
+| [folding-handle](parts/folding-handle/) | 100% support-free folding 45° ergonomic DF handle with integrated flat Quansheng UV-K1 radio dock, 4-finger PVC collet, flared flat chamfered pommel, and captive sliding deadbolt locking both deployed (`45°`) and folded flat (`0°`) under the rear pipe | Ready to print |
 
 ## Print Plates
 
-- **[all_parts_plate.3mf](all_parts_plate.3mf)** — All 9 antenna parts (`RearHub`, `FrontHinge`, `LockCollar`, `FeedCover`, `HingePin`, `RadioMount`, `ReflectorHub`, `DirectorHub`, and `FoldClip`) arranged non-overlapping on one `256 × 256 mm` Bambu Studio X2D PETG plate at `Z = 0` with per-object slicer overrides.
+- **[all_parts_plate.3mf](all_parts_plate.3mf)** — Core 9 antenna parts (`RearHub`, `FrontHinge`, `LockCollar`, `FeedCover`, `HingePin`, `RadioMount`, `ReflectorHub`, `DirectorHub`, and `FoldClip`) arranged non-overlapping on one `256 × 256 mm` Bambu Studio X2D PETG plate at `Z = 0` with per-object slicer overrides.
+- **[parts/folding-handle/folding_handle_all.3mf](parts/folding-handle/folding_handle_all.3mf)** — All 4 `folding-handle` parts (`HandleBase`, `HandleGrip`, `GripLatch`, `PivotPin`) arranged on one **100% support-free** Bambu Studio X2D PETG plate at `Z = 0`.
 
 ## Boom Assembly & 3/4" PVC Pipe Cut List
 

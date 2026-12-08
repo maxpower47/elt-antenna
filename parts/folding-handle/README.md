@@ -1,0 +1,56 @@
+# Folding 45° DF Handle & Integrated Radio Dock (100% 3D-Printed)
+
+Ergonomic, 100% support-free, tool-free **folding 45° direction-finding handle** with an integrated flat (`0°`) **Quansheng UV-K1** belt-clip radio dock for a **3/4" Schedule 40 PVC** rear boom pipe (`26.67 mm` / `1.050"` OD).
+
+Replaces a hardware-store 45° PVC elbow, 6" PVC stub, and separate `RadioMount` with one cohesive assembly that clamps onto the rear end of your `~8"` rear PVC pipe via a matching **4-finger flexible zip-tie collet**, locks rock-solid at **`45°`** for tracking (and folds **`135°` flat forward underneath the 8" PVC pipe** and locks stowed for slim transport in a pack or bag).
+
+![Folding DF Handle & Radio Dock 4-View Preview](preview.png)
+
+## Included Parts (4 Bodies — All 100% Support-Free)
+
+| Body | 3MF File | Print Size (X × Y × Z) | Qty | Purpose |
+|---|---|---|---|---|
+| `HandleBase` | `handle_base.3mf` | `39.0 × 85.5 × 88.5 mm` | 1 | 3/4" PVC rear socket (`62 mm` insertion depth, matching `28 mm` 4-finger flexible collet with breakaway print tie-bridges, 2 zip-tie grooves & 8 internal grip teeth), **integrated flat (`0°`) Quansheng UV-K1 belt-clip dock** (`30 × 12 mm` tunnel, `24 × 4 mm` bridge bar, open front & rear bays), and an `18 mm`-wide solid `PivotLug` with dual `2°`-tapered radial deadbolt locking notches (`45°` deployed & `0°` folded) + `45°` self-supporting rear stop wall |
+| `HandleGrip` | `handle_grip.3mf` | `38.5 × 40.2 × 156.5 mm` | 1 | Sculpted 6-section elliptical palm-swell grip (`140 mm` / `5.5"` pivot-to-base) with gentle ergonomic front finger grooves, **flared flat chamfered pommel base** (glove-friendly and rests cleanly), twin `7.2 mm` outer clevis cheeks, internal captive deadbolt T-slot, rear thumb-slide window, and dual `45°` LOCKED/UNLOCKED click-detent V-notches |
+| `GripLatch` | `grip_latch.3mf` | `17.8 × 28.8 × 32.2 mm` | 1 | Permanently captive `100%`-infill sliding deadbolt (`17.8 × 7.0 mm` double-shear tapered locking nose) with a ridged rear thumb slider (right under your thumb at the top of the grip, and fully exposed on the outside when folded) plus an integrated free-tip cantilever click-detent spring tongue |
+| `PivotPin` | `pivot_pin.3mf` | `43.0 × 13.0 × 9.7 mm` | 1 | Horizontal flat-backed `Ø8.0 mm` shear pin (`100%` `zig-zag` + `10` walls) with flanged head and stiffened (`1.7 mm` slot) bullet-nose conical split snap-barb |
+
+Also included:
+- `folding_handle.sc` — Complete parametric SolidCraft source design (all 4 bodies, 0 DOF on all sketches, 78 features with 0 warnings/errors)
+- `folding_handle_all.3mf` — All 4 bodies arranged on one **100% support-free** Bambu Studio X2D PETG plate at `Z = 0` (`GripLatch` & `PivotPin` automatically overridden to `100%` `zig-zag`)
+- `folding_handle.step` — STEP CAD exchange file
+
+## Assembly & Field Operation
+
+1. **Install Captive `GripLatch` (One-Time Assembly):** Drop `GripLatch` straight down into `HandleGrip`'s internal T-slot from the open top clevis throat until its ridged thumb pad seats cleanly in the rear window and clicks into the LOCKED detent.
+2. **Join the Hinge:** Slide `GripLatch` down `8 mm` to the UNLOCKED click detent, straddle `HandleGrip`'s twin clevis cheeks over `HandleBase`'s `PivotLug`, pinch `PivotPin`'s split bullet-nose prongs, and push straight through until the conical barbs snap open on the far side. Once pinned, `PivotLug` permanently traps `GripLatch` inside `HandleGrip`.
+3. **Mount onto Your Rear 3/4" PVC Pipe:**
+   - **Snip the breakaway print tie-bridges** across `HandleBase`'s 4 collet slits with flush cutters.
+   - Push the rear end of your `~8"` 3/4" Sch 40 PVC handle pipe all the way into `HandleBase` (`62 mm` / `2 7/16"` deep to the internal stop) and cinch two standard `4.8 mm` (50 lb) zip ties into the collet grooves (position zip-tie heads on the sides or top so the folded grip clears cleanly underneath).
+4. **Deploy & Fold Flat:**
+   - **Deploy (`45°`):** Thumb-slide `GripLatch` down `8 mm`, swing `HandleGrip` back to the `45°` stop, and slide `GripLatch` firmly up into the tapered `45°` deadbolt notch until it clicks solid.
+   - **Fold Flat (`0°`):** Slide `GripLatch` down `8 mm`, swing `HandleGrip` `135°` forward until it tucks parallel underneath the `8"` PVC pipe (`+1.7 mm` clear of `HandleBase` barrel, `+5.8 mm` clear of the PVC pipe), and slide `GripLatch` up into the `0°` notch to lock it stowed.
+
+## Driving Parameters
+
+| Parameter | Default | Range | Description |
+|---|---|---|---|
+| `pipe_od` | `26.67 mm` | 20–36 mm | 3/4" Sch 40 PVC pipe OD (`1.050"`) |
+| `socket_clearance` | `0.35 mm` | 0.1–0.6 mm | Smooth slip-fit diametral clearance inside 4-finger collet |
+| `dock_len` | `56.0 mm` | 48–68 mm | Integrated flat UV-K1 belt-clip dock length |
+| `clip_slot_w` | `30.0 mm` | 26–36 mm | Belt-clip tunnel inner width (`1 1/16"` clip) |
+| `clip_slot_h` | `12.0 mm` | 8–15 mm | Belt-clip tunnel vertical clearance under bridge bar |
+| `bar_len` | `24.0 mm` | 18–30 mm | Central bridge bar length |
+| `lug_r` | `16.5 mm` | 14–20 mm | `PivotLug` cam disk outer radius |
+| `lug_w` | `18.0 mm` | 14–22 mm | Center `PivotLug` width |
+| `cheek_w` | `7.2 mm` | 5.5–9.0 mm | `HandleGrip` outer clevis cheek thickness per side |
+| `pin_dia` | `8.0 mm` | 6.0–10.0 mm | 3D-printed pivot pin diameter |
+| `bolt_t` | `7.0 mm` | 5.5–9.0 mm | Sliding deadbolt shear thickness |
+| `notch_depth` | `6.0 mm` | 4.5–7.5 mm | Radial deadbolt engagement depth in `PivotLug` |
+| `latch_clear` | `0.25 mm` | 0.15–0.45 mm | Running clearance around `GripLatch` |
+| `grip_len` | `140.0 mm` | 115–165 mm | Ergonomic grip length from pivot center to flat pommel base |
+
+## Print Settings (Baked into `.3mf` for Bambu Lab X2D 0.4 mm PETG)
+
+- **Supports:** **NONE** — all 4 bodies (`HandleBase`, `HandleGrip`, `GripLatch`, `PivotPin`) print **100% support-free** on their pre-oriented flat print faces at `Z = 0`.
+- **Settings:** **Plain PETG** (or ASA — recommended over PETG-CF so `PivotPin`'s split barbs and `GripLatch`'s detent spring flex cleanly), `0.20 mm` layer height, `4` wall loops, `5` top/bottom shells, `30%` gyroid infill on `HandleBase` & `HandleGrip` (`outer_only` brim); **`100%` `zig-zag`** infill on `GripLatch` (`6` walls) and `PivotPin` (`10` walls, no brim).
