@@ -53,13 +53,15 @@
       }
     },
     "parts/driven-hinge-hub/lock_collar.3mf": {
-      "title": "Driven Element Hub - Bayonet Lock Collar",
-      "plate_name": "Bayonet Lock Collar (PETG)",
+      "title": "Driven Element Hub - 1-Piece Snap-On 360-Deg Bayonet Lock Collar",
+      "plate_name": "Snap-On 360 Lock Collar (PETG)",
       "global": {
         "sparse_infill_density": "30%",
         "sparse_infill_pattern": "gyroid",
         "wall_loops": "4",
-        "enable_support": "0",
+        "enable_support": "1",
+        "support_type": "tree(auto)",
+        "support_on_build_plate_only": "1",
         "brim_type": "outer_only"
       }
     },
@@ -99,9 +101,6 @@
       },
       "objects": {
         "FrontHinge": {
-          "enable_support": "0"
-        },
-        "LockCollar": {
           "enable_support": "0"
         },
         "FeedCover": {
@@ -251,9 +250,6 @@
       },
       "objects": {
         "FrontHinge": {
-          "enable_support": "0"
-        },
-        "LockCollar": {
           "enable_support": "0"
         },
         "FeedCover": {
