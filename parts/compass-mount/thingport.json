@@ -1,0 +1,30 @@
+{
+  "title": "3/4\" PVC Boom Baseplate Compass Mount (ELT Direction-Finding Yagi)",
+  "category_id": "cmwkumokl002111vl4voxf8eh",
+  "description_file": "README.md",
+  "tags": [
+    "Compass",
+    "Mount",
+    "Holder",
+    "Clip",
+    "Pvc",
+    "Yagi",
+    "Elt",
+    "Cap",
+    "Radio",
+    "Hamradio",
+    "Amatureradio",
+    "Nosupports",
+    "Petg"
+  ],
+  "files": [
+    "compass_mount.3mf",
+    "compass_mount.step",
+    "compass_mount.sc"
+  ],
+  "images": [
+    "cover_1.png",
+    "cover_2.png",
+    "preview.png"
+  ]
+}

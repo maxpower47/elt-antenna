@@ -23,6 +23,8 @@ parts/
 | [![Driven Element Hub & Hinge v3](parts/driven-hinge-hub/cover_1.png)](parts/driven-hinge-hub/) | [![Reflector & Director Hubs](parts/element-hubs/cover_1.png)](parts/element-hubs/) | [![Folding 45° DF Handle](parts/folding-handle/cover_1.png)](parts/folding-handle/) |
 | **[Folded Boom Retention Clip](parts/fold-clip/)** | **[3/4" PVC Boom Radio Mount](parts/radio-mount/)** | **[MOLLE Backpack Carrier Clip](parts/molle-mount/)** |
 | [![Folded Boom Retention Clip](parts/fold-clip/cover_1.png)](parts/fold-clip/) | [![3/4" PVC Boom Radio Mount](parts/radio-mount/cover_1.png)](parts/radio-mount/) | [![MOLLE Backpack Carrier Clip](parts/molle-mount/cover_1.png)](parts/molle-mount/) |
+| **[Baseplate Compass Mount](parts/compass-mount/)** | | |
+| [![Baseplate Compass Mount](parts/compass-mount/cover_1.png)](parts/compass-mount/) | | |
 
 | Part | Description | Status |
 |---|---|---|
@@ -32,6 +34,7 @@ parts/
 | [fold-clip](parts/fold-clip/) | 1-piece support-free 90°-rotating retention clip that zip-ties loosely to one boom pipe and swings up to snap-capture the folded second pipe (`0.50"–0.57"` gap compliant, captive curved zip-tie tunnel) | Ready to print |
 | [folding-handle](parts/folding-handle/) | 100% support-free compact folding 45° ergonomic DF handle with `50 mm` 4-finger PVC collet, flared flat chamfered pommel, and captive sliding deadbolt locking both deployed (`45°`) and folded flat (`0°`) under the rear pipe | Ready to print |
 | [molle-mount](parts/molle-mount/) | 1-piece support-free 3/4" PVC snap-on backpack MOLLE/PALS carrier with dual `1.5"`-pitch top-entry slats (engages 2 full `1"` PALS rows), `45°` anti-bounce retention bumps, dual recessed zip-tie grooves, and a `Ø5.5 mm` paracord/shock-cord eyelet | Ready to print |
+| [compass-mount](parts/compass-mount/) | 1-piece zero-metal, support-free elevated baseplate compass dock with compact `46 mm` PVC foot (clears folded `DirectorHub` ahead of `ReflectorHub`) + `45°` swept `84 mm` cantilevered deck supporting the heavy rotating bezel above `ReflectorHub`'s coax arch (`54–62 mm` Silva/Suunto baseplates via datum L-rail + wishbone spring clamp & thumb-release tab) | Ready to print |
 
 ## Print Plates
 
@@ -64,5 +67,5 @@ Calculated directly from each hub's internal pipe-stop coordinates for **`19.5"`
 ## General Printing Notes
 
 - **Material:** Plain **PETG** or **ASA** is recommended for outdoor field durability, RF transparency at `121.5 MHz`, and springy C-clip/snap-fit retention.
-- **Using PETG-CF:** Carbon-fiber PETG works great for rigid parts (`FrontHinge`, `ReflectorHub`, `DirectorHub`, `HandleBase`, `HandleGrip`), but avoid it on **`RearHub` & `FeedCover`** (chopped carbon fibers are a lossy dielectric at VHF and can detune the `0.5"` feedpoint/hairpin match) and on flexing snap parts (**`LockCollar`, `HingePin`, `FoldClip`, `RadioMount`, `MolleMount`, `GripLatch`, `PivotPin`**).
+- **Using PETG-CF:** Carbon-fiber PETG works great for rigid parts (`FrontHinge`, `ReflectorHub`, `DirectorHub`, `HandleBase`, `HandleGrip`), but avoid it on **`RearHub` & `FeedCover`** (chopped carbon fibers are a lossy dielectric at VHF and can detune the `0.5"` feedpoint/hairpin match) and on flexing snap parts (**`LockCollar`, `HingePin`, `FoldClip`, `RadioMount`, `MolleMount`, `CompassMount`, `GripLatch`, `PivotPin`**).
 - **Pre-oriented & baked `.3mf` files:** Every `.3mf` is pre-oriented on its flat print face at `Z = 0` and pre-baked with Bambu Lab X2D `0.4 mm` PETG slicer settings (layer height, walls, infill, supports, and per-object overrides).
