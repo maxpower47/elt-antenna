@@ -21,16 +21,17 @@ parts/
 | [Driven Element Hub & Hinge v3](parts/driven-hinge-hub/) | [Reflector & Director Hubs](parts/element-hubs/) | [Folding 45° DF Handle](parts/folding-handle/) |
 | :---: | :---: | :---: |
 | [![Driven Element Hub & Hinge v3](parts/driven-hinge-hub/cover_1.png)](parts/driven-hinge-hub/) | [![Reflector & Director Hubs](parts/element-hubs/cover_1.png)](parts/element-hubs/) | [![Folding 45° DF Handle](parts/folding-handle/cover_1.png)](parts/folding-handle/) |
-| **[Folded Boom Retention Clip](parts/fold-clip/)** | **[3/4" PVC Boom Radio Mount](parts/radio-mount/)** | |
-| [![Folded Boom Retention Clip](parts/fold-clip/cover_1.png)](parts/fold-clip/) | [![3/4" PVC Boom Radio Mount](parts/radio-mount/cover_1.png)](parts/radio-mount/) | |
+| **[Folded Boom Retention Clip](parts/fold-clip/)** | **[3/4" PVC Boom Radio Mount](parts/radio-mount/)** | **[MOLLE Backpack Carrier Clip](parts/molle-mount/)** |
+| [![Folded Boom Retention Clip](parts/fold-clip/cover_1.png)](parts/fold-clip/) | [![3/4" PVC Boom Radio Mount](parts/radio-mount/cover_1.png)](parts/radio-mount/) | [![MOLLE Backpack Carrier Clip](parts/molle-mount/cover_1.png)](parts/molle-mount/) |
 
 | Part | Description | Status |
 |---|---|---|
-| [radio-mount](parts/radio-mount/) | Standalone tool-free snap-on 3/4" PVC C-clip with captive zip-tie channels and universal flat-on-top HT belt-clip dock (optional if using `folding-handle`) | Ready to print |
+| [radio-mount](parts/radio-mount/) | Standalone tool-free snap-on 3/4" PVC C-clip with captive zip-tie channels and universal flat-on-top HT belt-clip dock (slides freely along the rear handle PVC pipe for ideal balance) | Ready to print |
 | [driven-hinge-hub](parts/driven-hinge-hub/) | 3/4" PVC-cross-style driven element hub (`0.5"` center divider, blade stowage loops, RG-8X strain relief, molded hairpin match clips & snap-on `FeedCover` shielding solder joints + hairpin) and 100% 3D-printed effortless 185°-folding boom hinge with 1-piece heavy-wall closed-`360°` helical-cam bayonet `LockCollar` (integral curved cantilever snap-arm) & horizontal snap-barb pin | Ready to print |
 | [element-hubs](parts/element-hubs/) | Compact `76 mm` 3/4" PVC reflector (double-socket tee with self-supporting internal pipe stop & top arched-overpass RG-8X coax guide above the blade stowage zone) and director (single-socket end hub with `25 mm` chamfered ground-rest nose bumper) hubs for single-piece 1" tape measure blades with offset unobstructed curved saddle, 5 grip ribs, zip-tie grooves & matching top stowage loops | Ready to print |
 | [fold-clip](parts/fold-clip/) | 1-piece support-free 90°-rotating retention clip that zip-ties loosely to one boom pipe and swings up to snap-capture the folded second pipe (`0.50"–0.57"` gap compliant, captive curved zip-tie tunnel) | Ready to print |
-| [folding-handle](parts/folding-handle/) | 100% support-free folding 45° ergonomic DF handle with integrated flat Quansheng UV-K1 radio dock, 4-finger PVC collet, flared flat chamfered pommel, and captive sliding deadbolt locking both deployed (`45°`) and folded flat (`0°`) under the rear pipe | Ready to print |
+| [folding-handle](parts/folding-handle/) | 100% support-free compact folding 45° ergonomic DF handle with `50 mm` 4-finger PVC collet, flared flat chamfered pommel, and captive sliding deadbolt locking both deployed (`45°`) and folded flat (`0°`) under the rear pipe | Ready to print |
+| [molle-mount](parts/molle-mount/) | 1-piece support-free 3/4" PVC snap-on backpack MOLLE/PALS carrier with dual `1.5"`-pitch top-entry slats (engages 2 full `1"` PALS rows), `45°` anti-bounce retention bumps, dual recessed zip-tie grooves, and a `Ø5.5 mm` paracord/shock-cord eyelet | Ready to print |
 
 ## Print Plates
 
@@ -63,5 +64,5 @@ Calculated directly from each hub's internal pipe-stop coordinates for **`19.5"`
 ## General Printing Notes
 
 - **Material:** Plain **PETG** or **ASA** is recommended for outdoor field durability, RF transparency at `121.5 MHz`, and springy C-clip/snap-fit retention.
-- **Using PETG-CF:** Carbon-fiber PETG works great for rigid parts (`FrontHinge`, `ReflectorHub`, `DirectorHub`, `HandleBase`, `HandleGrip`), but avoid it on **`RearHub` & `FeedCover`** (chopped carbon fibers are a lossy dielectric at VHF and can detune the `0.5"` feedpoint/hairpin match) and on flexing snap parts (**`LockCollar`, `HingePin`, `FoldClip`, `RadioMount`, `GripLatch`, `PivotPin`**).
+- **Using PETG-CF:** Carbon-fiber PETG works great for rigid parts (`FrontHinge`, `ReflectorHub`, `DirectorHub`, `HandleBase`, `HandleGrip`), but avoid it on **`RearHub` & `FeedCover`** (chopped carbon fibers are a lossy dielectric at VHF and can detune the `0.5"` feedpoint/hairpin match) and on flexing snap parts (**`LockCollar`, `HingePin`, `FoldClip`, `RadioMount`, `MolleMount`, `GripLatch`, `PivotPin`**).
 - **Pre-oriented & baked `.3mf` files:** Every `.3mf` is pre-oriented on its flat print face at `Z = 0` and pre-baked with Bambu Lab X2D `0.4 mm` PETG slicer settings (layer height, walls, infill, supports, and per-object overrides).

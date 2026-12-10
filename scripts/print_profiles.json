@@ -168,8 +168,8 @@
       }
     },
     "parts/folding-handle/handle_base.3mf": {
-      "title": "Folding DF Handle - Base & Integrated Radio Dock",
-      "plate_name": "Handle Base & Radio Dock (PETG)",
+      "title": "Folding DF Handle - PVC Collet Base",
+      "plate_name": "Folding Handle Base (PETG)",
       "global": {
         "sparse_infill_density": "30%",
         "sparse_infill_pattern": "gyroid",
@@ -212,7 +212,7 @@
       }
     },
     "parts/folding-handle/folding_handle_all.3mf": {
-      "title": "Folding DF Handle & Radio Dock (Complete Support-Free Plate)",
+      "title": "Folding 45-Deg DF Handle (Complete Support-Free Plate)",
       "plate_name": "Folding DF Handle Plate (PETG)",
       "global": {
         "sparse_infill_density": "30%",
@@ -234,6 +234,17 @@
           "wall_loops": "10",
           "brim_type": "no_brim"
         }
+      }
+    },
+    "parts/molle-mount/molle_mount.3mf": {
+      "title": "3/4\" PVC Backpack MOLLE/PALS Carrier Clip",
+      "plate_name": "MOLLE Carrier Clip (PETG)",
+      "global": {
+        "sparse_infill_density": "30%",
+        "sparse_infill_pattern": "gyroid",
+        "wall_loops": "4",
+        "enable_support": "0",
+        "brim_type": "outer_only"
       }
     },
     "all_parts_plate.3mf": {
