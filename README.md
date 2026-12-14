@@ -4,7 +4,7 @@
 
 **Highlights:**
 - **Zero metal fasteners:** Every hub, hinge, locking collar, feedpoint cover, handle, and mount uses printed snap-fits, 4-finger zip-tie collets, and standard `4.8 mm` (50 lb) nylon zip ties.
-- **Designed around the Quansheng UV-K1 + F4HWN Fusion:** `RadioMount` docks a **Quansheng UV-K1** flat along the boom right in your line of sight for one-handed sweeping with **[F4HWN Fusion](https://github.com/armel/uv-k1-k5v3-firmware-custom)** firmware's **Signal Finder** direction-finding app.
+- **Designed around the Quansheng UV-K1 + F4HWN Fusion:** `RadioMount` docks a **Quansheng UV-K1** flat along the boom right in your line of sight for one-handed sweeping with **[F4HWN Fusion](https://github.com/armel/uv-k1-k5v3-firmware-custom)** firmware's **[Sig Finder](https://github.com/armel/uv-k1-k5v3-firmware-custom/wiki/App-Sig-Finder)** direction-finding app.
 - **Packs flat for field carry:** Folds `180°` at the driven hub down to `~24"` (`61 cm`) long, stows all 6 steel tape-measure blades into integrated top loops, and slides straight onto backpack MOLLE webbing.
 - **Print-ready & fully parametric:** Every `.3mf` is pre-oriented at `Z = 0` and pre-baked for **Bambu Studio (X2D, `0.4 mm` PETG)**, with `.step` CAD and parametric `.sc` source files included for easy customization.
 
@@ -42,18 +42,18 @@
 
 ## Target Radio & Firmware: Quansheng UV-K1 + F4HWN Fusion
 
-This antenna and its boom-mounted `RadioMount` were designed around the **Quansheng UV-K1** handheld transceiver running **[F4HWN Fusion](https://github.com/armel/uv-k1-k5v3-firmware-custom)** custom firmware and its built-in **Signal Finder** app — turning an inexpensive HT into a dedicated, one-handed `121.5 MHz` direction-finding setup.
+This antenna and its boom-mounted `RadioMount` were designed around the **Quansheng UV-K1** handheld transceiver running **[F4HWN Fusion](https://github.com/armel/uv-k1-k5v3-firmware-custom)** custom firmware and its **[Sig Finder (Signal Finder)](https://github.com/armel/uv-k1-k5v3-firmware-custom/wiki/App-Sig-Finder)** app — turning an inexpensive HT into a dedicated, one-handed `121.5 MHz` direction-finding setup.
 
 ### Why the Quansheng UV-K1
 - **On-boom ergonomics:** `RadioMount` is sized around the UV-K1's belt clip (`1 1/16"` wide, `3/8"` hooked tip) and mounts the radio **flat on top of the rear handle PVC pipe** so the screen faces straight up while sweeping. Because `RadioMount` is separate from `FoldingHandle`, you can slide and rotate it along the rear pipe for comfortable balance and glare-free reading. *(It also fits most other standard HT belt clips.)*
 - **Antenna connector:** The UV-K1 uses an **SMA-Male** jack on the radio chassis — terminate your RG-8X feedline with an **SMA-Female** connector (or BNC with a short SMA-Female pigtail/adapter if you also run an external step or offset attenuator).
 
-### F4HWN Fusion Firmware & Signal Finder App
-The **[F4HWN Fusion](https://github.com/armel/uv-k1-k5v3-firmware-custom)** firmware (for the Quansheng UV-K1 / UV-K5 V3) turns the radio into a purpose-built DF receiver via its **Signal Finder** overlay app:
-- **Relative peak & signal-strength tracking:** Live relative strength display optimized for sweeping bearings and finding peaks/nulls with a directional Yagi.
-- **Automatic attenuation:** Dynamically steps down receiver gain as you close in on a strong beacon so the meter stays usable at close range without immediately saturating.
-- **ELT swept-tone detection:** Built-in detection support for the characteristic downward-swept audio tone of `121.5 MHz` / `243 MHz` emergency homing beacons.
-- **Flashing & app management:** Flash **F4HWN Fusion** and install/manage the **Signal Finder** overlay app on the UV-K1's external flash directly from a browser using **[UV Studio](https://armel.github.io/uvstudio)** and a standard 2-pin Kenwood/Baofeng-style USB programming cable.
+### F4HWN Fusion Firmware & Sig Finder App
+The **[F4HWN Fusion](https://github.com/armel/uv-k1-k5v3-firmware-custom)** firmware (for the Quansheng UV-K1 / UV-K5 V3) turns the radio into a purpose-built DF receiver via its **[Sig Finder](https://github.com/armel/uv-k1-k5v3-firmware-custom/wiki/App-Sig-Finder)** overlay app (launched with `F + 7` after tuning `121.5 MHz` AM on the receive VFO):
+- **Relative dB-below-peak tracking (`FOLLOW` & `SWEEP` modes):** Displays decibels below the strongest recent level — use **SWEEP** mode to hold the peak while taking a fixed-position bearing, or **FOLLOW** mode with a selectable decay rate (`0.5–4 dB/s`) while walking in on a signal.
+- **Automatic attenuation:** Dynamically steps down receiver gain before a strong beacon saturates the receiver and releases it as the signal weakens.
+- **ELT swept-tone detection:** Automatically recognizes the characteristic downward-swept audio tone of `121.5 MHz` / `243 MHz` emergency homing beacons, with selectable proximity-beep or listen audio modes.
+- **Flashing & app management:** Flash **F4HWN Fusion** and install **Sig Finder** onto the UV-K1's external flash directly from a browser using **[UV Studio](https://armel.github.io/uvstudio)** and a standard 2-pin Kenwood/Baofeng-style USB programming cable. See the **[Sig Finder Wiki Documentation](https://github.com/armel/uv-k1-k5v3-firmware-custom/wiki/App-Sig-Finder)** for full setup instructions and keymaps.
 
 ---
 
@@ -148,7 +148,7 @@ These exact element and hairpin dimensions were **built and verified with a VNA 
 6. **Field Pre-Check:**
    - Test fold/unfold (`180°` boom hinge + `FoldClip` + `FoldingHandle` `0°`/`45°` deadbolt + tape-blade stowage loops).
    - **Compass deviation check:** Before relying on on-boom bearings for triangulation, compare on-boom vs. arm's-length bearings at N, E, S, and W to verify the steel reflector blade and HT speaker magnet aren't pulling your compass needle (see [parts/compass-mount/README.md](parts/compass-mount/README.md)).
-   - Launch **F4HWN Fusion's Signal Finder app** on the UV-K1 and verify front-to-back ratio, automatic attenuation, and sharp null on a local VHF aviation ATIS/AWOS or authorized practice beacon.
+   - Launch F4HWN Fusion's **[Sig Finder](https://github.com/armel/uv-k1-k5v3-firmware-custom/wiki/App-Sig-Finder)** app (`F + 7`) on the UV-K1 and verify front-to-back ratio, automatic attenuation, and sharp null on a local VHF aviation ATIS/AWOS or authorized practice beacon.
 
 ---
 
