@@ -1,4 +1,4 @@
-# AGENTS.md — ELT Antenna CAD & Publishing Guide
+# AGENTS.md — ELT Antenna CAD & Slicer Guide
 
 This repository contains parametric 3D-printable CAD parts (designed in **SolidCraft**) for a 121.5 MHz ELT direction-finding tape-measure Yagi antenna.
 
@@ -20,7 +20,9 @@ This repository contains parametric 3D-printable CAD parts (designed in **SolidC
 elt-antenna/
 ├── AGENTS.md                         # This guide
 ├── README.md                         # Top-level project overview
-├── all_parts_plate.3mf               # Single-plate Bambu Studio 3MF with all parts
+├── boom_diagram.png                  # Boom, spacing, and element cut diagram
+├── all_parts_plate.3mf               # Single-plate Bambu Studio 3MF with all core parts
+├── accessories_plate.3mf             # Single-plate Bambu Studio 3MF with optional accessories
 ├── parts/
 │   └── <part-name>/
 │       ├── <part_name>.sc            # Parametric SolidCraft source
@@ -29,14 +31,13 @@ elt-antenna/
 │       ├── preview.png               # 4-view shaded technical preview
 │       ├── cover_1.png               # 1200x900 borderless studio cover (front iso)
 │       ├── cover_2.png               # 1200x900 borderless studio cover (rear/alt iso)
-│       ├── README.md                 # Part features, driving parameters, print settings
-│       └── thingport.json            # Thingport upload/update manifest
+│       └── README.md                 # Part features, driving parameters, print settings
 └── scripts/
     ├── bake_bambu_3mf.py             # Bakes Bambu Studio X2D PETG settings into 3MFs
+    ├── generate_boom_diagram.py      # Generates boom_diagram.png
     ├── print_profiles.json           # Declarative global & per-object 3MF settings
-    ├── profiles/
-    │   └── bambu_x2d_04_petg.json    # Base Bambu Studio X2D 0.4 mm PETG template
-    └── upload_to_thingport.py        # Thingport MCP uploader & updater
+    └── profiles/
+        └── bambu_x2d_04_petg.json    # Base Bambu Studio X2D 0.4 mm PETG template
 ```
 
 ---
@@ -66,43 +67,3 @@ elt-antenna/
    ```
    *(Or bake a single ad-hoc file with `python3 scripts/bake_bambu_3mf.py <file.3mf> --infill 25% --walls 4`.)*
 3. `bake_bambu_3mf.py` is **idempotent** — it reads both raw SolidCraft `.3mf` files and previously baked Bambu `.3mf` files, centers the plate on the `256 × 256 mm` bed at `Z = 0`, populates `different_settings_to_system` (required so Bambu Studio applies global overrides instead of resetting them to the base system preset), and writes `Metadata/project_settings.config`, `Metadata/model_settings.config` (including per-object overrides), `Metadata/slice_info.config`, and `Metadata/plate_1.json`.
-
----
-
-## 5. Publishing & Updating on Thingport
-
-- **Instance:** `https://thingport.maxpower47.duckdns.org` (MCP Streamable HTTP endpoint: `/api/mcp`).
-- **Default category:** `Electronics` (`category_id: "cmwkumokl002111vl4voxf8eh"`).
-- **Existing tags to reuse:** `Radio`, `Hamradio`, `Amatureradio`, `Ht`, `Mount`, `Holder`, `Clip`, `Pvc`, `Yagi`, `Elt`, `Nosupports`, `Petg`.
-
-### Why we use `scripts/upload_to_thingport.py`
-Thingport's file/image MCP tools (`upload_model`, `add_model_files`, `edit_model_images`) only accept inline **base64** payloads (up to 24 MB per call), not local file paths. **Do not** stream multi-megabyte base64 strings through LLM tool calls, and **never** read the user's MCP configuration files to extract tokens. Instead:
-
-1. Create/update `parts/<part-name>/thingport.json`, studio cover images (`cover_1.png`, `cover_2.png`), and `README.md` (relative image links in `README.md` are stripped automatically by the script).
-2. Always verify locally first with `--dry-run`:
-   ```bash
-   python3 scripts/upload_to_thingport.py parts/<part-name> --dry-run
-   ```
-3. Give the user the exact command to run with their `THINGPORT_TOKEN`:
-
-```bash
-# First upload (creates model and writes model_id back into thingport.json):
-THINGPORT_TOKEN=tp_... python3 scripts/upload_to_thingport.py parts/<part-name>
-
-# Full update (auto-detected once model_id is in thingport.json — updates metadata + all files):
-THINGPORT_TOKEN=tp_... python3 scripts/upload_to_thingport.py parts/<part-name>
-
-# Replace a single file (e.g. after re-baking slicer settings into a .3mf):
-THINGPORT_TOKEN=tp_... python3 scripts/upload_to_thingport.py parts/<part-name> --files <file.3mf>
-
-# Update metadata only (title, description, tags, category):
-THINGPORT_TOKEN=tp_... python3 scripts/upload_to_thingport.py parts/<part-name> --metadata-only
-
-# Also replace gallery images during update:
-THINGPORT_TOKEN=tp_... python3 scripts/upload_to_thingport.py parts/<part-name> --images
-```
-
-4. After the user runs the script, verify the live listing using the read-only Thingport MCP tools (`get_model`, `list_model_files`, `list_model_images`).
-
-### Plate Replacement Note
-Thingport does not allow removing a model's only remaining plate, and auto-numbers colliding plate names. In update mode, `upload_to_thingport.py` renames each replaced plate to `_replacing_<name>` first, uploads the new file via `add_model_files`, and deletes the renamed copy afterward (falling back to delete-then-add if >1 plate exists and `rename_model_file` isn't enabled on the token).
