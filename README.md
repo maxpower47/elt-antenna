@@ -39,17 +39,21 @@
 
 ---
 
-## Bill of Materials (Non-Printed Hardware)
+## Bill of Materials (Hardware to Buy)
 
 | Item | Qty / Spec | Notes |
 |---|---|---|
-| **3/4" Schedule 40 PVC Pipe** | `1×` 5 ft stick (`1.050"` / `26.67 mm` OD) | Cuts all 3 boom sections with room to spare (`~49"–51"` total) |
-| **1" Steel Tape Measure** | `1×` 16–25 ft tape (`25.4 mm` blade) | Standard curved yellow/matte blade (`129"` / `10.75 ft` used total) |
-| **Black UV-Resistant Zip Ties** | `~20–24×` **`4.8 mm` (50 lb)**, `8"` or `11"` | `10` for PVC collets, `8` for tape blades, `1` for `FoldClip`, `2–6` for `RadioMount` / `MolleMount` / `CompassMount` |
-| **RG-8X (Mini-8) Coax** | `~3.5–4 ft` (`~6.15 mm` OD) | Fits the `6.3 mm` snap-in strain-relief clips on `RearHub` and `ReflectorHub`; terminate with connector matching your HT (e.g., SMA-Female for UV-K1, or BNC + offset attenuator) |
-| **Hairpin Match Wire** | **`5"`** (`127 mm`) of **`14–16 AWG`** insulated copper wire (`~3 mm` OD) | Solid or stranded; snaps cleanly into `RearHub`'s molded underside clips |
-| **Blade-Tip Protection** | Tin snips (trim corners) + optional electrical tape / heat-shrink | Trim the sharp corners off all 6 cut steel blade ends so they're safer to handle and pack |
-| **Tools** | PVC cutter/saw, tin snips, sandpaper/file, soldering iron + rosin-core solder, flush cutters | Flush cutters snip the sacrificial breakaway tie-bridges inside the 4-finger collets |
+| **3/4" Schedule 40 PVC Pipe** | `1×` 5 ft stick (`1.050"` / `26.67 mm` OD) | Cuts all 3 boom sections (`~49"–51"` total) |
+| **1" Steel Tape Measure** | `1×` 16–25 ft tape (`25.4 mm` blade) | Standard curved blade (`129"` / `10.75 ft` used total) |
+| **Black UV-Resistant Zip Ties** | `~20–24×` **`4.8 mm` (50 lb)**, `8"` or `11"` | `10` for PVC collets, `8` for tape blades, `1` for `FoldClip`, `2–6` for optional mounts |
+| **RG-8X (Mini-8) Coax** | `~3.5–4 ft` (`~6.15 mm` OD) + radio connector | Fits the `6.3 mm` strain-relief clips on `RearHub` & `ReflectorHub`; terminate to match your HT (e.g., SMA-Female for UV-K1, or BNC + offset attenuator) |
+| **Hairpin Match Wire** | `5"` (`127 mm`) of **`14–16 AWG`** insulated copper wire (`~3 mm` OD) | Solid or stranded; snaps into `RearHub`'s molded underside clips |
+| **Electrical Tape or Heat-Shrink** *(optional)* | Short strips | Extra protection over the trimmed steel blade ends |
+
+### Tools Needed
+- **Cutting & prep:** PVC cutter or hacksaw, tin snips, flush cutters (for zip-tie tails and collet breakaway bridges), sandpaper or small file
+- **Soldering:** Soldering iron and rosin-core solder
+- **Testing *(optional)*:** VNA (e.g., NanoVNA) for bench SWR verification
 
 ---
 
