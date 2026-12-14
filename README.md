@@ -44,11 +44,11 @@
 | Item | Qty / Spec | Notes |
 |---|---|---|
 | **3/4" Schedule 40 PVC Pipe** | `1×` 5 ft stick (`1.050"` / `26.67 mm` OD) | Cuts all 3 boom sections with room to spare (`~49"–51"` total) |
-| **1" Steel Tape Measure** | `1×` 16–25 ft tape (`25.4 mm` blade) | Standard curved yellow/matte blade (`~135"` / `11.3 ft` used total) |
+| **1" Steel Tape Measure** | `1×` 16–25 ft tape (`25.4 mm` blade) | Standard curved yellow/matte blade (`129"` / `10.75 ft` used total) |
 | **Black UV-Resistant Zip Ties** | `~20–24×` **`4.8 mm` (50 lb)**, `8"` or `11"` | `10` for PVC collets, `8` for tape blades, `1` for `FoldClip`, `2–6` for `RadioMount` / `MolleMount` / `CompassMount` |
 | **RG-8X (Mini-8) Coax** | `~3.5–4 ft` (`~6.15 mm` OD) | Fits the `6.3 mm` snap-in strain-relief clips on `RearHub` and `ReflectorHub`; terminate with connector matching your HT (e.g., SMA-Female for UV-K1, or BNC + offset attenuator) |
-| **Hairpin Match Wire** | `~6"` of **`14–16 AWG`** insulated copper wire (`~3 mm` OD) | Solid or stranded; snaps cleanly into `RearHub`'s molded underside clips |
-| **Blade-Tip Protection** | Electrical tape, heat-shrink, or Plasti Dip | Strongly recommended to cover the 6 sharp cut steel tape ends |
+| **Hairpin Match Wire** | **`5"`** (`127 mm`) of **`14–16 AWG`** insulated copper wire (`~3 mm` OD) | Solid or stranded; snaps cleanly into `RearHub`'s molded underside clips |
+| **Blade-Tip Protection** | Tin snips (trim corners) + optional electrical tape / heat-shrink | Trim the sharp corners off all 6 cut steel blade ends so they're safer to handle and pack |
 | **Tools** | PVC cutter/saw, tin snips, sandpaper/file, soldering iron + rosin-core solder, flush cutters | Flush cutters snip the sacrificial breakaway tie-bridges inside the 4-finger collets |
 
 ---
@@ -97,21 +97,21 @@ Calculated directly from each hub's internal pipe-stop coordinates for **`19.5"`
 
 ## 121.5 MHz Tape-Measure Element Cut List & Wiring
 
-Scaled from the classic WB2HOL 3-element tape-measure Yagi to **`121.5 MHz`** (`19.5"` element spacing, `0.5"` insulating gap on `RearHub`):
+These exact element and hairpin dimensions were **built and verified with a VNA (NanoVNA)** on `121.5 MHz` using `19.5"` (`495.3 mm`) center-to-center element spacing and `RearHub`'s `0.5"` (`12.7 mm`) center divider:
 
 | Element | Pieces | Cut Length | Notes |
 |---|---|---|---|
-| **Reflector** | `1` continuous blade | **`49 7/8"`** (`1267 mm`) | Centered in `ReflectorHub` underside saddle, curved side up, secured with 2 zip ties |
-| **Driven Element** | `2` halves | **`21 3/8"` each** (`543 mm` × 2) | `43 1/4"` tip-to-tip across `RearHub`'s `0.5"` (`12.7 mm`) center divider; 2 zip ties per side |
-| **Director** | `1` continuous blade | **`42 3/8"`** (`1076 mm`) | Centered in `DirectorHub` underside saddle, curved side up, secured with 2 zip ties |
-| **Hairpin Match** | `1` wire loop (`14–16 AWG`) | **`~4.5"–5.0"`** (`115–127 mm`) | Start at `5"` and trim if tuning on a NanoVNA (`RearHub`'s molded clips space the legs slightly wider than a tight hairpin, so `~4.5"–5.0"` lands right on `121.5 MHz`) |
+| **Reflector** | `1` continuous blade | **`45.75"`** (`45 3/4"` / `1162 mm`) | Centered in `ReflectorHub` underside saddle, curved side up, secured with 2 zip ties |
+| **Driven Element** | `2` halves | **`21.5"` each** (`21 1/2"` / `546 mm` × 2) | `43.5"` (`1105 mm`) tip-to-tip across `RearHub`'s `0.5"` (`12.7 mm`) center divider; 2 zip ties per side |
+| **Director** | `1` continuous blade | **`40.25"`** (`40 1/4"` / `1022 mm`) | Centered in `DirectorHub` underside saddle, curved side up, secured with 2 zip ties |
+| **Hairpin Match** | `1` wire loop (`14–16 AWG`) | **`5.0"`** (`127 mm`) | Snaps cleanly into `RearHub`'s molded underside clips; verified resonant on `121.5 MHz` with a NanoVNA |
 
 > [!CAUTION]
-> **Receive-Only Frequency:** `121.5 MHz` is the international aviation distress frequency — **never transmit on `121.5 MHz`** (use a NanoVNA/antenna analyzer at milliwatt levels only if sweeping SWR, or tune by ear on a local aviation ATIS/AWOS or authorized CAP practice beacon). For receive-only ELT direction finding, the cut dimensions above work great right out of the box.
+> **Receive-Only Frequency:** `121.5 MHz` is the international aviation distress frequency — **never transmit with a radio on `121.5 MHz`**. If you want to verify tuning on your own build, sweep it on the bench with a milliwatt **VNA (e.g., NanoVNA)** or test receive null/front-to-back performance on a local aviation ATIS/AWOS or authorized CAP practice beacon.
 
 ### Feedpoint & Hairpin Wiring Summary
-1. **Prep the blades:** Round off all 6 sharp outer tape-measure corners with tin snips and wrap each tip with electrical tape or heat-shrink. On the two **inner driven ends**, sand off `~1/2"` of yellow paint down to bright bare steel and pre-tin both pads with rosin-core solder.
-2. **Solder coax & hairpin:** Snap RG-8X coax into `RearHub`'s rear strain-relief clip. Solder the **coax center conductor** to one driven blade and the **braided shield** to the other blade across the `0.5"` divider. Solder the **hairpin match wire** across those same two pads (bridging the `0.5"` gap).
+1. **Prep the blades:** Use tin snips to **trim the sharp corners off all 6 outer tape-measure ends** so they're far less likely to snag gear or nick fingers (optionally wrap the tips with electrical tape or heat-shrink as well). On the two **inner driven ends**, sand off `~1/2"` of paint down to bright bare steel and pre-tin both pads with rosin-core solder.
+2. **Solder coax & hairpin:** Snap RG-8X coax into `RearHub`'s rear strain-relief clip. Solder the **coax center conductor** to one driven blade and the **braided shield** to the other blade across the `0.5"` divider. Solder the **`5"` hairpin match wire** across those same two pads (bridging the `0.5"` gap).
 3. **Route & cover:** Press both hairpin legs into `RearHub`'s molded underside side C-clips and hook the loop apex into the front J-hook (keep it in a smooth, gentle U — don't tightly double it back on itself). Snap `FeedCover` straight up onto `RearHub` until both wings click over the barrel.
 
 ---
