@@ -2,7 +2,7 @@
 
 Ergonomic, 100% support-free, tool-free **folding 45° direction-finding handle** for a **3/4" Schedule 40 PVC** rear boom pipe (`26.67 mm` / `1.050"` OD).
 
-Replaces a hardware-store 45° PVC elbow and 6" PVC stub with a compact, streamlined folding pistol grip that clamps onto the rear end of your `~8"` rear PVC pipe via a matching **4-finger flexible zip-tie collet**, locks rock-solid at **`45°`** for tracking, and folds **`135°` flat forward underneath the PVC pipe** for slim transport in a pack or bag — leaving the rear PVC pipe unobstructed ahead of the handle so the separate [RadioMount](../radio-mount/) can slide and rotate freely to your preferred balance point.
+Replaces a hardware-store 45° PVC elbow and 6" PVC stub with a compact, streamlined folding pistol grip that clamps onto the rear end of your `10"–12"` rear PVC handle pipe (`~6.5"–8.5"` exposed between `HandleBase` and `ReflectorHub`) via a matching **4-finger flexible zip-tie collet**, locks rock-solid at **`45°`** for tracking, and folds **`135°` flat forward underneath the PVC pipe** for slim transport in a pack or bag — leaving the rear PVC pipe unobstructed ahead of the handle so the separate [RadioMount](../radio-mount/) can slide and rotate freely to your preferred balance point.
 
 ![Folding 45° DF Handle 4-View Preview](preview.png)
 
@@ -26,11 +26,11 @@ Also included:
 2. **Join the Hinge:** Slide `GripLatch` down `8 mm` to the UNLOCKED click detent, straddle `HandleGrip`'s twin clevis cheeks over `HandleBase`'s `PivotLug`, pinch `PivotPin`'s split bullet-nose prongs, and push straight through until the conical barbs snap open on the far side. Once pinned, `PivotLug` permanently traps `GripLatch` inside `HandleGrip`.
 3. **Mount onto Your Rear 3/4" PVC Pipe:**
    - **Snip the breakaway print tie-bridges** across `HandleBase`'s 4 collet slits with flush cutters.
-   - Push the rear end of your `~8"` 3/4" Sch 40 PVC handle pipe all the way into `HandleBase` (`50 mm` / `~2.0"` deep to the internal stop) and cinch two standard `4.8 mm` (50 lb) zip ties into the collet grooves (position zip-tie heads on the sides or top so the folded grip clears cleanly underneath).
-   - Clip [RadioMount](../radio-mount/) onto the exposed PVC pipe section ahead of `HandleBase` so you can slide and rotate the radio to your preferred balance and viewing angle.
+   - Push the rear end of your `10"–12"` 3/4" Sch 40 PVC handle pipe all the way into `HandleBase` (`50 mm` / `~2.0"` deep to the internal stop) and cinch two standard `4.8 mm` (50 lb) zip ties into the collet grooves (position zip-tie heads on the sides or top so the folded grip clears cleanly underneath).
+   - Clip [RadioMount](../radio-mount/) onto the exposed `~6.5"–8.5"` PVC pipe section ahead of `HandleBase` so you can slide and rotate the radio to your preferred balance and viewing angle.
 4. **Deploy & Fold Flat:**
    - **Deploy (`45°`):** Thumb-slide `GripLatch` down `8 mm`, swing `HandleGrip` back to the `45°` stop, and slide `GripLatch` firmly up into the tapered `45°` deadbolt notch until it clicks solid.
-   - **Fold Flat (`0°`):** Slide `GripLatch` down `8 mm`, swing `HandleGrip` `135°` forward until it tucks parallel underneath the `8"` PVC pipe (`+1.7 mm` clear of `HandleBase` barrel, `+5.8 mm` clear of the PVC pipe), and slide `GripLatch` up into the `0°` notch to lock it stowed.
+   - **Fold Flat (`0°`):** Slide `GripLatch` down `8 mm`, swing `HandleGrip` `135°` forward until it tucks parallel underneath the rear PVC pipe (`+1.7 mm` clear of `HandleBase` barrel, `+5.8 mm` clear of the PVC pipe), and slide `GripLatch` up into the `0°` notch to lock it stowed.
 
 ## Driving Parameters
 

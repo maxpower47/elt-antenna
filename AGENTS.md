@@ -21,6 +21,7 @@ elt-antenna/
 ├── AGENTS.md                         # This guide
 ├── README.md                         # Top-level project overview
 ├── boom_diagram.png                  # Boom, spacing, and element cut diagram
+├── feedpoint_wiring.png              # Driven feedpoint & 5.0" hairpin wiring diagram
 ├── all_parts_plate.3mf               # Single-plate Bambu Studio 3MF with all core parts
 ├── accessories_plate.3mf             # Single-plate Bambu Studio 3MF with optional accessories
 ├── parts/
@@ -35,6 +36,7 @@ elt-antenna/
 └── scripts/
     ├── bake_bambu_3mf.py             # Bakes Bambu Studio X2D PETG settings into 3MFs
     ├── generate_boom_diagram.py      # Generates boom_diagram.png
+    ├── generate_feedpoint_diagram.py # Generates feedpoint_wiring.png
     ├── print_profiles.json           # Declarative global & per-object 3MF settings
     └── profiles/
         └── bambu_x2d_04_petg.json    # Base Bambu Studio X2D 0.4 mm PETG template

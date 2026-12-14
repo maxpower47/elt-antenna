@@ -40,6 +40,8 @@ Also included:
    - Snap RG-8X coax into the rear strain-relief clip, solder coax and hairpin match leads across the `0.5"` feed gap, hook the hairpin loop apex into `RearHub`'s front J-hook, and press both hairpin legs into the twin side C-clips.
    - Snap `FeedCover` straight up (`+Z`) onto `RearMainBarrel` until both C-clip wings click over the barrel equator. To inspect connections, press the side thumb-release ledges to pop `FeedCover` off without disturbing any wiring or zip ties.
 
+![Driven Element Feedpoint and 5.0" Hairpin Match Wiring Diagram](../../feedpoint_wiring.png)
+
 ## Driving Parameters
 
 | Parameter | Default | Range | Description |

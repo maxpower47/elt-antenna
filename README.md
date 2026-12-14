@@ -129,6 +129,9 @@ These exact element and hairpin dimensions were **built and verified with a VNA 
 > **Receive-Only Frequency:** `121.5 MHz` is the international aviation distress frequency — **never transmit with a radio on `121.5 MHz`**. If you want to verify tuning on your own build, sweep it on the bench with a milliwatt **VNA (e.g., NanoVNA)** or test receive null/front-to-back performance on a local aviation ATIS/AWOS or authorized practice beacon.
 
 ### Feedpoint & Hairpin Wiring Summary
+
+![Driven Element Feedpoint and 5.0" Hairpin Match Wiring Diagram](feedpoint_wiring.png)
+
 1. **Prep the blades:** Use tin snips to **trim the sharp corners off all 6 outer tape-measure ends** so they're far less likely to snag gear or nick fingers (optionally wrap the tips with electrical tape or heat-shrink as well). On the two **inner driven ends**, sand off `~1/2"` of paint down to bright bare steel and pre-tin both pads with rosin-core solder.
 2. **Solder coax & hairpin:** Snap RG-8X coax into `RearHub`'s rear strain-relief clip. Solder the **coax center conductor** to one driven blade and the **braided shield** to the other blade across the `0.5"` divider. Solder the **`5"` hairpin match wire** across those same two pads (bridging the `0.5"` gap).
 3. **Route & cover:** Press both hairpin legs into `RearHub`'s molded underside side C-clips and hook the loop apex into the front J-hook (keep it in a smooth, gentle U — don't tightly double it back on itself). Snap `FeedCover` straight up onto `RearHub` until both wings click over the barrel.
@@ -158,6 +161,7 @@ These exact element and hairpin dimensions were **built and verified with a VNA 
 elt-antenna/
 ├── README.md                 # Complete build, cut-list, and field guide
 ├── boom_diagram.png          # Boom, spacing, and element cut diagram
+├── feedpoint_wiring.png      # Driven feedpoint & 5.0" hairpin wiring diagram
 ├── LICENSE                   # CC BY-SA 4.0 license
 ├── all_parts_plate.3mf       # Single-plate 3MF with all 9 core antenna parts
 ├── accessories_plate.3mf     # Single-plate support-free 3MF with all 6 accessories
@@ -171,6 +175,7 @@ elt-antenna/
 └── scripts/
     ├── bake_bambu_3mf.py     # Bakes Bambu Studio X2D PETG settings into 3MFs
     ├── generate_boom_diagram.py # Generates boom_diagram.png
+    ├── generate_feedpoint_diagram.py # Generates feedpoint_wiring.png
     └── print_profiles.json   # Declarative global & per-object 3MF settings
 ```
 
