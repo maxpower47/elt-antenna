@@ -1,6 +1,6 @@
 # Radio Mount (3/4" PVC Boom Belt-Clip Dock)
 
-Universal flat-on-top handheld radio mount for a horizontal **3/4" Schedule 40 PVC** antenna boom (`26.67 mm` / `1.050"` OD), sized for a **Quansheng UV-K1** belt clip and compatible with most standard HT belt clips.
+Universal flat-on-top handheld radio mount for a horizontal **3/4" Schedule 40 PVC** antenna boom (`26.67 mm` / `1.050"` OD), sized for a **Quansheng UV-K1** belt clip (ideal for one-handed viewing of **[F4HWN Fusion](https://github.com/armel/uv-k1-k5v3-firmware-custom)**'s **Signal Finder** app while sweeping) and compatible with most standard HT belt clips.
 
 ![Radio Mount 4-View Preview](preview.png)
 
