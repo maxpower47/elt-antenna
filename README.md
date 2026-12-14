@@ -1,6 +1,6 @@
 # 121.5 MHz ELT Direction-Finding Tape-Measure Yagi
 
-100% 3D-printed, tool-free parametric CAD parts (modeled in [SolidCraft](https://github.com/bherbruck/solidcraft)) for a folding 3-element **121.5 MHz** tape-measure Yagi directional antenna built on **3/4" Schedule 40 PVC** (`26.67 mm` / `1.050"` OD) for Civil Air Patrol ELT beacon direction finding and amateur radio foxhunting.
+100% 3D-printed, tool-free parametric CAD parts (modeled in [SolidCraft](https://github.com/bherbruck/solidcraft)) for a folding 3-element **121.5 MHz** tape-measure Yagi directional antenna built on **3/4" Schedule 40 PVC** (`26.67 mm` / `1.050"` OD) for ELT beacon direction finding, search-and-rescue training, and amateur radio foxhunting.
 
 **Highlights:**
 - **Zero metal fasteners:** Every hub, hinge, locking collar, feedpoint cover, handle, and mount uses printed snap-fits, 4-finger zip-tie collets, and standard `4.8 mm` (50 lb) nylon zip ties.
@@ -108,7 +108,7 @@ These exact element and hairpin dimensions were **built and verified with a VNA 
 | **Hairpin Match** | `1` wire loop (`14–16 AWG`) | **`5.0"`** (`127 mm`) | Snaps cleanly into `RearHub`'s molded underside clips; verified resonant on `121.5 MHz` with a NanoVNA |
 
 > [!CAUTION]
-> **Receive-Only Frequency:** `121.5 MHz` is the international aviation distress frequency — **never transmit with a radio on `121.5 MHz`**. If you want to verify tuning on your own build, sweep it on the bench with a milliwatt **VNA (e.g., NanoVNA)** or test receive null/front-to-back performance on a local aviation ATIS/AWOS or authorized CAP practice beacon.
+> **Receive-Only Frequency:** `121.5 MHz` is the international aviation distress frequency — **never transmit with a radio on `121.5 MHz`**. If you want to verify tuning on your own build, sweep it on the bench with a milliwatt **VNA (e.g., NanoVNA)** or test receive null/front-to-back performance on a local aviation ATIS/AWOS or authorized practice beacon.
 
 ### Feedpoint & Hairpin Wiring Summary
 1. **Prep the blades:** Use tin snips to **trim the sharp corners off all 6 outer tape-measure ends** so they're far less likely to snag gear or nick fingers (optionally wrap the tips with electrical tape or heat-shrink as well). On the two **inner driven ends**, sand off `~1/2"` of paint down to bright bare steel and pre-tin both pads with rosin-core solder.
@@ -130,7 +130,7 @@ These exact element and hairpin dimensions were **built and verified with a VNA 
 6. **Field Pre-Check:**
    - Test fold/unfold (`180°` boom hinge + `FoldClip` + `FoldingHandle` `0°`/`45°` deadbolt + tape-blade stowage loops).
    - **Compass deviation check:** Before relying on on-boom bearings for triangulation, compare on-boom vs. arm's-length bearings at N, E, S, and W to verify the steel reflector blade and HT speaker magnet aren't pulling your compass needle (see [parts/compass-mount/README.md](parts/compass-mount/README.md)).
-   - Verify front-to-back ratio and sharp null on a local VHF aviation ATIS/AWOS or authorized CAP practice beacon.
+   - Verify front-to-back ratio and sharp null on a local VHF aviation ATIS/AWOS or authorized practice beacon.
 
 ---
 
@@ -158,4 +158,4 @@ elt-antenna/
 
 ## License
 
-Licensed under **[CC BY-SA 4.0](LICENSE)** — free for Civil Air Patrol squadrons, ground teams, and amateur radio builders to print, adapt, and share with attribution.
+Licensed under **[CC BY-SA 4.0](LICENSE)** — free for search-and-rescue teams, aviation safety volunteers, and amateur radio builders to print, adapt, and share with attribution.

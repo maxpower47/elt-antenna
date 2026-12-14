@@ -1,6 +1,6 @@
 # AGENTS.md — ELT Antenna CAD & Publishing Guide
 
-This repository contains parametric 3D-printable CAD parts (designed in **SolidCraft**) for a 121.5 MHz Civil Air Patrol ELT direction-finding tape-measure Yagi antenna.
+This repository contains parametric 3D-printable CAD parts (designed in **SolidCraft**) for a 121.5 MHz ELT direction-finding tape-measure Yagi antenna.
 
 ---
 
@@ -73,7 +73,7 @@ elt-antenna/
 
 - **Instance:** `https://thingport.maxpower47.duckdns.org` (MCP Streamable HTTP endpoint: `/api/mcp`).
 - **Default category:** `Electronics` (`category_id: "cmwkumokl002111vl4voxf8eh"`).
-- **Existing tags to reuse:** `Radio`, `Hamradio`, `Amatureradio`, `Ht`, `Mount`, `Holder`, `Clip`, `Pvc`, `Yagi`, `Elt`, `Cap`, `Nosupports`, `Petg`.
+- **Existing tags to reuse:** `Radio`, `Hamradio`, `Amatureradio`, `Ht`, `Mount`, `Holder`, `Clip`, `Pvc`, `Yagi`, `Elt`, `Nosupports`, `Petg`.
 
 ### Why we use `scripts/upload_to_thingport.py`
 Thingport's file/image MCP tools (`upload_model`, `add_model_files`, `edit_model_images`) only accept inline **base64** payloads (up to 24 MB per call), not local file paths. **Do not** stream multi-megabyte base64 strings through LLM tool calls, and **never** read the user's MCP configuration files to extract tokens. Instead:

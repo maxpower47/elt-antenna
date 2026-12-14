@@ -7,7 +7,7 @@ A 1-piece, **100% plastic (zero metal), support-free** elevated baseplate compas
 ## Features
 
 - **Universal `54–62 mm` Baseplate Fit with `0.0°` Boom Alignment:**
-  - Fits all popular CAP / orienteering baseplate compasses — **Silva Starter / Polaris (`54 mm`)**, **Suunto A-10 (`56 mm`)**, **Suunto A-30 (`57 mm`)**, **Silva Ranger (`60 mm`)**, and **Suunto M-3 (`61 mm`)** — without reprinting.
+  - Fits all popular orienteering / field baseplate compasses — **Silva Starter / Polaris (`54 mm`)**, **Suunto A-10 (`56 mm`)**, **Suunto A-30 (`57 mm`)**, **Silva Ranger (`60 mm`)**, and **Suunto M-3 (`61 mm`)** — without reprinting.
   - **Left Rigid Datum Straightedge L-Rail:** Full-length precision straightedge dead-parallel to the PVC boom axis with a `4.5 mm` upper retaining overhang (`4.2 mm` acrylic baseplate slot).
   - **Right Wishbone Compliant Spring Clamp:** A `~38 mm` tapered constant-stress cantilever PETG leaf spring printed in continuous `XY` perimeter loops (`~1.3%` peak strain) presses any `54–62 mm` compass firmly against the datum straightedge with a `45°` beveled snap-in lip and a **`+5.5 mm` outward thumb-release tab** for instant one-handed insertion or removal.
   - **100% Captured in Vertical Polarization:** Overhanging retaining lips on both sides hold the compass securely even when rotating the Yagi `90°` onto its side (vertical polarization) or hiking through brush.

@@ -1,6 +1,6 @@
 # Reflector & Director Element Hubs (3/4" PVC Tape-Measure Yagi)
 
-Compact, tool-free 3D-printable element hubs for the **reflector** (double-socket through-boom tee) and **director** (single-socket closed-nose end cap) of a 3-element 121.5 MHz Civil Air Patrol ELT direction-finding tape-measure Yagi on a **3/4" Schedule 40 PVC** boom (`26.67 mm` / `1.050"` OD).
+Compact, tool-free 3D-printable element hubs for the **reflector** (double-socket through-boom tee) and **director** (single-socket closed-nose end cap) of a 3-element 121.5 MHz ELT direction-finding tape-measure Yagi on a **3/4" Schedule 40 PVC** boom (`26.67 mm` / `1.050"` OD).
 
 Designed to match the visual language and hardware-free clamping system of [driven-hinge-hub](../driven-hinge-hub/), each hub holds a **single continuous 1" (`25.4 mm`) steel tape measure blade** cleanly across an offset curved underside saddle (`Ø35.0 mm`, `5 mm` below the PVC axis so the curved blade completely clears the hub barrel and collets) with **5 transverse curved grip ribs**, **1 open-notched `6.2 mm` zip-tie groove per side**, **matching top blade-tip stowage loops**, and **4-finger flexible PVC collets** with 8 internal axial grip ridges and sacrificial breakaway print tie-bridges.
 

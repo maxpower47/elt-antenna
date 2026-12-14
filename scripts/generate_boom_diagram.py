@@ -21,9 +21,9 @@ CARD_BORDER = (226, 232, 240)
 GRID_FAINT = (241, 245, 249)
 TEXT_DARK = (15, 23, 42)
 TEXT_MUTED = (71, 85, 105)
-CAP_BLUE = (29, 78, 216)
-CAP_BLUE_LIGHT = (219, 234, 254)
-CAP_BLUE_DARK = (30, 58, 138)
+HUB_BLUE = (29, 78, 216)
+HUB_BLUE_LIGHT = (219, 234, 254)
+HUB_BLUE_DARK = (30, 58, 138)
 PVC_FILL = (226, 232, 240)
 PVC_STROKE = (100, 116, 139)
 PVC_DIM = (51, 65, 85)
@@ -76,7 +76,7 @@ def draw_arrow_head(draw: ImageDraw.ImageDraw, tip, direction, color, size=10):
     draw.polygon(pts, fill=color)
 
 
-def draw_dim_h(draw: ImageDraw.ImageDraw, x0, x1, y, label, sublabel=None, color=CAP_BLUE_DARK, ext_from_y=None):
+def draw_dim_h(draw: ImageDraw.ImageDraw, x0, x1, y, label, sublabel=None, color=HUB_BLUE_DARK, ext_from_y=None):
     # Extension lines
     if ext_from_y is not None:
         ext_dir = 1 if y > ext_from_y else -1
@@ -309,8 +309,8 @@ def main():
     draw.rounded_rectangle(
         [mx(92), boom_y - hub_h * 0.58, mx(148), boom_y + hub_h * 0.58],
         radius=6 * S,
-        fill=CAP_BLUE_LIGHT,
-        outline=CAP_BLUE,
+        fill=HUB_BLUE_LIGHT,
+        outline=HUB_BLUE,
         width=2 * S,
     )
     # CompassMount (46 mm foot right ahead of ReflectorHub, inside 52.5 mm folded-clear zone!)
@@ -325,18 +325,18 @@ def main():
     draw.rounded_rectangle(
         [mx(520), boom_y - hub_h * 0.52, mx(544), boom_y + hub_h * 0.52],
         radius=4 * S,
-        fill=CAP_BLUE_LIGHT,
-        outline=CAP_BLUE,
+        fill=HUB_BLUE_LIGHT,
+        outline=HUB_BLUE,
         width=2 * S,
     )
 
-    # 4. Draw Core 3D-Printed Hubs (CAP Blue)
+    # 4. Draw Core 3D-Printed Hubs (Blue)
     def draw_hub(x0_mm, x1_mm, h=hub_h, r=7):
         draw.rounded_rectangle(
             [mx(x0_mm), boom_y - h / 2, mx(x1_mm), boom_y + h / 2],
             radius=r * S,
-            fill=CAP_BLUE_LIGHT,
-            outline=CAP_BLUE,
+            fill=HUB_BLUE_LIGHT,
+            outline=HUB_BLUE,
             width=int(2.5 * S),
         )
 
@@ -346,8 +346,8 @@ def main():
     draw.rounded_rectangle(
         [mx(x_ref_cl - 14), boom_y - hub_h * 0.85, mx(x_ref_cl + 14), boom_y + hub_h * 0.85],
         radius=5 * S,
-        fill=CAP_BLUE,
-        outline=CAP_BLUE_DARK,
+        fill=HUB_BLUE,
+        outline=HUB_BLUE_DARK,
         width=2 * S,
     )
 
@@ -357,8 +357,8 @@ def main():
     draw.rounded_rectangle(
         [mx(x_drv_cl - 16), boom_y - hub_h * 0.95, mx(x_drv_cl + 16), boom_y + hub_h * 0.95],
         radius=5 * S,
-        fill=CAP_BLUE,
-        outline=CAP_BLUE_DARK,
+        fill=HUB_BLUE,
+        outline=HUB_BLUE_DARK,
         width=2 * S,
     )
     # Highlight 0.5" insulating divider in center of Driven hub
@@ -403,7 +403,7 @@ def main():
         [mx(x_hinge_split - 18), boom_y - hub_h * 0.65, mx(x_hinge_split + 18), boom_y + hub_h * 0.65],
         radius=5 * S,
         fill=(191, 219, 254),
-        outline=CAP_BLUE_DARK,
+        outline=HUB_BLUE_DARK,
         width=int(2.5 * S),
     )
     # Hinge split red dashed line
@@ -422,8 +422,8 @@ def main():
     draw.rounded_rectangle(
         [mx(x_dir_cl - 14), boom_y - hub_h * 0.85, mx(x_dir_cl + 14), boom_y + hub_h * 0.85],
         radius=5 * S,
-        fill=CAP_BLUE,
-        outline=CAP_BLUE_DARK,
+        fill=HUB_BLUE,
+        outline=HUB_BLUE_DARK,
         width=2 * S,
     )
 
@@ -435,7 +435,7 @@ def main():
         166 * S,
         '19.5"  (495.3 mm)',
         "Reflector CL to Driven CL",
-        color=CAP_BLUE_DARK,
+        color=HUB_BLUE_DARK,
         ext_from_y=boom_y - ref_hh - 12 * S,
     )
     draw_dim_h(
@@ -445,7 +445,7 @@ def main():
         166 * S,
         '19.5"  (495.3 mm)',
         "Driven CL to Director CL",
-        color=CAP_BLUE_DARK,
+        color=HUB_BLUE_DARK,
         ext_from_y=boom_y - dir_hh - 12 * S,
     )
 
@@ -513,20 +513,20 @@ def main():
 
     # Hub / accessory callouts above/below boom
     center_text(mx(18), boom_y - 46 * S, "FoldingHandle", f_lbl, OPT_TEAL)
-    center_text(mx(120), boom_y + 34 * S, "RadioMount", f_lbl, CAP_BLUE_DARK)
+    center_text(mx(120), boom_y + 34 * S, "RadioMount", f_lbl, HUB_BLUE_DARK)
     center_text(mx(120), boom_y + 52 * S, "(slides on PVC)", f_small, TEXT_MUTED)
 
     # ReflectorHub label (above-right of ReflectorHub, cleanly clear of coax arch)
-    aligned_text(mx(x_ref_cl) + 22 * S, boom_y - 58 * S, "ReflectorHub", f_lbl, CAP_BLUE_DARK, align="left")
+    aligned_text(mx(x_ref_cl) + 22 * S, boom_y - 58 * S, "ReflectorHub", f_lbl, HUB_BLUE_DARK, align="left")
 
     center_text(mx(344), boom_y + 34 * S, "CompassMount", f_lbl, OPT_TEAL)
     center_text(mx(344), boom_y + 52 * S, "(52.5 mm folded-clear)", f_small, TEXT_MUTED)
 
-    center_text(mx(532), boom_y + 34 * S, "FoldClip", f_lbl, CAP_BLUE_DARK)
+    center_text(mx(532), boom_y + 34 * S, "FoldClip", f_lbl, HUB_BLUE_DARK)
     center_text(mx(532), boom_y - 54 * S, "RG-8X Coax", f_lbl, COAX_DARK)
 
     # RearHub + Hairpin callout (cleanly left of Driven blade, open white space!)
-    aligned_text(mx(x_drv_cl) - 24 * S, boom_y + 34 * S, "RearHub + FeedCover", f_lbl, CAP_BLUE_DARK, align="right")
+    aligned_text(mx(x_drv_cl) - 24 * S, boom_y + 34 * S, "RearHub + FeedCover", f_lbl, HUB_BLUE_DARK, align="right")
     aligned_text(mx(x_drv_cl) - 24 * S, boom_y + 52 * S, '5.0" Hairpin Match', f_small, HINGE_RED, align="right")
 
     # 180-deg Hinge + LockCollar callout (cleanly right of Front Boom extension line!)
@@ -534,7 +534,7 @@ def main():
     aligned_text(mx(x_front_boom_start) + 12 * S, boom_y + 52 * S, "FrontHinge + HingePin", f_small, TEXT_MUTED, align="left")
 
     # DirectorHub + Nose Bumper (cleanly left of Director blade, zero blade overlap!)
-    aligned_text(mx(x_dir_cl) - 24 * S, boom_y + 34 * S, "DirectorHub", f_lbl, CAP_BLUE_DARK, align="right")
+    aligned_text(mx(x_dir_cl) - 24 * S, boom_y + 34 * S, "DirectorHub", f_lbl, HUB_BLUE_DARK, align="right")
     aligned_text(mx(x_dir_cl) - 24 * S, boom_y + 52 * S, "w/ Nose Bumper", f_small, TEXT_MUTED, align="right")
 
     # 8. Bottom PVC Cut Length Bars (3 crystal-clear cut callouts aligned directly under each PVC pipe!)
@@ -580,7 +580,7 @@ def main():
     draw.line([(18 * S, 845 * S), (W - 18 * S, 845 * S)], fill=CARD_BORDER, width=2 * S)
 
     legend_items = [
-        (CAP_BLUE_LIGHT, CAP_BLUE, "Core Printed Hubs (Required)"),
+        (HUB_BLUE_LIGHT, HUB_BLUE, "Core Printed Hubs (Required)"),
         (OPT_TEAL_LIGHT, OPT_TEAL, "Optional Accessories"),
         (PVC_FILL, PVC_STROKE, '3/4" Sch 40 PVC Pipe'),
         (TAPE_FILL, TAPE_STROKE, '1" Steel Tape Blade (trimmed tips)'),
@@ -596,9 +596,9 @@ def main():
 
     # Beam direction arrow on bottom right
     bx0, bx1, by = 1480 * S, 1735 * S, foot_y + 9 * S
-    draw.line([(bx0, by), (bx1 - 10 * S, by)], fill=CAP_BLUE, width=4 * S)
-    draw_arrow_head(draw, (bx1, by), (1, 0), CAP_BLUE, size=14)
-    draw.text((bx0 + 6 * S, foot_y - 24 * S), "SIGNAL / BEAM DIRECTION", font=font(FONT_BOLD, 14), fill=CAP_BLUE)
+    draw.line([(bx0, by), (bx1 - 10 * S, by)], fill=HUB_BLUE, width=4 * S)
+    draw_arrow_head(draw, (bx1, by), (1, 0), HUB_BLUE, size=14)
+    draw.text((bx0 + 6 * S, foot_y - 24 * S), "SIGNAL / BEAM DIRECTION", font=font(FONT_BOLD, 14), fill=HUB_BLUE)
 
     # Downsample cleanly 2x -> 1x with LANCZOS for crisp anti-aliasing
     final = img.resize((W // S, H // S), Image.Resampling.LANCZOS)
