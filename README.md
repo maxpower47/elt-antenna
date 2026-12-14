@@ -82,10 +82,7 @@ You can print the entire deluxe kit in **two `256 × 256 mm` plates** (or print 
 
 Calculated directly from each hub's internal pipe-stop coordinates for **`19.5"` (`495.3 mm`, `~0.20 λ`) center-to-center element spacing**, assuming `ReflectorHub` is mounted with its flat `90°` internal pipe-stop side (`+Y`, tapered front blade guide cheek) facing **forward** toward `RearHub`:
 
-```text
-  [FoldingHandle] === (ReflectorHub) ====== Rear Boom ====== (RearHub | Hinge | FrontHinge) ==== Front Boom ==== (DirectorHub)
-                            | <----------- 19.5" (495.3 mm) ----------> | <------------- 19.5" (495.3 mm) -------------> |
-```
+![121.5 MHz ELT Yagi Boom and Element Cut Diagram](boom_diagram.png)
 
 | PVC Pipe Section | Cut Length (mm) | Cut Length (in) | Exact Socket Seating (Each End) | Exposed PVC |
 |---|---|---|---|---|
@@ -142,6 +139,7 @@ These exact element and hairpin dimensions were **built and verified with a VNA 
 ```text
 elt-antenna/
 ├── README.md                 # Complete build, cut-list, and field guide
+├── boom_diagram.png          # Boom, spacing, and element cut diagram
 ├── LICENSE                   # CC BY-SA 4.0 license
 ├── all_parts_plate.3mf       # Single-plate 3MF with all 9 core antenna parts
 ├── accessories_plate.3mf     # Single-plate support-free 3MF with all 6 accessories
@@ -154,6 +152,7 @@ elt-antenna/
 │       └── preview.png       # Multi-view shaded engineering preview
 └── scripts/
     ├── bake_bambu_3mf.py     # Bakes Bambu Studio X2D PETG settings into 3MFs
+    ├── generate_boom_diagram.py # Generates boom_diagram.png
     └── print_profiles.json   # Declarative global & per-object 3MF settings
 ```
 
