@@ -71,4 +71,4 @@ Also included:
 
 - **Orientation:** All `.3mf` files are pre-oriented on their flat print faces at `Z = 0` centered on the `256 × 256 mm` bed.
 - **Settings:** **PETG** (or ASA), `0.20 mm` layer height, `4` wall loops, `5` top/bottom shells, `30%` gyroid infill (`25%` gyroid on `FeedCover`; `100%` `zig-zag` + `10` wall loops on `HingePin`). `outer_only` brim on `RearHub`, `FrontHinge`, and `LockCollar`; no brim on `FeedCover` or `HingePin`.
-- **Supports:** `FrontHinge`, `FeedCover`, and `HingePin` print **100% support-free**. `RearHub` and `LockCollar` use **Auto Tree Supports (On Build Plate Only)** for `RearHub`'s horizontal cross-arms and `LockCollar`'s closed `360°` front ring arch (with build-plate-only supports keeping the internal push-button rocker slots clean).
+- **Supports:** `FrontHinge`, `FeedCover`, and `HingePin` print **100% support-free**. `RearHub` and `LockCollar` use **Auto Tree Supports (On Build Plate Only)** for `RearHub`'s horizontal cross-arms and `LockCollar`'s closed `360°` front ring arch (with build-plate-only supports keeping the internal bayonet channels and cantilever snap-arm slot clean).

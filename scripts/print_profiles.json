@@ -295,6 +295,35 @@
           "brim_type": "no_brim"
         }
       }
+    },
+    "accessories_plate.3mf": {
+      "title": "ELT Antenna - All Field Accessories Plate (100% Support-Free)",
+      "plate_name": "ELT Antenna Accessories (PETG)",
+      "global": {
+        "sparse_infill_density": "30%",
+        "sparse_infill_pattern": "gyroid",
+        "wall_loops": "4",
+        "enable_support": "0",
+        "brim_type": "outer_only"
+      },
+      "objects": {
+        "CompassMount": {
+          "sparse_infill_density": "25%",
+          "brim_type": "no_brim"
+        },
+        "GripLatch": {
+          "sparse_infill_density": "100%",
+          "sparse_infill_pattern": "zig-zag",
+          "wall_loops": "6",
+          "brim_type": "no_brim"
+        },
+        "PivotPin": {
+          "sparse_infill_density": "100%",
+          "sparse_infill_pattern": "zig-zag",
+          "wall_loops": "10",
+          "brim_type": "no_brim"
+        }
+      }
     }
   }
 }

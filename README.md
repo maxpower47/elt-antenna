@@ -1,71 +1,158 @@
-# 121.5 MHz ELT Direction-Finding Tape Measure Yagi
+# 121.5 MHz ELT Direction-Finding Tape-Measure Yagi
 
-3D-printed parametric parts (modeled in [SolidCraft](https://github.com/bherbruck/solidcraft)) for a homemade 121.5 MHz tape measure Yagi directional antenna built on a **3/4" Schedule 40 PVC** boom (`26.67 mm` / `1.050"` OD) for Civil Air Patrol ELT beacon direction finding.
+100% 3D-printed, tool-free parametric CAD parts (modeled in [SolidCraft](https://github.com/bherbruck/solidcraft)) for a folding 3-element **121.5 MHz** tape-measure Yagi directional antenna built on **3/4" Schedule 40 PVC** (`26.67 mm` / `1.050"` OD) for Civil Air Patrol ELT beacon direction finding and amateur radio foxhunting.
 
-## Repository Structure
+**Highlights:**
+- **Zero metal fasteners:** Every hub, hinge, locking collar, feedpoint cover, handle, and mount uses printed snap-fits, 4-finger zip-tie collets, and standard `4.8 mm` (50 lb) nylon zip ties.
+- **Packs flat for field carry:** Folds `180°` at the driven hub down to `~24"` (`61 cm`) long, stows all 6 steel tape-measure blades into integrated top loops, and slides straight onto backpack MOLLE webbing.
+- **Print-ready & fully parametric:** Every `.3mf` is pre-oriented at `Z = 0` and pre-baked for **Bambu Studio (X2D, `0.4 mm` PETG)**, with `.step` CAD and parametric `.sc` source files included for easy customization.
 
-Each printed component lives in its own self-contained folder under `parts/`:
+---
 
-```text
-parts/
-└── <part-name>/
-    ├── README.md        # Dimensions, driving parameters, and print notes
-    ├── <part>.sc        # SolidCraft parametric source design
-    ├── <part>.3mf       # Print-ready mesh (pre-oriented on print face at Z = 0)
-    ├── <part>.step      # STEP CAD exchange file
-    └── preview.png      # Multi-view shaded engineering preview
-```
+## Parts Overview
 
-## Parts
+### Core Antenna Parts (Required)
 
-| [Driven Element Hub & Hinge v3](parts/driven-hinge-hub/) | [Reflector & Director Hubs](parts/element-hubs/) | [Folding 45° DF Handle](parts/folding-handle/) |
+| [Driven Element Hub & Hinge v3](parts/driven-hinge-hub/) | [Reflector & Director Hubs](parts/element-hubs/) |
+| :---: | :---: |
+| [![Driven Element Hub & Hinge v3](parts/driven-hinge-hub/cover_1.png)](parts/driven-hinge-hub/) | [![Reflector & Director Hubs](parts/element-hubs/cover_1.png)](parts/element-hubs/) |
+| **[Folded Boom Retention Clip](parts/fold-clip/)** | **[3/4" PVC Boom Radio Mount](parts/radio-mount/)** |
+| [![Folded Boom Retention Clip](parts/fold-clip/cover_1.png)](parts/fold-clip/) | [![3/4" PVC Boom Radio Mount](parts/radio-mount/cover_1.png)](parts/radio-mount/) |
+
+### Optional Field Accessories
+
+| [Folding 45° DF Handle](parts/folding-handle/) | [MOLLE Backpack Carrier Clip](parts/molle-mount/) | [Baseplate Compass Mount](parts/compass-mount/) |
 | :---: | :---: | :---: |
-| [![Driven Element Hub & Hinge v3](parts/driven-hinge-hub/cover_1.png)](parts/driven-hinge-hub/) | [![Reflector & Director Hubs](parts/element-hubs/cover_1.png)](parts/element-hubs/) | [![Folding 45° DF Handle](parts/folding-handle/cover_1.png)](parts/folding-handle/) |
-| **[Folded Boom Retention Clip](parts/fold-clip/)** | **[3/4" PVC Boom Radio Mount](parts/radio-mount/)** | **[MOLLE Backpack Carrier Clip](parts/molle-mount/)** |
-| [![Folded Boom Retention Clip](parts/fold-clip/cover_1.png)](parts/fold-clip/) | [![3/4" PVC Boom Radio Mount](parts/radio-mount/cover_1.png)](parts/radio-mount/) | [![MOLLE Backpack Carrier Clip](parts/molle-mount/cover_1.png)](parts/molle-mount/) |
-| **[Baseplate Compass Mount](parts/compass-mount/)** | | |
-| [![Baseplate Compass Mount](parts/compass-mount/cover_1.png)](parts/compass-mount/) | | |
+| [![Folding 45° DF Handle](parts/folding-handle/cover_1.png)](parts/folding-handle/) | [![MOLLE Backpack Carrier Clip](parts/molle-mount/cover_1.png)](parts/molle-mount/) | [![Baseplate Compass Mount](parts/compass-mount/cover_1.png)](parts/compass-mount/) |
 
-| Part | Description | Status |
+### Part Details
+
+| Part | Group | Description |
 |---|---|---|
-| [radio-mount](parts/radio-mount/) | Standalone tool-free snap-on 3/4" PVC C-clip with captive zip-tie channels and universal flat-on-top HT belt-clip dock (slides freely along the rear handle PVC pipe for ideal balance) | Ready to print |
-| [driven-hinge-hub](parts/driven-hinge-hub/) | 3/4" PVC-cross-style driven element hub (`0.5"` center divider, blade stowage loops, RG-8X strain relief, molded hairpin match clips & snap-on `FeedCover` shielding solder joints + hairpin) and 100% 3D-printed effortless 185°-folding boom hinge with 1-piece heavy-wall closed-`360°` helical-cam bayonet `LockCollar` (integral curved cantilever snap-arm) & horizontal snap-barb pin | Ready to print |
-| [element-hubs](parts/element-hubs/) | Compact `76 mm` 3/4" PVC reflector (double-socket tee with self-supporting internal pipe stop & top arched-overpass RG-8X coax guide above the blade stowage zone) and director (single-socket end hub with `25 mm` chamfered ground-rest nose bumper) hubs for single-piece 1" tape measure blades with offset unobstructed curved saddle, 5 grip ribs, zip-tie grooves & matching top stowage loops | Ready to print |
-| [fold-clip](parts/fold-clip/) | 1-piece support-free 90°-rotating retention clip that zip-ties loosely to one boom pipe and swings up to snap-capture the folded second pipe (`0.50"–0.57"` gap compliant, captive curved zip-tie tunnel) | Ready to print |
-| [folding-handle](parts/folding-handle/) | 100% support-free compact folding 45° ergonomic DF handle with `50 mm` 4-finger PVC collet, flared flat chamfered pommel, and captive sliding deadbolt locking both deployed (`45°`) and folded flat (`0°`) under the rear pipe | Ready to print |
-| [molle-mount](parts/molle-mount/) | 1-piece support-free 3/4" PVC snap-on backpack MOLLE/PALS carrier with dual `1.5"`-pitch top-entry slats (engages 2 full `1"` PALS rows), `45°` anti-bounce retention bumps, dual recessed zip-tie grooves, and a `Ø5.5 mm` paracord/shock-cord eyelet | Ready to print |
-| [compass-mount](parts/compass-mount/) | 1-piece zero-metal, support-free elevated baseplate compass dock with compact `46 mm` PVC foot (clears folded `DirectorHub` ahead of `ReflectorHub`) + `45°` swept `84 mm` cantilevered deck supporting the heavy rotating bezel above `ReflectorHub`'s coax arch (`54–62 mm` Silva/Suunto baseplates via datum L-rail + wishbone spring clamp & thumb-release tab) | Ready to print |
+| [driven-hinge-hub](parts/driven-hinge-hub/) | **Core** | 3/4" PVC driven element hub (`0.5"` insulating divider, top blade stowage loops, RG-8X strain relief, molded hairpin match clips, snap-on `FeedCover`) and 100% printed 185°-folding boom hinge with heavy-wall closed-`360°` helical-cam bayonet `LockCollar` (cantilever snap-arm) & horizontal snap-barb `HingePin` |
+| [element-hubs](parts/element-hubs/) | **Core** | Compact `76 mm` `ReflectorHub` (through-boom double-socket tee with self-supporting internal pipe stop & top arched-overpass RG-8X coax guide) and `DirectorHub` (single-socket end cap with `25 mm` ground-rest nose bumper) for single-piece 1" tape blades |
+| [fold-clip](parts/fold-clip/) | **Core** | 1-piece support-free 90°-rotating retention clip that zip-ties loosely to the rear boom and swings up to snap-capture the folded front boom (`0.50"–0.57"` gap compliant) |
+| [radio-mount](parts/radio-mount/) | **Core** | Standalone snap-on 3/4" PVC C-clip with captive zip-tie channels and universal flat-on-top HT belt-clip dock (sized for Quansheng UV-K1 and standard HT clips; slides freely along the rear handle pipe for ideal balance) |
+| [folding-handle](parts/folding-handle/) | **Optional** | 100% support-free ergonomic folding 45° pistol grip (`50 mm` 4-finger PVC collet, seamless single-loft clevis, flared pommel, and horizontal-grain click-detent `GripLatch` locking both deployed at `45°` and folded flat at `0°` under the rear pipe) |
+| [molle-mount](parts/molle-mount/) | **Optional** | 1-piece support-free 3/4" PVC snap-on backpack MOLLE/PALS carrier with dual `1.5"`-pitch top-entry slats (2 full `1"` PALS rows), `45°` anti-bounce bumps, dual zip-tie grooves, and a `Ø5.5 mm` shock-cord eyelet |
+| [compass-mount](parts/compass-mount/) | **Optional** | 1-piece zero-metal, support-free elevated baseplate compass dock (`46 mm` PVC foot clearing folded `DirectorHub` + `45°` swept `84 mm` deck supporting the rotating bezel above `ReflectorHub`'s coax arch; fits `54–62 mm` Silva/Suunto baseplates) |
 
-## Print Plates
+---
 
-- **[all_parts_plate.3mf](all_parts_plate.3mf)** — Core 9 antenna parts (`RearHub`, `FrontHinge`, `LockCollar`, `FeedCover`, `HingePin`, `RadioMount`, `ReflectorHub`, `DirectorHub`, and `FoldClip`) arranged non-overlapping on one `256 × 256 mm` Bambu Studio X2D PETG plate at `Z = 0` with per-object slicer overrides.
-- **[parts/folding-handle/folding_handle_all.3mf](parts/folding-handle/folding_handle_all.3mf)** — All 4 `folding-handle` parts (`HandleBase`, `HandleGrip`, `GripLatch`, `PivotPin`) arranged on one **100% support-free** Bambu Studio X2D PETG plate at `Z = 0`.
+## Bill of Materials (Non-Printed Hardware)
 
-## Boom Assembly & 3/4" PVC Pipe Cut List
+| Item | Qty / Spec | Notes |
+|---|---|---|
+| **3/4" Schedule 40 PVC Pipe** | `1×` 5 ft stick (`1.050"` / `26.67 mm` OD) | Cuts all 3 boom sections with room to spare (`~49"–51"` total) |
+| **1" Steel Tape Measure** | `1×` 16–25 ft tape (`25.4 mm` blade) | Standard curved yellow/matte blade (`~135"` / `11.3 ft` used total) |
+| **Black UV-Resistant Zip Ties** | `~20–24×` **`4.8 mm` (50 lb)**, `8"` or `11"` | `10` for PVC collets, `8` for tape blades, `1` for `FoldClip`, `2–6` for `RadioMount` / `MolleMount` / `CompassMount` |
+| **RG-8X (Mini-8) Coax** | `~3.5–4 ft` (`~6.15 mm` OD) | Fits the `6.3 mm` snap-in strain-relief clips on `RearHub` and `ReflectorHub`; terminate with connector matching your HT (e.g., SMA-Female for UV-K1, or BNC + offset attenuator) |
+| **Hairpin Match Wire** | `~6"` of **`14–16 AWG`** insulated copper wire (`~3 mm` OD) | Solid or stranded; snaps cleanly into `RearHub`'s molded underside clips |
+| **Blade-Tip Protection** | Electrical tape, heat-shrink, or Plasti Dip | Strongly recommended to cover the 6 sharp cut steel tape ends |
+| **Tools** | PVC cutter/saw, tin snips, sandpaper/file, soldering iron + rosin-core solder, flush cutters | Flush cutters snip the sacrificial breakaway tie-bridges inside the 4-finger collets |
 
-Calculated directly from each hub's internal pipe-stop coordinates for **`19.5"` (`495.3 mm`) center-to-center element spacing** (Reflector ↔ Driven = `19.5"`, Driven ↔ Director = `19.5"`), assuming `ReflectorHub` is mounted with its flat `90°` internal pipe-stop side (`+Y`, tapered front blade guide cheek) facing **forward** toward the driven hub:
+---
+
+## Ready-to-Print Plates & Slicer Settings
+
+You can print the entire deluxe kit in **two `256 × 256 mm` plates** (or print any individual part from `parts/<part-name>/`):
+
+| Plate File | Included Bodies | Supports? | Est. PETG |
+|---|---|---|---|
+| **[all_parts_plate.3mf](all_parts_plate.3mf)** | All **9 core parts**: `RearHub`, `FrontHinge`, `LockCollar`, `FeedCover`, `HingePin`, `ReflectorHub`, `DirectorHub`, `FoldClip`, `RadioMount` | Tree (build plate only) on `RearHub`, `LockCollar`, `ReflectorHub`, `DirectorHub`; **none** on the other 5 | `~360–440 g` |
+| **[accessories_plate.3mf](accessories_plate.3mf)** | All **6 optional accessory parts**: `HandleBase`, `HandleGrip`, `GripLatch`, `PivotPin`, `MolleMount`, `CompassMount` | **100% Support-Free** (`enable_support: 0`) | `~240–295 g` |
+| [parts/folding-handle/folding_handle_all.3mf](parts/folding-handle/folding_handle_all.3mf) | Just the 4 `folding-handle` parts (`HandleBase`, `HandleGrip`, `GripLatch`, `PivotPin`) | **100% Support-Free** | `~135–165 g` |
+
+### Printing Notes (Bambu Studio & Other Slicers)
+- **Material:** Plain **PETG** or **ASA** is recommended for outdoor durability, RF transparency at `121.5 MHz`, and springy snap-fit retention. Avoid PLA (brittle snap clips, softens in hot vehicles).
+- **Using PETG-CF:** Works well on rigid parts (`FrontHinge`, `ReflectorHub`, `DirectorHub`, `HandleBase`, `HandleGrip`), but **avoid carbon-fiber filament on `RearHub` & `FeedCover`** (chopped carbon fibers are RF-lossy at VHF and can detune the feedpoint/hairpin match) and on flexing snap parts (**`LockCollar`, `HingePin`, `FoldClip`, `RadioMount`, `MolleMount`, `CompassMount`, `GripLatch`, `PivotPin`**).
+- **Using PrusaSlicer / OrcaSlicer / Cura or another Bambu printer:** Every `.3mf` is pre-oriented at `Z = 0` with **Bambu Lab X2D (`0.4 mm` PETG)** settings baked in. In other slicers (or for P1S/X1C/A1), import geometry from the `.3mf` (or `.step`) and apply:
+  - **Layer height:** `0.20 mm` | **Walls:** `4` loops | **Top/Bottom shells:** `5` layers
+  - **Infill:** `30%` gyroid on structural hubs/handle/MOLLE (`25%` gyroid on `FeedCover`, `RadioMount`, `CompassMount`); **`100%` rectilinear (`zig-zag`)** on **`HingePin` (`10` walls)**, **`PivotPin` (`10` walls)**, and **`GripLatch` (`6` walls)**
+  - **Supports:** **Tree (build plate only)** on **`RearHub`, `LockCollar`, `ReflectorHub`, `DirectorHub`** — **NO supports** on all other parts
+  - **Brim:** `8 mm` **outer-only brim** on tall/slotted collet parts (keeps brim out of internal slits, latch channels, and detent slots)
+
+---
+
+## 3/4" PVC Boom Cut List (`19.5"` Element Spacing)
+
+Calculated directly from each hub's internal pipe-stop coordinates for **`19.5"` (`495.3 mm`, `~0.20 λ`) center-to-center element spacing**, assuming `ReflectorHub` is mounted with its flat `90°` internal pipe-stop side (`+Y`, tapered front blade guide cheek) facing **forward** toward `RearHub`:
 
 ```text
-  [Handle] === (ReflectorHub) ====== Rear Boom ====== (RearHub | Hinge | FrontHinge) ==== Front Boom ==== (DirectorHub)
-                     | <----------- 19.5" (495.3 mm) ----------> | <------------- 19.5" (495.3 mm) -------------> |
+  [FoldingHandle] === (ReflectorHub) ====== Rear Boom ====== (RearHub | Hinge | FrontHinge) ==== Front Boom ==== (DirectorHub)
+                            | <----------- 19.5" (495.3 mm) ----------> | <------------- 19.5" (495.3 mm) -------------> |
 ```
 
 | PVC Pipe Section | Cut Length (mm) | Cut Length (in) | Exact Socket Seating (Each End) | Exposed PVC |
 |---|---|---|---|---|
 | **Rear Boom** (`ReflectorHub` → `RearHub`) | **`553.8 mm`** | **`21 13/16"`** (`21.80"`) | `43.5 mm` (`1.71"`) into `ReflectorHub` front flat stop + `106.5 mm` (`4.19"`) through `RearHub` (`60.5 mm` past driven CL) | `403.8 mm` (`15 7/8"`) |
 | **Front Boom** (`FrontHinge` → `DirectorHub`) | **`427.8 mm`** | **`16 13/16"`** (`16.84"`) | `64.0 mm` (`2.52"`) into `FrontHinge` stop (`77.5 mm` ahead of driven CL) + `55.5 mm` (`2.19"`) into `DirectorHub` (`10.0 mm` past director CL) | `308.3 mm` (`12 1/8"`) |
-| **Rear Handle** (behind `ReflectorHub`) | **`254–305 mm`** | **`10"–12"`** *(preference)* | `38.2 mm` (`1.50"`) into `ReflectorHub` rear `45°` internal cone stop | `~8.5"–10.5"` |
+| **Rear Handle** (`HandleBase` → `ReflectorHub`) | **`254–305 mm`** | **`10"–12"`** *(preference)* | `38.2 mm` (`1.50"`) into `ReflectorHub` rear stop + `50.0 mm` (`1.97"`) into `HandleBase` | `~6.5"–8.5"` *(for sliding `RadioMount`)* |
 
-### Notes & Custom Spacing Formulas
-- **Total 3/4" Sch 40 PVC needed:** `~49"–51"` (`~1.25–1.30 m`) — cuts easily from one standard 5 ft or 10 ft stick.
-- **If `ReflectorHub` is flipped 180°** (coax guide facing rearward toward the handle): the rear boom seats against the `45°` cone stop instead of the flat stop (`3.8 mm` earlier), so cut the **Rear Boom** to **`550.0 mm` (`21 5/8"`)**.
-- **For any other center-to-center element spacing $S$ (in mm):**
-  - $\text{Rear Boom} = S + 58.5\text{ mm}$ (`S + 2.304"`) *(standard orientation; or $S + 54.7\text{ mm}$ if `ReflectorHub` is flipped)*
-  - $\text{Front Boom} = S - 67.5\text{ mm}$ (`S - 2.657"`)
-- **Assembled & folded lengths (at `19.5"` spacing):** `42 3/8"` (`1076 mm`) from director protective nose tip (`41 mm` / `1.6"` past director CL) to reflector rear collet (plus handle); when folded 180° up at the hinge, the `18.4"` (`467 mm`) front boom tucks cleanly inside the `24.0"` (`609 mm`) rear boom.
+- **If `ReflectorHub` is flipped 180°** (coax arch facing rearward toward the handle): cut the **Rear Boom** to **`550.0 mm` (`21 5/8"`)**.
+- **Custom spacing formulas (spacing $S$ in mm):** $\text{Rear Boom} = S + 58.5\text{ mm}$ (or $S + 54.7\text{ mm}$ if `ReflectorHub` is flipped); $\text{Front Boom} = S - 67.5\text{ mm}$.
+- **Assembled & folded lengths:** `42 3/8"` (`1076 mm`) tip-to-reflector-collet (plus rear handle); folded `180°` at the hinge, the `18.4"` (`467 mm`) front boom tucks cleanly inside the `24.0"` (`609 mm`) rear boom, leaving a **`52.5 mm` (`2.07"`)** clear exposed PVC zone right ahead of `ReflectorHub` for `CompassMount`.
 
-## General Printing Notes
+---
 
-- **Material:** Plain **PETG** or **ASA** is recommended for outdoor field durability, RF transparency at `121.5 MHz`, and springy C-clip/snap-fit retention.
-- **Using PETG-CF:** Carbon-fiber PETG works great for rigid parts (`FrontHinge`, `ReflectorHub`, `DirectorHub`, `HandleBase`, `HandleGrip`), but avoid it on **`RearHub` & `FeedCover`** (chopped carbon fibers are a lossy dielectric at VHF and can detune the `0.5"` feedpoint/hairpin match) and on flexing snap parts (**`LockCollar`, `HingePin`, `FoldClip`, `RadioMount`, `MolleMount`, `CompassMount`, `GripLatch`, `PivotPin`**).
-- **Pre-oriented & baked `.3mf` files:** Every `.3mf` is pre-oriented on its flat print face at `Z = 0` and pre-baked with Bambu Lab X2D `0.4 mm` PETG slicer settings (layer height, walls, infill, supports, and per-object overrides).
+## 121.5 MHz Tape-Measure Element Cut List & Wiring
+
+Scaled from the classic WB2HOL 3-element tape-measure Yagi to **`121.5 MHz`** (`19.5"` element spacing, `0.5"` insulating gap on `RearHub`):
+
+| Element | Pieces | Cut Length | Notes |
+|---|---|---|---|
+| **Reflector** | `1` continuous blade | **`49 7/8"`** (`1267 mm`) | Centered in `ReflectorHub` underside saddle, curved side up, secured with 2 zip ties |
+| **Driven Element** | `2` halves | **`21 3/8"` each** (`543 mm` × 2) | `43 1/4"` tip-to-tip across `RearHub`'s `0.5"` (`12.7 mm`) center divider; 2 zip ties per side |
+| **Director** | `1` continuous blade | **`42 3/8"`** (`1076 mm`) | Centered in `DirectorHub` underside saddle, curved side up, secured with 2 zip ties |
+| **Hairpin Match** | `1` wire loop (`14–16 AWG`) | **`~4.5"–5.0"`** (`115–127 mm`) | Start at `5"` and trim if tuning on a NanoVNA (`RearHub`'s molded clips space the legs slightly wider than a tight hairpin, so `~4.5"–5.0"` lands right on `121.5 MHz`) |
+
+> [!CAUTION]
+> **Receive-Only Frequency:** `121.5 MHz` is the international aviation distress frequency — **never transmit on `121.5 MHz`** (use a NanoVNA/antenna analyzer at milliwatt levels only if sweeping SWR, or tune by ear on a local aviation ATIS/AWOS or authorized CAP practice beacon). For receive-only ELT direction finding, the cut dimensions above work great right out of the box.
+
+### Feedpoint & Hairpin Wiring Summary
+1. **Prep the blades:** Round off all 6 sharp outer tape-measure corners with tin snips and wrap each tip with electrical tape or heat-shrink. On the two **inner driven ends**, sand off `~1/2"` of yellow paint down to bright bare steel and pre-tin both pads with rosin-core solder.
+2. **Solder coax & hairpin:** Snap RG-8X coax into `RearHub`'s rear strain-relief clip. Solder the **coax center conductor** to one driven blade and the **braided shield** to the other blade across the `0.5"` divider. Solder the **hairpin match wire** across those same two pads (bridging the `0.5"` gap).
+3. **Route & cover:** Press both hairpin legs into `RearHub`'s molded underside side C-clips and hook the loop apex into the front J-hook (keep it in a smooth, gentle U — don't tightly double it back on itself). Snap `FeedCover` straight up onto `RearHub` until both wings click over the barrel.
+
+---
+
+## Quick-Start Assembly Checklist
+
+1. **Print & clean:** Print [all_parts_plate.3mf](all_parts_plate.3mf) (and [accessories_plate.3mf](accessories_plate.3mf) if desired). Remove tree supports from `RearHub`, `LockCollar`, `ReflectorHub`, and `DirectorHub`, and **use flush cutters to snip the thin `1.0 × 1.2 mm` sacrificial breakaway tie-bridges** across every 4-finger collet slit.
+2. **Assemble the boom hinge (before inserting front PVC):** Slide `LockCollar` onto `FrontHinge` from its **front collet end**, mate `FrontHinge` between `RearHub`'s outer knuckles, pinch `HingePin`'s split bullet-nose prongs, and push straight through until the barbs snap open. Verify `+20°` CW twist locks with a crisp snap-arm click.
+3. **Assemble the PVC boom:** Seat the cut Rear Boom, Front Boom, and Rear Handle pipes fully to each hub's internal stop, align all blade saddles parallel in the same plane, and cinch two `4.8 mm` zip ties into every collet groove.
+4. **Install elements & coax:** Strap the Reflector, Driven halves, and Director blades curved-side-up with `4.8 mm` zip ties; solder the coax + hairpin match; route RG-8X through `ReflectorHub`'s top arched overpass back to your radio; snap on `FeedCover`.
+5. **Attach retention & accessories:**
+   - Zip-tie `FoldClip` lightly onto the rear boom (just snug enough for smooth thumb-rotation drag) to capture the folded front boom.
+   - Install `FoldingHandle`: drop `GripLatch` straight down into `HandleGrip`'s open-top rear T-slot, slide it down to UNLOCKED, pin `HandleBase` with `PivotPin`, and zip-tie `HandleBase` to the end of the rear handle pipe.
+   - Clip `RadioMount` onto the exposed rear handle pipe ahead of `HandleBase` (slide/rotate for comfortable S-meter viewing), snap `MolleMount` onto the rear boom if carrying on a pack, and mount `CompassMount` in the `52.5 mm` clear zone just ahead of `ReflectorHub`.
+6. **Field Pre-Check:**
+   - Test fold/unfold (`180°` boom hinge + `FoldClip` + `FoldingHandle` `0°`/`45°` deadbolt + tape-blade stowage loops).
+   - **Compass deviation check:** Before relying on on-boom bearings for triangulation, compare on-boom vs. arm's-length bearings at N, E, S, and W to verify the steel reflector blade and HT speaker magnet aren't pulling your compass needle (see [parts/compass-mount/README.md](parts/compass-mount/README.md)).
+   - Verify front-to-back ratio and sharp null on a local VHF aviation ATIS/AWOS or authorized CAP practice beacon.
+
+---
+
+## Repository Structure
+
+```text
+elt-antenna/
+├── README.md                 # Complete build, cut-list, and field guide
+├── LICENSE                   # CC BY-SA 4.0 license
+├── all_parts_plate.3mf       # Single-plate 3MF with all 9 core antenna parts
+├── accessories_plate.3mf     # Single-plate support-free 3MF with all 6 accessories
+├── parts/
+│   └── <part-name>/
+│       ├── README.md         # Features, driving parameters, assembly & print settings
+│       ├── <part>.sc         # Parametric SolidCraft source design
+│       ├── <part>.3mf        # Pre-oriented, pre-baked Bambu Studio 3MF
+│       ├── <part>.step       # STEP CAD exchange file
+│       └── preview.png       # Multi-view shaded engineering preview
+└── scripts/
+    ├── bake_bambu_3mf.py     # Bakes Bambu Studio X2D PETG settings into 3MFs
+    └── print_profiles.json   # Declarative global & per-object 3MF settings
+```
+
+## License
+
+Licensed under **[CC BY-SA 4.0](LICENSE)** — free for Civil Air Patrol squadrons, ground teams, and amateur radio builders to print, adapt, and share with attribution.
