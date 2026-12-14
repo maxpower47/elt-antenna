@@ -46,7 +46,7 @@ This antenna and its boom-mounted `RadioMount` were designed around the **Quansh
 
 ### Why the Quansheng UV-K1
 - **On-boom ergonomics:** `RadioMount` is sized around the UV-K1's belt clip (`1 1/16"` wide, `3/8"` hooked tip) and mounts the radio **flat on top of the rear handle PVC pipe** so the screen faces straight up while sweeping. Because `RadioMount` is separate from `FoldingHandle`, you can slide and rotate it along the rear pipe for comfortable balance and glare-free reading. *(It also fits most other standard HT belt clips.)*
-- **Antenna connector:** The UV-K1 uses an **SMA-Male** jack on the radio chassis — terminate your RG-8X feedline with an **SMA-Female** connector (or BNC with a short SMA-Female pigtail/adapter if you also run an external step or offset attenuator).
+- **Antenna connector (BNC recommended):** Terminate your RG-8X feedline with a **BNC-Male** connector and put a compact, flush-base **SMA-Female to BNC-Female adapter** on the UV-K1's **SMA-Male** jack. A quarter-turn BNC connection makes field setup/teardown fast, protects the radio's SMA threads from repeated wear, and lets you swap radios, connect a NanoVNA, or drop in an inline BNC step/offset attenuator in seconds.
 
 ### F4HWN Fusion Firmware & Sig Finder App
 The **[F4HWN Fusion](https://github.com/armel/uv-k1-k5v3-firmware-custom)** firmware (for the Quansheng UV-K1 / UV-K5 V3) turns the radio into a purpose-built DF receiver via its **[Sig Finder](https://github.com/armel/uv-k1-k5v3-firmware-custom/wiki/App-Sig-Finder)** overlay app (launched with `F + 7` after tuning `121.5 MHz` AM on the receive VFO):
@@ -64,7 +64,8 @@ The **[F4HWN Fusion](https://github.com/armel/uv-k1-k5v3-firmware-custom)** firm
 | **3/4" Schedule 40 PVC Pipe** | `1×` 5 ft stick (`1.050"` / `26.67 mm` OD) | Cuts all 3 boom sections (`~49"–51"` total) |
 | **1" Steel Tape Measure** | `1×` 16–25 ft tape (`25.4 mm` blade) | Standard curved blade (`129"` / `10.75 ft` used total) |
 | **Black UV-Resistant Zip Ties** | `~20–24×` **`4.8 mm` (50 lb)**, `8"` or `11"` | `10` for PVC collets, `8` for tape blades, `1` for `FoldClip`, `2–6` for optional mounts |
-| **RG-8X (Mini-8) Coax** | `~3.5–4 ft` (`~6.15 mm` OD) + radio connector | Fits the `6.3 mm` strain-relief clips on `RearHub` & `ReflectorHub`; terminate to match your HT (e.g., SMA-Female for UV-K1, or BNC + offset attenuator) |
+| **RG-8X (Mini-8) Coax + BNC-Male** | `~3.5–4 ft` (`~6.15 mm` OD) + `1×` **BNC-Male** connector | Fits the `6.3 mm` strain-relief clips on `RearHub` & `ReflectorHub`; quarter-turn BNC makes quick field connect/disconnect easy |
+| **SMA-Female to BNC-Female Adapter** | `1×` compact / flush-base adapter | Threads onto the UV-K1's SMA-Male jack so the BNC feedline (or an inline BNC attenuator / VNA) connects cleanly without wearing out the radio's SMA threads |
 | **Hairpin Match Wire** | `5"` (`127 mm`) of **`14–16 AWG`** insulated copper wire (`~3 mm` OD) | Solid or stranded; snaps into `RearHub`'s molded underside clips |
 | **Electrical Tape or Heat-Shrink** *(optional)* | Short strips | Extra protection over the trimmed steel blade ends |
 
