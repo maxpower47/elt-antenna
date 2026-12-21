@@ -10,8 +10,8 @@ Designed to match the visual language and hardware-free clamping system of [driv
 
 | Body | 3MF File | Print Size (X × Y × Z) | Qty | Purpose |
 |---|---|---|---|---|
-| `ReflectorHub` | `reflector_hub.3mf` | `76.0 × 62.5 × 89.5 mm` | 1 | **Through-boom double-socket hub** joining two cut 3/4" Sch 40 PVC boom sections (e.g. rear handle + mid boom) against a **self-supporting `45°` internal annular pipe-stop ring** (`4.0 mm` thick, `Ø19 mm` center drain/pass-through). Features dual `28 mm` 4-finger flexible collets (`2.8 mm` wall, 2 zip-tie grooves, 8 internal axial PVC grip ridges, and breakaway print tie-bridges on both ends), unbroken continuous arc-calibrated `24.0 mm` 1" tape channel with 5 curved grip ribs, 1 zip-tie groove per side, blended top blade-tip stowage loops, and a **top arched-overpass RG-8X (`6.3 mm`) snap-in coax cable guide** (`27.5 × 7.0 mm` pass-through arch aligned with the stowage loops so folded blades slide cleanly underneath while routing stiff coax directly to the top-mounted radio). |
-| `DirectorHub` | `director_hub.3mf` | `76.0 × 48.0 × 86.5 mm` | 1 | **Single-socket end hub with protective front nose bumper** for the front boom tip (`25.0 mm` chamfered `Ø35 mm` nose extension ahead of the cross-arm — `41.0 mm` / `1.6"` past director CL so the antenna can be leaned or rested nose-down on the ground without the tape element dragging — plus `55.5 mm` deep PVC socket and single `28 mm` 4-finger flexible collet with 2 zip-tie grooves & 8 internal grip ridges). Matches `ReflectorHub`'s compact `76 mm` cross-arm, continuous curved 1" tape channel, 5 grip ribs, zip-tie grooves, and blended top stowage loops. |
+| `ReflectorHub` | `reflector_hub.3mf` | `76.0 × 64.0 × 89.5 mm` | 1 | **Through-boom double-socket hub** joining two cut 3/4" Sch 40 PVC boom sections (e.g. rear handle + mid boom) against a **self-supporting `45°` internal annular pipe-stop ring** (`4.0 mm` thick, `Ø19 mm` center drain/pass-through). Features dual `28 mm` 4-finger flexible collets (`2.8 mm` wall, 2 zip-tie grooves, 8 internal axial PVC grip ridges, and breakaway print tie-bridges on both ends), unbroken continuous arc-calibrated `24.0 mm` 1" tape channel with 5 curved grip ribs, 1 zip-tie groove per side, blended top blade-tip stowage loops (`8.0 mm` loop height providing a smooth **`3.0 mm` retention gap** over the central barrel crown matching `DirectorHub` and `RearHub`), and a **top arched-overpass RG-8X (`6.3 mm`) snap-in coax cable guide** (`27.5 × 8.5 mm` pass-through arch aligned with the stowage loops so folded blades slide cleanly underneath while routing stiff coax directly to the top-mounted radio). |
+| `DirectorHub` | `director_hub.3mf` | `76.0 × 49.5 × 86.5 mm` | 1 | **Single-socket end hub with protective front nose bumper** for the front boom tip (`25.0 mm` chamfered `Ø35 mm` nose extension ahead of the cross-arm — `41.0 mm` / `1.6"` past director CL so the antenna can be leaned or rested nose-down on the ground without the tape element dragging — plus `55.5 mm` deep PVC socket and single `28 mm` 4-finger flexible collet with 2 zip-tie grooves & 8 internal grip ridges). Matches `ReflectorHub`'s compact `76 mm` cross-arm, continuous curved 1" tape channel, 5 grip ribs, zip-tie grooves, and standardized `8.0 mm` top stowage loops (`3.0 mm` barrel-crown retention gap). |
 
 Also included:
 - `element_hubs.sc` — Complete parametric SolidCraft source design (both bodies, 29 sketches at 0 DOF, 90 features with 0 warnings/errors)
@@ -27,7 +27,7 @@ Also included:
 3. **Mount & stow the 1" tape measure elements:**
    - Seat each continuous 1-piece 1" steel tape measure element curved-side-up into the **`24.02 mm` arc-calibrated underside channel** (offset `5.0 mm` below the PVC axis so the blade sits flush across all **5 transverse grip ribs** with zero collet interference).
    - Cinch **one zip tie per side** in the open-notched `6.2 mm` arm grooves to lock the blade tightly against twist and slip.
-   - For transport, fold the blade halves upward and tuck the tips into the matching `27.5 × 6.5 mm` top stowage loops.
+   - For transport, fold the blade halves upward and tuck the tips into the matching `27.5 × 8.0 mm` top stowage loops (`3.0 mm` spring-retention clearance over the central barrel crown).
 
 ## Driving Parameters
 
@@ -47,7 +47,7 @@ Also included:
 | `blade_clearance` | `0.7 mm` | 0.3–1.5 mm | Total chord clearance inside guide walls (`0.35 mm`/edge; derives `blade_channel_w ≈ 24.02 mm`) |
 | `blade_guide_d` | `3.0 mm` | 2.0–5.0 mm | Blade guide wall depth below cross-arm apex |
 | `arm_groove_w` | `6.2 mm` | 5.0–10.5 mm | Width of the 1 zip-tie groove per cross-arm |
-| `stow_loop_h` | `6.5 mm` | 4.5–10 mm | Inner height of blade-tip stowage loops |
+| `stow_loop_h` | `8.0 mm` | 6.5–10 mm | Inner height of blade-tip stowage loops above cross-arm apex (`3.0 mm` retention gap above barrel crown) |
 | `stow_loop_w` | `8.0 mm` | 6.5–11 mm | Axial width of blade-tip stowage loops |
 | `guide_fillet` | `2.5 mm` | 1.5–3.5 mm | Root blend fillet where stowage loops meet cross-arms |
 | `edge_chamfer` | `0.8 mm` | 0.4–1.2 mm | Light chamfer on outer blade-guide & stow-loop edges |
