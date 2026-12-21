@@ -35,7 +35,7 @@
 | [fold-clip](parts/fold-clip/) | **Core** | 1-piece support-free 90°-rotating retention clip that zip-ties loosely to the rear boom and swings up to snap-capture the folded front boom (`0.50"–0.57"` gap compliant) |
 | [radio-mount](parts/radio-mount/) | **Core** | Standalone snap-on 3/4" PVC C-clip with captive zip-tie channels and universal flat-on-top HT belt-clip dock (sized for Quansheng UV-K1 and standard HT clips; slides freely along the rear handle pipe for ideal balance) |
 | [folding-handle](parts/folding-handle/) | **Optional** | 100% support-free ergonomic folding 45° pistol grip (`50 mm` 4-finger PVC collet, seamless single-loft clevis, flared pommel, and horizontal-grain click-detent `GripLatch` locking both deployed at `45°` and folded flat at `0°` under the rear pipe) |
-| [molle-mount](parts/molle-mount/) | **Optional** | 1-piece support-free 3/4" PVC snap-on backpack MOLLE/PALS carrier with dual `1.5"`-pitch top-entry slats (2 full `1"` PALS rows), `45°` anti-bounce bumps, dual zip-tie grooves, and a `Ø5.5 mm` shock-cord eyelet |
+| [molle-mount](parts/molle-mount/) | **Optional** | 1-piece support-free 3/4" PVC snap-on backpack MOLLE/PALS carrier with slim `17 mm` staggered-lead-in slats (`14 mm` offset, `1.5"` PALS pitch, 2 full rows), double-beveled shoehorn wedge tips, `8 mm` flared webbing channel, low-drag asymmetric anti-bounce bumps, dual zip-tie grooves, and a `Ø5.5 mm` shock-cord eyelet |
 | [compass-mount](parts/compass-mount/) | **Optional** | 1-piece zero-metal, support-free elevated baseplate compass dock (`46 mm` PVC foot clearing folded `DirectorHub` + `45°` swept `84 mm` deck supporting the rotating bezel above `ReflectorHub`'s coax arch; fits `54–62 mm` Silva/Suunto baseplates) |
 
 ---
