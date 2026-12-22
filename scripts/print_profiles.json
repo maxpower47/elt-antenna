@@ -52,17 +52,15 @@
         "brim_type": "outer_only"
       }
     },
-    "parts/driven-hinge-hub/lock_collar.3mf": {
-      "title": "Driven Element Hub - 1-Piece Snap-On 360-Deg Bayonet Lock Collar",
-      "plate_name": "Snap-On 360 Lock Collar (PETG)",
+    "parts/driven-hinge-hub/lock_bolt.3mf": {
+      "title": "Driven Element Hub - Captive Self-Tightening Wedge Lock Bolt",
+      "plate_name": "Wedge Lock Bolt (PETG 100%)",
       "global": {
-        "sparse_infill_density": "30%",
-        "sparse_infill_pattern": "gyroid",
-        "wall_loops": "4",
-        "enable_support": "1",
-        "support_type": "tree(auto)",
-        "support_on_build_plate_only": "1",
-        "brim_type": "outer_only"
+        "sparse_infill_density": "100%",
+        "sparse_infill_pattern": "zig-zag",
+        "wall_loops": "6",
+        "enable_support": "0",
+        "brim_type": "no_brim"
       }
     },
     "parts/driven-hinge-hub/feed_cover.3mf": {
@@ -102,6 +100,13 @@
       "objects": {
         "FrontHinge": {
           "enable_support": "0"
+        },
+        "LockBolt": {
+          "sparse_infill_density": "100%",
+          "sparse_infill_pattern": "zig-zag",
+          "wall_loops": "6",
+          "enable_support": "0",
+          "brim_type": "no_brim"
         },
         "FeedCover": {
           "sparse_infill_density": "25%",
@@ -273,6 +278,13 @@
       "objects": {
         "FrontHinge": {
           "enable_support": "0"
+        },
+        "LockBolt": {
+          "sparse_infill_density": "100%",
+          "sparse_infill_pattern": "zig-zag",
+          "wall_loops": "6",
+          "enable_support": "0",
+          "brim_type": "no_brim"
         },
         "FeedCover": {
           "sparse_infill_density": "25%",
