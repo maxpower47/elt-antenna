@@ -258,15 +258,73 @@
         "brim_type": "no_brim"
       }
     },
-    "parts/foregrip/foregrip.3mf": {
-      "title": "3/4\" PVC Boom Ergonomic Foregrip",
-      "plate_name": "Boom Foregrip (PETG)",
+    "parts/foregrip/foregrip_base.3mf": {
+      "title": "Folding Clip-On Foregrip - 3/4\" PVC Snap-On C-Clip Base",
+      "plate_name": "Foregrip Clip-On Base (PETG)",
       "global": {
         "sparse_infill_density": "30%",
         "sparse_infill_pattern": "gyroid",
         "wall_loops": "4",
         "enable_support": "0",
+        "brim_type": "outer_only"
+      }
+    },
+    "parts/foregrip/handle_grip.3mf": {
+      "title": "Folding Clip-On Foregrip - Ergonomic Contoured Grip",
+      "plate_name": "Ergonomic Folding Grip (PETG)",
+      "global": {
+        "sparse_infill_density": "30%",
+        "sparse_infill_pattern": "gyroid",
+        "wall_loops": "4",
+        "enable_support": "0",
+        "brim_type": "outer_only"
+      }
+    },
+    "parts/foregrip/grip_latch.3mf": {
+      "title": "Folding Clip-On Foregrip - Captive Sliding Deadbolt",
+      "plate_name": "Grip Latch Deadbolt (PETG 100%)",
+      "global": {
+        "sparse_infill_density": "100%",
+        "sparse_infill_pattern": "zig-zag",
+        "wall_loops": "6",
+        "enable_support": "0",
         "brim_type": "no_brim"
+      }
+    },
+    "parts/foregrip/pivot_pin.3mf": {
+      "title": "Folding Clip-On Foregrip - Pivot Pin",
+      "plate_name": "Foregrip Pivot Pin (PETG 100%)",
+      "global": {
+        "sparse_infill_density": "100%",
+        "sparse_infill_pattern": "zig-zag",
+        "wall_loops": "10",
+        "enable_support": "0",
+        "brim_type": "no_brim"
+      }
+    },
+    "parts/foregrip/foregrip_all.3mf": {
+      "title": "Folding 45-Deg Clip-On Boom Foregrip (Complete Support-Free Plate)",
+      "plate_name": "Folding Boom Foregrip Plate (PETG)",
+      "global": {
+        "sparse_infill_density": "30%",
+        "sparse_infill_pattern": "gyroid",
+        "wall_loops": "4",
+        "enable_support": "0",
+        "brim_type": "outer_only"
+      },
+      "objects": {
+        "GripLatch": {
+          "sparse_infill_density": "100%",
+          "sparse_infill_pattern": "zig-zag",
+          "wall_loops": "6",
+          "brim_type": "no_brim"
+        },
+        "PivotPin": {
+          "sparse_infill_density": "100%",
+          "sparse_infill_pattern": "zig-zag",
+          "wall_loops": "10",
+          "brim_type": "no_brim"
+        }
       }
     },
     "all_parts_plate.3mf": {
