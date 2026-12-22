@@ -22,9 +22,11 @@
 
 ### Optional Field Accessories
 
-| [Folding 45° DF Handle](parts/folding-handle/) | [MOLLE Backpack Carrier Clip](parts/molle-mount/) | [Baseplate Compass Mount](parts/compass-mount/) |
-| :---: | :---: | :---: |
-| [![Folding 45° DF Handle](parts/folding-handle/cover_1.png)](parts/folding-handle/) | [![MOLLE Backpack Carrier Clip](parts/molle-mount/cover_1.png)](parts/molle-mount/) | [![Baseplate Compass Mount](parts/compass-mount/cover_1.png)](parts/compass-mount/) |
+| [Folding 45° DF Handle](parts/folding-handle/) | [MOLLE Backpack Carrier Clip](parts/molle-mount/) |
+| :---: | :---: |
+| [![Folding 45° DF Handle](parts/folding-handle/cover_1.png)](parts/folding-handle/) | [![MOLLE Backpack Carrier Clip](parts/molle-mount/cover_1.png)](parts/molle-mount/) |
+| **[Baseplate Compass Mount](parts/compass-mount/)** | **[Quick-Release Director Extension](parts/director-extension/)** |
+| [![Baseplate Compass Mount](parts/compass-mount/cover_1.png)](parts/compass-mount/) | [![Quick-Release Director Extension](parts/director-extension/cover_1.png)](parts/director-extension/) |
 
 ### Part Details
 
@@ -37,6 +39,7 @@
 | [folding-handle](parts/folding-handle/) | **Optional** | 100% support-free ergonomic folding 45° pistol grip (`50 mm` 4-finger PVC collet, seamless single-loft clevis, flared pommel, and horizontal-grain click-detent `GripLatch` locking both deployed at `45°` and folded flat at `0°` under the rear pipe) |
 | [molle-mount](parts/molle-mount/) | **Optional** | 1-piece support-free 3/4" PVC snap-on backpack MOLLE/PALS carrier with dual `1.5"`-pitch top-entry slats (2 full `1"` PALS rows), `45°` anti-bounce bumps, dual zip-tie grooves, and a `Ø5.5 mm` shock-cord eyelet |
 | [compass-mount](parts/compass-mount/) | **Optional** | 1-piece zero-metal, support-free elevated baseplate compass dock (`46 mm` PVC foot clearing folded `DirectorHub` + `45°` swept `84 mm` deck supporting the rotating bezel above `ReflectorHub`'s coax arch; fits `54–62 mm` Silva/Suunto baseplates) |
+| [director-extension](parts/director-extension/) | **Optional** | 4-part tool-free quick-release front coupling kit (`QuickReleaseDirectorHub`, keyed `ExtensionCoupler`, protective `NoseEndCap`, and horizontal-grain tethered `QuickReleasePin`) to convert the 3-element Yagi into a higher-gain 4-element Yagi in 5 seconds |
 
 ---
 

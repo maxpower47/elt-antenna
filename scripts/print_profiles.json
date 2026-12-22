@@ -258,6 +258,82 @@
         "brim_type": "no_brim"
       }
     },
+    "parts/director-extension/quick_release_director_hub.3mf": {
+      "title": "Quick-Release Director Hub (Keyed Front Socket)",
+      "plate_name": "QR Director Hub (PETG)",
+      "global": {
+        "sparse_infill_density": "30%",
+        "sparse_infill_pattern": "gyroid",
+        "wall_loops": "4",
+        "enable_support": "1",
+        "support_type": "tree(auto)",
+        "support_on_build_plate_only": "1",
+        "brim_type": "outer_only"
+      }
+    },
+    "parts/director-extension/extension_coupler.3mf": {
+      "title": "Director Extension Keyed Boom Coupler",
+      "plate_name": "Extension Coupler (PETG)",
+      "global": {
+        "sparse_infill_density": "30%",
+        "sparse_infill_pattern": "gyroid",
+        "wall_loops": "4",
+        "enable_support": "0",
+        "brim_type": "outer_only"
+      }
+    },
+    "parts/director-extension/nose_end_cap.3mf": {
+      "title": "Quick-Release Director Protective Nose End Cap",
+      "plate_name": "Nose End Cap (PETG)",
+      "global": {
+        "sparse_infill_density": "25%",
+        "sparse_infill_pattern": "gyroid",
+        "wall_loops": "4",
+        "enable_support": "0",
+        "brim_type": "no_brim"
+      }
+    },
+    "parts/director-extension/quick_release_pin.3mf": {
+      "title": "Quick-Release Director Snap-Barb Lock Pin",
+      "plate_name": "Quick-Release Pin (PETG 100%)",
+      "global": {
+        "sparse_infill_density": "100%",
+        "sparse_infill_pattern": "zig-zag",
+        "wall_loops": "10",
+        "enable_support": "0",
+        "brim_type": "no_brim"
+      }
+    },
+    "parts/director-extension/director_extension_all.3mf": {
+      "title": "Quick-Release 4-Element Director Extension Kit (Complete Plate)",
+      "plate_name": "Director Extension Kit (PETG)",
+      "global": {
+        "sparse_infill_density": "30%",
+        "sparse_infill_pattern": "gyroid",
+        "wall_loops": "4",
+        "enable_support": "1",
+        "support_type": "tree(auto)",
+        "support_on_build_plate_only": "1",
+        "brim_type": "outer_only"
+      },
+      "objects": {
+        "ExtensionCoupler": {
+          "enable_support": "0"
+        },
+        "NoseEndCap": {
+          "sparse_infill_density": "25%",
+          "enable_support": "0",
+          "brim_type": "no_brim"
+        },
+        "QuickReleasePin": {
+          "sparse_infill_density": "100%",
+          "sparse_infill_pattern": "zig-zag",
+          "wall_loops": "10",
+          "enable_support": "0",
+          "brim_type": "no_brim"
+        }
+      }
+    },
     "all_parts_plate.3mf": {
       "title": "ELT Antenna - All Printed Parts Plate",
       "plate_name": "All ELT Antenna Parts (PETG)",
