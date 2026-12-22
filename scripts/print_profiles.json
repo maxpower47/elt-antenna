@@ -258,6 +258,17 @@
         "brim_type": "no_brim"
       }
     },
+    "parts/attenuator-mount/attenuator_mount.3mf": {
+      "title": "3/4\" PVC Boom External Attenuator Mount",
+      "plate_name": "External Attenuator Mount (PETG)",
+      "global": {
+        "sparse_infill_density": "25%",
+        "sparse_infill_pattern": "gyroid",
+        "wall_loops": "4",
+        "enable_support": "0",
+        "brim_type": "no_brim"
+      }
+    },
     "all_parts_plate.3mf": {
       "title": "ELT Antenna - All Printed Parts Plate",
       "plate_name": "All ELT Antenna Parts (PETG)",
