@@ -258,6 +258,45 @@
         "brim_type": "no_brim"
       }
     },
+    "parts/band-clips/band_clip.3mf": {
+      "title": "Dual-Band Fold-Back Tape Tip Keeper Clip (1x)",
+      "plate_name": "Dual-Band Keeper Clip (PETG 100%)",
+      "global": {
+        "sparse_infill_density": "100%",
+        "sparse_infill_pattern": "zig-zag",
+        "wall_loops": "4",
+        "enable_support": "0",
+        "brim_type": "no_brim"
+      }
+    },
+    "parts/band-clips/clip_caddy.3mf": {
+      "title": "3/4\" PVC Boom Dual-Band Clip Stowage Caddy",
+      "plate_name": "Dual-Band Clip Caddy (PETG)",
+      "global": {
+        "sparse_infill_density": "30%",
+        "sparse_infill_pattern": "gyroid",
+        "wall_loops": "4",
+        "enable_support": "0",
+        "brim_type": "no_brim"
+      }
+    },
+    "parts/band-clips/band_clips_all.3mf": {
+      "title": "Dual-Band Fold-Back Keeper Clips (6x) + Boom Caddy Plate",
+      "plate_name": "Dual-Band Clips 6x + Caddy (PETG)",
+      "global": {
+        "sparse_infill_density": "100%",
+        "sparse_infill_pattern": "zig-zag",
+        "wall_loops": "4",
+        "enable_support": "0",
+        "brim_type": "no_brim"
+      },
+      "objects": {
+        "ClipCaddy": {
+          "sparse_infill_density": "30%",
+          "sparse_infill_pattern": "gyroid"
+        }
+      }
+    },
     "all_parts_plate.3mf": {
       "title": "ELT Antenna - All Printed Parts Plate",
       "plate_name": "All ELT Antenna Parts (PETG)",
