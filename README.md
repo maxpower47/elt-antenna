@@ -30,7 +30,7 @@
 
 | Part | Group | Description |
 |---|---|---|
-| [driven-hinge-hub](parts/driven-hinge-hub/) | **Core** | 3/4" PVC driven element hub (`0.5"` insulating divider, top blade stowage loops, RG-8X strain relief, molded hairpin match clips, snap-on `FeedCover`) and 100% printed 185°-folding boom hinge with heavy-wall closed-`360°` helical-cam bayonet `LockCollar` (cantilever snap-arm) & horizontal snap-barb `HingePin` |
+| [driven-hinge-hub](parts/driven-hinge-hub/) | **Core** | 3/4" PVC driven element hub (`0.5"` insulating divider, top blade stowage loops with `3.0 mm` standardized retention crown, RG-8X strain relief, molded hairpin match clips, snap-on `FeedCover`) and 100% printed 185°-folding boom hinge with captive interlocking clevis, support-free `3.0°` self-tightening wedge `LockBolt`, & horizontal snap-barb `HingePin` |
 | [element-hubs](parts/element-hubs/) | **Core** | Compact `76 mm` `ReflectorHub` (through-boom double-socket tee with self-supporting internal pipe stop & top arched-overpass RG-8X coax guide) and `DirectorHub` (single-socket end cap with `25 mm` ground-rest nose bumper) for single-piece 1" tape blades |
 | [fold-clip](parts/fold-clip/) | **Core** | 1-piece support-free 90°-rotating retention clip that zip-ties loosely to the rear boom and swings up to snap-capture the folded front boom (`0.50"–0.57"` gap compliant) |
 | [radio-mount](parts/radio-mount/) | **Core** | Standalone snap-on 3/4" PVC C-clip with captive zip-tie channels and universal flat-on-top HT belt-clip dock (sized for Quansheng UV-K1 and standard HT clips; slides freely along the rear handle pipe for ideal balance) |
@@ -82,17 +82,17 @@ You can print the entire deluxe kit in **two `256 × 256 mm` plates** (or print 
 
 | Plate File | Included Bodies | Supports? | Est. PETG |
 |---|---|---|---|
-| **[all_parts_plate.3mf](all_parts_plate.3mf)** | All **9 core parts**: `RearHub`, `FrontHinge`, `LockCollar`, `FeedCover`, `HingePin`, `ReflectorHub`, `DirectorHub`, `FoldClip`, `RadioMount` | Tree (build plate only) on `RearHub`, `LockCollar`, `ReflectorHub`, `DirectorHub`; **none** on the other 5 | `~360–440 g` |
+| **[all_parts_plate.3mf](all_parts_plate.3mf)** | All **9 core parts**: `RearHub`, `FrontHinge`, `LockBolt`, `FeedCover`, `HingePin`, `ReflectorHub`, `DirectorHub`, `FoldClip`, `RadioMount` | Tree (build plate only) on `RearHub`, `ReflectorHub`, `DirectorHub`; **none** on the other 6 | `~350–430 g` |
 | **[accessories_plate.3mf](accessories_plate.3mf)** | All **6 optional accessory parts**: `HandleBase`, `HandleGrip`, `GripLatch`, `PivotPin`, `MolleMount`, `CompassMount` | **100% Support-Free** (`enable_support: 0`) | `~240–295 g` |
 | [parts/folding-handle/folding_handle_all.3mf](parts/folding-handle/folding_handle_all.3mf) | Just the 4 `folding-handle` parts (`HandleBase`, `HandleGrip`, `GripLatch`, `PivotPin`) | **100% Support-Free** | `~135–165 g` |
 
 ### Printing Notes (Bambu Studio & Other Slicers)
 - **Material:** Plain **PETG** or **ASA** is recommended for outdoor durability, RF transparency at `121.5 MHz`, and springy snap-fit retention. Avoid PLA (brittle snap clips, softens in hot vehicles).
-- **Using PETG-CF:** Works well on rigid parts (`FrontHinge`, `ReflectorHub`, `DirectorHub`, `HandleBase`, `HandleGrip`), but **avoid carbon-fiber filament on `RearHub` & `FeedCover`** (chopped carbon fibers are RF-lossy at VHF and can detune the feedpoint/hairpin match) and on flexing snap parts (**`LockCollar`, `HingePin`, `FoldClip`, `RadioMount`, `MolleMount`, `CompassMount`, `GripLatch`, `PivotPin`**).
+- **Using PETG-CF:** Works well on rigid parts (`FrontHinge`, `ReflectorHub`, `DirectorHub`, `HandleBase`, `HandleGrip`), but **avoid carbon-fiber filament on `RearHub` & `FeedCover`** (chopped carbon fibers are RF-lossy at VHF and can detune the feedpoint/hairpin match) and on flexing snap parts (**`LockBolt`, `HingePin`, `FoldClip`, `RadioMount`, `MolleMount`, `CompassMount`, `GripLatch`, `PivotPin`**).
 - **Using PrusaSlicer / OrcaSlicer / Cura or another Bambu printer:** Every `.3mf` is pre-oriented at `Z = 0` with **Bambu Lab X2D (`0.4 mm` PETG)** settings baked in. In other slicers (or for P1S/X1C/A1), import geometry from the `.3mf` (or `.step`) and apply:
   - **Layer height:** `0.20 mm` | **Walls:** `4` loops | **Top/Bottom shells:** `5` layers
   - **Infill:** `30%` gyroid on structural hubs/handle/MOLLE (`25%` gyroid on `FeedCover`, `RadioMount`, `CompassMount`); **`100%` rectilinear (`zig-zag`)** on **`HingePin` (`10` walls)**, **`PivotPin` (`10` walls)**, and **`GripLatch` (`6` walls)**
-  - **Supports:** **Tree (build plate only)** on **`RearHub`, `LockCollar`, `ReflectorHub`, `DirectorHub`** — **NO supports** on all other parts
+  - **Supports:** **Tree (build plate only)** on **`RearHub`, `ReflectorHub`, `DirectorHub`** — **NO supports** on all other parts
   - **Brim:** `8 mm` **outer-only brim** on tall/slotted collet parts (keeps brim out of internal slits, latch channels, and detent slots)
 
 ---
@@ -141,8 +141,8 @@ These exact element and hairpin dimensions were **built and verified with a VNA 
 
 ## Quick-Start Assembly Checklist
 
-1. **Print & clean:** Print [all_parts_plate.3mf](all_parts_plate.3mf) (and [accessories_plate.3mf](accessories_plate.3mf) if desired). Remove tree supports from `RearHub`, `LockCollar`, `ReflectorHub`, and `DirectorHub`, and **use flush cutters to snip the thin `1.0 × 1.2 mm` sacrificial breakaway tie-bridges** across every 4-finger collet slit.
-2. **Assemble the boom hinge (before inserting front PVC):** Slide `LockCollar` onto `FrontHinge` from its **front collet end**, mate `FrontHinge` between `RearHub`'s outer knuckles, pinch `HingePin`'s split bullet-nose prongs, and push straight through until the barbs snap open. Verify `+20°` CW twist locks with a crisp snap-arm click.
+1. **Print & clean:** Print [all_parts_plate.3mf](all_parts_plate.3mf) (and [accessories_plate.3mf](accessories_plate.3mf) if desired). Remove tree supports from `RearHub`, `ReflectorHub`, and `DirectorHub`, and **use flush cutters to snip the thin `1.0 × 1.2 mm` sacrificial breakaway tie-bridges** across every 4-finger collet slit.
+2. **Assemble the boom hinge:** Push `LockBolt` straight into `FrontHinge`'s `+X` underside slots until its captive barb snaps in, slide it `16 mm` right to `UNLOCKED`, mate `FrontHinge` between `RearHub`'s outer knuckles, pinch `HingePin`'s split bullet-nose prongs, and push straight through until the barbs snap open. Straighten the boom and press `LockBolt`'s `+X` paddle flush inward until it clicks solid.
 3. **Assemble the PVC boom:** Seat the cut Rear Boom, Front Boom, and Rear Handle pipes fully to each hub's internal stop, align all blade saddles parallel in the same plane, and cinch two `4.8 mm` zip ties into every collet groove.
 4. **Install elements & coax:** Strap the Reflector, Driven halves, and Director blades curved-side-up with `4.8 mm` zip ties; solder the coax + hairpin match; route RG-8X through `ReflectorHub`'s top arched overpass back to your radio; snap on `FeedCover`.
 5. **Attach retention & accessories:**
