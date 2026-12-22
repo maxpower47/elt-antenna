@@ -22,9 +22,9 @@
 
 ### Optional Field Accessories
 
-| [Folding 45° DF Handle](parts/folding-handle/) | [MOLLE Backpack Carrier Clip](parts/molle-mount/) | [Baseplate Compass Mount](parts/compass-mount/) |
-| :---: | :---: | :---: |
-| [![Folding 45° DF Handle](parts/folding-handle/cover_1.png)](parts/folding-handle/) | [![MOLLE Backpack Carrier Clip](parts/molle-mount/cover_1.png)](parts/molle-mount/) | [![Baseplate Compass Mount](parts/compass-mount/cover_1.png)](parts/compass-mount/) |
+| [Folding 45° DF Handle](parts/folding-handle/) | [MOLLE Backpack Carrier Clip](parts/molle-mount/) | [Baseplate Compass Mount](parts/compass-mount/) | [SDR & Smartphone Mount](parts/sdr-mount/) |
+| :---: | :---: | :---: | :---: |
+| [![Folding 45° DF Handle](parts/folding-handle/cover_1.png)](parts/folding-handle/) | [![MOLLE Backpack Carrier Clip](parts/molle-mount/cover_1.png)](parts/molle-mount/) | [![Baseplate Compass Mount](parts/compass-mount/cover_1.png)](parts/compass-mount/) | [![SDR & Smartphone Mount](parts/sdr-mount/cover_1.png)](parts/sdr-mount/) |
 
 ### Part Details
 
@@ -37,6 +37,7 @@
 | [folding-handle](parts/folding-handle/) | **Optional** | 100% support-free ergonomic folding 45° pistol grip (`50 mm` 4-finger PVC collet, seamless single-loft clevis, flared pommel, and horizontal-grain click-detent `GripLatch` locking both deployed at `45°` and folded flat at `0°` under the rear pipe) |
 | [molle-mount](parts/molle-mount/) | **Optional** | 1-piece support-free 3/4" PVC snap-on backpack MOLLE/PALS carrier with dual `1.5"`-pitch top-entry slats (2 full `1"` PALS rows), `45°` anti-bounce bumps, dual zip-tie grooves, and a `Ø5.5 mm` shock-cord eyelet |
 | [compass-mount](parts/compass-mount/) | **Optional** | 1-piece zero-metal, support-free elevated baseplate compass dock (`46 mm` PVC foot clearing folded `DirectorHub` + `45°` swept `84 mm` deck supporting the rotating bezel above `ReflectorHub`'s coax arch; fits `54–62 mm` Silva/Suunto baseplates) |
+| [sdr-mount](parts/sdr-mount/) | **Optional** | 1-piece support-free 2-in-1 boom dock holding both a USB SDR dongle (`RTL-SDR Blog V4 / V3`, Airspy Mini) in a ventilated compliant-spring under-deck bay and a `69–84 mm` smartphone/display in symmetric dual-wishbone jaws, with coax/OTG strain relief, `1/2"` Velcro strap tunnel, and SDR DF field/RFI guide |
 
 ---
 
@@ -88,7 +89,7 @@ You can print the entire deluxe kit in **two `256 × 256 mm` plates** (or print 
 
 ### Printing Notes (Bambu Studio & Other Slicers)
 - **Material:** Plain **PETG** or **ASA** is recommended for outdoor durability, RF transparency at `121.5 MHz`, and springy snap-fit retention. Avoid PLA (brittle snap clips, softens in hot vehicles).
-- **Using PETG-CF:** Works well on rigid parts (`FrontHinge`, `ReflectorHub`, `DirectorHub`, `HandleBase`, `HandleGrip`), but **avoid carbon-fiber filament on `RearHub` & `FeedCover`** (chopped carbon fibers are RF-lossy at VHF and can detune the feedpoint/hairpin match) and on flexing snap parts (**`LockCollar`, `HingePin`, `FoldClip`, `RadioMount`, `MolleMount`, `CompassMount`, `GripLatch`, `PivotPin`**).
+- **Using PETG-CF:** Works well on rigid parts (`FrontHinge`, `ReflectorHub`, `DirectorHub`, `HandleBase`, `HandleGrip`), but **avoid carbon-fiber filament on `RearHub` & `FeedCover`** (chopped carbon fibers are RF-lossy at VHF and can detune the feedpoint/hairpin match) and on flexing snap parts (**`LockCollar`, `HingePin`, `FoldClip`, `RadioMount`, `MolleMount`, `CompassMount`, `SdrMount`, `GripLatch`, `PivotPin`**).
 - **Using PrusaSlicer / OrcaSlicer / Cura or another Bambu printer:** Every `.3mf` is pre-oriented at `Z = 0` with **Bambu Lab X2D (`0.4 mm` PETG)** settings baked in. In other slicers (or for P1S/X1C/A1), import geometry from the `.3mf` (or `.step`) and apply:
   - **Layer height:** `0.20 mm` | **Walls:** `4` loops | **Top/Bottom shells:** `5` layers
   - **Infill:** `30%` gyroid on structural hubs/handle/MOLLE (`25%` gyroid on `FeedCover`, `RadioMount`, `CompassMount`); **`100%` rectilinear (`zig-zag`)** on **`HingePin` (`10` walls)**, **`PivotPin` (`10` walls)**, and **`GripLatch` (`6` walls)**
