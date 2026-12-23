@@ -30,14 +30,28 @@ Because `QuickReleaseDirectorHub` preserves `DirectorHub`'s exact `55.5 mm` PVC 
 
 | Component | Recommended Spec | Notes |
 |---|---|---|
-| **Director 1 → Director 2 Spacing** | **`19.5"` (`495.3 mm`, `0.201 λ`)** | Matches the base `19.5"` spacing; adds **`~1.5–2.0 dB`** forward gain and narrows the main lobe while keeping the detached extension compact (`~20.4"` overall — shorter than the folded 24" base antenna!). *(Custom spacing formula: $\text{Extension PVC} = S - 50.0\text{ mm}$.)* |
+| **Director 1 → Director 2 Spacing** | **`19.5"` (`495.3 mm`, `0.201 λ`)** | Matches the base `19.5"` spacing; adds **`+1.0 dB`** free-space forward gain (`8.2 → 9.2 dBi`) and narrows the H-plane `-3 dB` beamwidth by **`~13°`** while keeping the detached extension compact (`~20.4"` overall — shorter than the folded 24" base antenna!). *(Custom spacing formula: $\text{Extension PVC} = S - 50.0\text{ mm}$.)* |
 | **Extension 3/4" Sch 40 PVC Pipe** | **`445.3 mm` (`17 1/2"` / `17.53"`)** | Seats `48.0 mm` into `ExtensionCoupler` + `55.5 mm` into the 2nd `DirectorHub` (`341.8 mm` / `13 7/16"` exposed PVC). |
 | **2nd Director (D2) Tape Blade** | **`~38.5"` (`978 mm`)** *(start at `39.0"`)* | Standard 4-element Yagi taper shortens D2 by `~3.5%–4.5%` relative to D1 (`40.25"`). Cut `39.0"` (`991 mm`) initially, trim outer corners for safety, and tune down in `1/4"` increments on a NanoVNA. |
 | **2nd Director Hub** | `1×` standard [`DirectorHub`](../element-hubs/) | Reuse your existing `DirectorHub` at the front nose of the extension boom! *(Or print a second `QuickReleaseDirectorHub` if you want to daisy-chain a 5th element.)* |
 
-### VNA Tuning & Retuning Effects
-- **Feedpoint impedance shift:** Adding a closely coupled parasitic 2nd director lowers the driven element's feedpoint radiation resistance slightly (typically from `~22–28 Ω` down to `~15–22 Ω`) and nudges the lowest-SWR frequency upward by `~0.5–1.5 MHz`.
-- **Keeping 3-element and 4-element modes swappable:** Leave your base 3-element `5.0"` hairpin match unchanged so the antenna stays well-matched in compact 3-element mode. On receive-only `121.5 MHz` DF, a `1.8:1–2.2:1` SWR with the 2nd director attached incurs `< 0.5 dB` mismatch loss while the extra director delivers `+1.5–2.0 dB` extra forward gain — a clear net gain improvement on weak beacons.
+### Expected RF Performance: 3-Element vs. 4-Element (`121.5 MHz`, Free Space)
+
+Calculated via Method of Moments on the exact VNA-verified base dimensions (`R = 45.75"`, `DE = 43.5"`, `D1 = 40.25"`, `S = 19.5"`, curved 1" tape equivalent radius `a_eq ≈ 6.5–7.0 mm`):
+
+| Metric (`121.5 MHz`) | 3-Element Base (`0.40 λ` boom) | 4-Element Extension (`0.60 λ` boom, `D2 = 38.5"`) | Change |
+|---|---:|---:|---:|
+| **Forward Gain** | **`8.2 dBi`** (`6.0 dBd`) | **`9.2 dBi`** (`7.0 dBd`) | **`+1.0 dB`** |
+| **E-Plane `-3 dB` Beamwidth** *(plane of elements)* | **`62.4°`** | **`58.7°`** | **`-3.7°`** (`~6%` narrower) |
+| **H-Plane `-3 dB` Beamwidth** *(perp. to elements)* | **`95.5°`** | **`82.3°`** | **`-13.2°`** (`~14%` narrower) |
+| **Front-to-Back (F/B) Ratio** | **`~12.5 dB`** | **`~8.6 dB`** | `-3.9 dB` |
+| **Unmatched Feedpoint $Z$** | `27.4 − j20.5 Ω` | `31.5 − j9.0 Ω` | Less capacitive |
+| **SWR with Unchanged `5.0"` Hairpin** | `~1.15:1` (`0.02 dB` loss) | `~1.67:1` (`0.28 dB` loss) | `~+0.7 dB` net realized gain |
+
+### VNA Tuning & Field Notes
+- **Vertical vs. horizontal sweeping:** When holding the elements **vertical** for a vertically polarized aviation beacon, your horizontal sweeping plane is the **H-plane** — where the 4th element noticeably narrows the main lobe from **`~96°` down to `~82°`** (`~14%` tighter) while preserving deep `±90°` side nulls.
+- **Keeping 3-element and 4-element modes swappable:** Leave your base 3-element `5.0"` hairpin match unchanged. Adding D2 shifts the unmatched feedpoint from `~27.4 − j20.5 Ω` to `~31.5 − j9.0 Ω`, keeping SWR with the fixed hairpin around **`~1.67:1`** (`0.28 dB` mismatch loss) for a clean **`~+0.7 dB`** net realized gain improvement without touching the feedpoint.
+- **D2 length sensitivity (`37.5"`–`39.5"`):** Sweeping `D2` across `37.5"`–`39.5"` trades smoothly from `9.1 dBi` / `9.1 dB` F/B (`37.5"`) to `9.3 dBi` / `8.0 dB` F/B (`39.5"`), placing `38.5"` right in the balanced sweet spot.
 - **Bench verification:** Always verify tuning on the bench with a milliwatt **VNA (e.g., NanoVNA)** — **never transmit with a radio on `121.5 MHz`**.
 
 ---
