@@ -304,6 +304,28 @@
         "brim_type": "no_brim"
       }
     },
+    "parts/director-extension/extension_fold_clip.3mf": {
+      "title": "Dual-Position Extension Folded Boom Clip (3-El Flat / 4-El Over-Radio)",
+      "plate_name": "Dual-Position Extension Fold Clip (PETG)",
+      "global": {
+        "sparse_infill_density": "30%",
+        "sparse_infill_pattern": "gyroid",
+        "wall_loops": "4",
+        "enable_support": "0",
+        "brim_type": "no_brim"
+      }
+    },
+    "parts/director-extension/extension_stow_clip.3mf": {
+      "title": "Parallel Side-Stow Clip for Detached Director Extension",
+      "plate_name": "Extension Side-Stow Clip (PETG)",
+      "global": {
+        "sparse_infill_density": "30%",
+        "sparse_infill_pattern": "gyroid",
+        "wall_loops": "4",
+        "enable_support": "0",
+        "brim_type": "no_brim"
+      }
+    },
     "parts/director-extension/director_extension_all.3mf": {
       "title": "Quick-Release 4-Element Director Extension Kit (Complete Plate)",
       "plate_name": "Director Extension Kit (PETG)",
@@ -329,6 +351,14 @@
           "sparse_infill_density": "100%",
           "sparse_infill_pattern": "zig-zag",
           "wall_loops": "10",
+          "enable_support": "0",
+          "brim_type": "no_brim"
+        },
+        "ExtensionFoldClip": {
+          "enable_support": "0",
+          "brim_type": "no_brim"
+        },
+        "ExtensionStowClip": {
           "enable_support": "0",
           "brim_type": "no_brim"
         }

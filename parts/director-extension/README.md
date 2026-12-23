@@ -1,10 +1,10 @@
 # Quick-Release Additional Director Extension Kit (4-Element Upgrade)
 
-A 4-part, **100% 3D-printed, tool-free** quick-release front boom coupling kit built directly from the [DirectorHub](../element-hubs/) geometry so you can convert the compact 3-element `121.5 MHz` tape-measure Yagi into a higher-gain **4-element Yagi** (or daisy-chain a 5th element!) in ~5 seconds — preserving 100% design commonality with `ReflectorHub` and `DirectorHub` and requiring zero re-cutting of the existing PVC booms.
+A 6-part, **100% 3D-printed, tool-free** quick-release front boom coupling kit built directly from the [DirectorHub](../element-hubs/) and [FoldClip](../fold-clip/) geometry so you can convert the compact 3-element `121.5 MHz` tape-measure Yagi into a higher-gain **4-element Yagi** (or daisy-chain a 5th element!) in ~5 seconds — preserving 100% design commonality with `ReflectorHub`, `DirectorHub`, and `FoldClip`, requiring zero re-cutting of the existing PVC booms, and supporting **both** folding with the extension attached (`ExtensionFoldClip`) and compact `24"` side-stow carry (`ExtensionStowClip`).
 
 ![Quick-Release Director Extension Kit 4-view preview](preview.png)
 
-## Included Parts (4 Bodies)
+## Included Parts (6 Bodies)
 
 | Body | 3MF File | Print Size (X × Y × Z) | Qty | Purpose |
 |---|---|---|---|---|
@@ -12,11 +12,15 @@ A 4-part, **100% 3D-printed, tool-free** quick-release front boom coupling kit b
 | `ExtensionCoupler` | `extension_coupler.3mf` | `35.0 × 35.0 × 91.0 mm` | 1 | **Keyed male boom coupler** (100% support-free) matching the exact `DirectorHub`/`ReflectorHub` rear collet architecture (`Ø35.0 mm` barrel, `48.0 mm` PVC socket, `45°` self-supporting internal pipe stop, 4-finger flexible collet with **8 internal axial PVC grip ridges**, dual zip-tie grooves, and dual mouth/mid-collet breakaway print tie-bridges). Its `Ø23.4 × 37.0 mm` keyed male spigot with bottom alignment spline slides cleanly into `QuickReleaseDirectorHub` to index the 2nd director dead-coplanar (`0.0°` roll) every time. |
 | `NoseEndCap` | `nose_end_cap.3mf` | `35.0 × 35.0 × 38.0 mm` | 1 | **Protective snap-in nose bumper for compact 3-element carry** (100% support-free). Matches `DirectorHub`'s beveled `Ø35.0 mm` front nose bumper, shields `QuickReleaseDirectorHub`'s keyed socket from mud and brush, and shares the **exact same `19.0 mm` pin offset** so **`QuickReleasePin` stays stowed right inside the nose cap** when running 3-element mode. |
 | `QuickReleasePin` | `quick_release_pin.3mf` | `48.9 × 15.0 × 10.7 mm` | 1 | **Horizontal-grain split-barb snap-lock pin** (100% support-free, prints flat on `Z = 0` at `100%` `zig-zag` infill & `10` wall loops, matching `HingePin` & `PivotPin`). Features a `Ø8.0 mm` shear shaft, flanged pull head with a **`Ø4.0 mm` paracord tether hole**, and split conical bullet-nose barbs (`Ø9.4 mm` lock shoulder) that snap open behind the far side of the `Ø35.0 mm` barrel. |
+| `ExtensionFoldClip` | `extension_fold_clip.3mf` | `35.6 × 102.9 × 24.0 mm` | 1 | **Dual-position `90°` rotating capture clip** (100% support-free, evolved from [FoldClip](../fold-clip/)). Shares the exact `Ø27.17 mm` rotating pivot ring & `45°`-roofed captive zip-tie channel, upgraded with **two side-sweeping capture pockets**: **Lower Position (`13.5 mm` gap, `1.8 mm` play)** folds the boom dead-flat in 3-element mode; **Upper Position (`45.5 mm` gap, `2.6 mm` play)** cleanly captures the `~3.5°`-tilted upper boom in 4-element mode **with the extension and UV-K1 radio still attached** (lifting the extension `~3–4 mm` clear off the radio). |
+| `ExtensionStowClip` | `extension_stow_clip.3mf` | `35.4 × 58.8 × 28.0 mm` | 1 | **Compact parallel side-stow clip** (100% support-free, matching `FoldClip`'s styling & captive zip-tie channel). Locks onto the rear boom with a `4.8 mm` zip tie and holds the detached `20.4"` extension pipe snugly alongside the main boom (`9.0 mm` parallel gap, outward snap-in C-clip) so the entire 4-element kit stays inside the compact **`~24"`** folded length for backpack/MOLLE carry (print `1×` or `2×` spaced `~8"` apart). |
+
+![Dual-Position ExtensionFoldClip and Parallel ExtensionStowClip 4-view preview](extension_clips_preview.png)
 
 Also included:
-- [`director_extension_all.3mf`](director_extension_all.3mf) — All 4 bodies arranged cleanly on a single Bambu Studio X2D PETG plate at `Z = 0` with per-object slicer overrides
-- [`director_extension.step`](director_extension.step) — STEP CAD exchange file (all 4 bodies)
-- [`director_extension.sc`](director_extension.sc) — Parametric SolidCraft source design (0 DOF on all sketches, 0 warnings/errors)
+- [`director_extension_all.3mf`](director_extension_all.3mf) — All 6 bodies arranged cleanly on a single Bambu Studio X2D PETG plate at `Z = 0` with per-object slicer overrides
+- [`director_extension.step`](director_extension.step) / [`extension_clips.step`](extension_clips.step) — STEP CAD exchange files
+- [`director_extension.sc`](director_extension.sc) / [`extension_clips.sc`](extension_clips.sc) — Parametric SolidCraft source designs (0 DOF on all sketches, 0 warnings/errors)
 
 ---
 
@@ -43,9 +47,10 @@ Because `QuickReleaseDirectorHub` preserves `DirectorHub`'s exact `55.5 mm` PVC 
 1. **Prep & assemble the base hub:** Snip the thin `1.0 × 1.2 mm` sacrificial breakaway tie-bridges across all 4 collet slits (at mouth and mid-collet) on `QuickReleaseDirectorHub` and `ExtensionCoupler`. Seat `QuickReleaseDirectorHub` onto the existing Front Boom (`55.5 mm` to the internal stop), align its curved cross-arm coplanar with `RearHub`, and cinch two `4.8 mm` zip ties into the collet grooves. Mount the `40.25"` Director 1 blade curved-side-up across the 5 grip ribs with one zip tie per arm.
 2. **Assemble the detachable extension:** Seat the `17 1/2"` (`445.3 mm`) 3/4" PVC extension pipe into `ExtensionCoupler` (`48.0 mm` stop) and your standard `DirectorHub` (`55.5 mm` stop). **Important:** Align `ExtensionCoupler`'s bottom key spline with the **underside blade channel** of the 2nd `DirectorHub` before cinching the collet zip ties so the 2nd director is dead-coplanar (`0.0°` roll) when plugged in!
 3. **Tether `QuickReleasePin` *(recommended)*:** Tie a short `4"` loop of paracord or shock cord through `QuickReleasePin`'s `Ø4.0 mm` head hole and around `QuickReleaseDirectorHub`'s barrel so the pin can never be dropped in tall grass.
-4. **Swap in 5 seconds:**
-   - **3-element carry:** Insert `NoseEndCap` into `QuickReleaseDirectorHub` and snap `QuickReleasePin` through the cross-bore (pin stays safely stowed!).
-   - **4-element high-gain mode:** Pinch `QuickReleasePin`'s split barbs and pull it out, pop off `NoseEndCap`, slide in the keyed `ExtensionCoupler` boom until the `Ø35.0 mm` shoulders butt flush, and push `QuickReleasePin` straight through until the barbs click open.
+4. **Swap & Fold in 5 Seconds:**
+   - **Fold with the extension still attached (`ExtensionFoldClip`):** Replace your standard `FoldClip` with `ExtensionFoldClip` (same captive zip-tie pivot on the rear boom). Swing it up so the tilted upper boom sweeps into the **Upper Position (`45.5 mm` gap)** — holding the extension cleanly `~3–4 mm` off the UV-K1 radio without unclipping the radio or unplugging the extension. When you remove the extension for 3-element mode, sweep it into the **Lower Position (`13.5 mm` gap)** for a dead-flat fold.
+   - **Compact `24"` carry with detached extension (`ExtensionStowClip`):** Pull `QuickReleasePin`, unplug the `20.4"` extension, snap `NoseEndCap` + `QuickReleasePin` into `QuickReleaseDirectorHub`, fold the main boom completely flat into the lower `FoldClip` position, and snap the detached extension pipe into `ExtensionStowClip` parallel alongside the rear boom.
+   - **4-element high-gain deployment:** Pinch `QuickReleasePin`'s split barbs and pull it out, pop off `NoseEndCap`, slide in the keyed `ExtensionCoupler` boom until the `Ø35.0 mm` shoulders butt flush, and push `QuickReleasePin` straight through until the barbs click open.
 
 ---
 
@@ -69,9 +74,12 @@ Because `QuickReleaseDirectorHub` preserves `DirectorHub`'s exact `55.5 mm` PVC 
 | `arm_span` | `38.0 mm` | `34 – 55 mm` | Director cross-arm half-span (`76 mm` total width) |
 | `blade_arc_w` | `25.4 mm` | `22 – 28 mm` | Tape measure blade width along the curved arc (`1"` = `25.4 mm`) |
 | `stow_loop_h` | `8.0 mm` | `4.5 – 10.0 mm` | Standardized top blade-tip stowage loop inner height (`3.0 mm` gap) |
+| `pipe_gap_low` *(clips)* | `13.5 mm` | `11.5 – 18.0 mm` | `ExtensionFoldClip` Position 1 (3-element flat fold) pipe-to-pipe gap (`1.8 mm` radial play) |
+| `pipe_gap_high` *(clips)* | `45.5 mm` | `42.0 – 56.0 mm` | `ExtensionFoldClip` Position 2 (4-element over-radio fold) pipe-to-pipe gap (`2.6 mm` radial play) |
+| `stow_gap` *(clips)* | `9.0 mm` | `6.5 – 16.0 mm` | `ExtensionStowClip` parallel pipe-to-pipe side-stow spacing |
 
 ## Print Settings (Pre-Baked for Bambu Lab X2D `0.4 mm` PETG)
 
-- **Orientation:** All parts are pre-oriented on their flat print faces at `Z = 0` (`QuickReleaseDirectorHub` on its flat front QR mouth, `ExtensionCoupler` on its rear collet mouth, `NoseEndCap` on its chamfered nose face, and `QuickReleasePin` flat on its shaved underside; `director_extension_all.3mf` lays out all 4 non-overlapping on one plate).
-- **Supports:** **`ExtensionCoupler`, `NoseEndCap`, and `QuickReleasePin` print 100% support-free.** Only **`QuickReleaseDirectorHub`** uses **Auto Tree Supports (On Build Plate Only)** for its horizontal cross-arms (all internal bores, `45°` conical bulkhead, and `45°` teardrop pin bores require zero internal supports).
-- **Settings:** Plain **PETG** or **ASA**, `0.20 mm` layer height, `4` wall loops, `5` top/bottom shells, `30%` gyroid infill (`25%` on `NoseEndCap`; **`100%` `zig-zag` rectilinear + `10` wall loops** on **`QuickReleasePin`** for continuous longitudinal grain), `outer_only` brim on `QuickReleaseDirectorHub` & `ExtensionCoupler`, `no_brim` on `NoseEndCap` & `QuickReleasePin`.
+- **Orientation:** All parts are pre-oriented on their flat print faces at `Z = 0` (`QuickReleaseDirectorHub` on its flat front QR mouth, `ExtensionCoupler` on its rear collet mouth, `NoseEndCap` on its chamfered nose face, `QuickReleasePin` flat on its shaved underside, and `ExtensionFoldClip` / `ExtensionStowClip` flat on `Z = 0` for continuous `XY` C-clip spring loops; `director_extension_all.3mf` lays out all 6 non-overlapping on one plate).
+- **Supports:** **`ExtensionCoupler`, `NoseEndCap`, `QuickReleasePin`, `ExtensionFoldClip`, and `ExtensionStowClip` print 100% support-free.** Only **`QuickReleaseDirectorHub`** uses **Auto Tree Supports (On Build Plate Only)** for its horizontal cross-arms (all internal bores, `45°` conical bulkhead, and `45°` teardrop pin bores require zero internal supports).
+- **Settings:** Plain **PETG** or **ASA**, `0.20 mm` layer height, `4` wall loops, `5` top/bottom shells, `30%` gyroid infill (`25%` on `NoseEndCap`; **`100%` `zig-zag` rectilinear + `10` wall loops** on **`QuickReleasePin`** for continuous longitudinal grain), `outer_only` brim on `QuickReleaseDirectorHub` & `ExtensionCoupler`, `no_brim` on `NoseEndCap`, `QuickReleasePin`, `ExtensionFoldClip`, and `ExtensionStowClip`.
