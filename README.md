@@ -37,7 +37,7 @@
 | [folding-handle](parts/folding-handle/) | **Optional** | 100% support-free ergonomic folding 45° pistol grip (`50 mm` 4-finger PVC collet, seamless single-loft clevis, flared pommel, and horizontal-grain click-detent `GripLatch` locking both deployed at `45°` and folded flat at `0°` under the rear pipe) |
 | [molle-mount](parts/molle-mount/) | **Optional** | 1-piece support-free 3/4" PVC snap-on backpack MOLLE/PALS carrier with dual `1.5"`-pitch top-entry slats (2 full `1"` PALS rows), `45°` anti-bounce bumps, dual zip-tie grooves, and a `Ø5.5 mm` shock-cord eyelet |
 | [compass-mount](parts/compass-mount/) | **Optional** | 1-piece zero-metal, support-free elevated baseplate compass dock (`46 mm` PVC foot clearing folded `DirectorHub` + `45°` swept `84 mm` deck supporting the rotating bezel above `ReflectorHub`'s coax arch; fits `54–62 mm` Silva/Suunto baseplates) |
-| [band-clips](parts/band-clips/) | **Optional** | 100% support-free dual-band VHF comms kit: `6×` ultralight 3-point compliant `BandClip`s (clamp `180°` folded tape tips flat for `144–151 MHz` VHF comms without scratching) + low-profile 3/4" PVC snap-on `ClipCaddy` stowing all 6 clips on the boom at `121.5 MHz` |
+| [band-clips](parts/band-clips/) | **Optional** | 100% support-free dual-band VHF comms kit: `6×` closed-loop `360°` contoured sliding `BandClip` sleeves (self-lock `180°` folded tape tips for `144–151 MHz` VHF comms; impossible to pry open) + compact twin-fin 3/4" PVC snap-on `ClipCaddy` stowing all 6 sleeves on the boom at `121.5 MHz` |
 
 ---
 

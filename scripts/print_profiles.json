@@ -1,6 +1,9 @@
 {
   "base_profile": "scripts/profiles/bambu_x2d_04_petg.json",
-  "bed_size": [256.0, 256.0],
+  "bed_size": [
+    256.0,
+    256.0
+  ],
   "defaults": {
     "layer_height": "0.2",
     "initial_layer_print_height": "0.2",
@@ -259,8 +262,8 @@
       }
     },
     "parts/band-clips/band_clip.3mf": {
-      "title": "Dual-Band Fold-Back Tape Tip Keeper Clip (1x)",
-      "plate_name": "Dual-Band Keeper Clip (PETG 100%)",
+      "title": "Dual-Band Closed-Loop Sliding Tape Sleeve (1x)",
+      "plate_name": "Dual-Band Sliding Sleeve (PETG 100%)",
       "global": {
         "sparse_infill_density": "100%",
         "sparse_infill_pattern": "zig-zag",
@@ -270,8 +273,8 @@
       }
     },
     "parts/band-clips/clip_caddy.3mf": {
-      "title": "3/4\" PVC Boom Dual-Band Clip Stowage Caddy",
-      "plate_name": "Dual-Band Clip Caddy (PETG)",
+      "title": "Dual-Band Twin-Fin 3/4\" PVC Boom Caddy",
+      "plate_name": "Dual-Band Twin-Fin Caddy (PETG)",
       "global": {
         "sparse_infill_density": "30%",
         "sparse_infill_pattern": "gyroid",
@@ -281,8 +284,8 @@
       }
     },
     "parts/band-clips/band_clips_all.3mf": {
-      "title": "Dual-Band Fold-Back Keeper Clips (6x) + Boom Caddy Plate",
-      "plate_name": "Dual-Band Clips 6x + Caddy (PETG)",
+      "title": "Dual-Band Closed-Loop Sleeves (6x) + Twin-Fin Boom Caddy",
+      "plate_name": "Dual-Band Sleeves 6x + Caddy (PETG)",
       "global": {
         "sparse_infill_density": "100%",
         "sparse_infill_pattern": "zig-zag",
