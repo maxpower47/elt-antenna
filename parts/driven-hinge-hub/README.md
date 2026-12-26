@@ -14,14 +14,14 @@ PVC-cross-style center feedpoint hub and effortless 185°-folding boom hinge for
 
 | Body | 3MF File | Print Size (X × Y × Z) | Qty | Purpose |
 |---|---|---|---|---|
-| `RearHub` | `rear_hub.3mf` | `104.0 × 55.8 × 123.5 mm` | 1 | 3/4" PVC rear socket with **30 mm 4-finger flexible collet** (`2.8 mm` wall, 4 slits with breakaway print tie-bridges, **2 zip-tie grooves**, **8 internal axial grip teeth**), **Ø35.0 mm cross-arms** with arc-calibrated `24.0 mm` blade guide channels, 3 grip ribs & 2 zip-tie grooves per arm, top `28.5 × 6.5 mm` blade stowage loops, `0.5"` center insulating divider + RG-8X coax strain-relief clip, **3 molded hairpin match clips** (2 side C-clips + front J-hook), low-profile 185°-clear outer hinge knuckles, and dual `±135°` 45°-ramped bayonet locking lugs |
+| `RearHub` | `rear_hub.3mf` | `104.0 × 55.8 × 123.5 mm` | 1 | 3/4" PVC rear socket with **30 mm 4-finger flexible collet** (`2.8 mm` wall, 4 slits with breakaway print tie-bridges, **2 zip-tie grooves**, **8 internal axial grip teeth**), **Ø35.0 mm cross-arms** with arc-calibrated `24.0 mm` blade guide channels, 3 grip ribs & 2 zip-tie grooves per arm, top `27.5 × 4.5 mm` blade stowage loops paired with a smooth **`1.5 mm` central retention crown** (`3.0 mm` standardized retention gap matching `ReflectorHub` and `DirectorHub`), `0.5"` center insulating divider + RG-8X coax strain-relief clip, **3 molded hairpin match clips** (2 side C-clips + front J-hook), low-profile 185°-clear outer hinge knuckles, and dual `±135°` 45°-ramped bayonet locking lugs |
 | `FrontHinge` | `front_hinge.3mf` | `35.0 × 46.0 × 80.0 mm` | 1 | Front 3/4" PVC socket (`72 mm` total length, `+8.0 mm` internal pipe stop) with 28 mm 4-finger flexible collet, low-profile 185°-clear center hinge knuckle, `13.5 mm` forward `LockCollar` stowage zone, and dual `±135°` 45°-ramped bayonet anchor lugs |
 | `LockCollar` | `lock_collar.3mf` | `53.0 × 47.4 × 36.8 mm` | 1 | 1-piece captive **`360°` closed-front-ring** heavy-wall (`7.8 mm` lower armor) bayonet twist-lock sleeve with flattened `Z = +22.0 mm` front crest, `9` outer grip flutes, wide `23°` (`0.60 mm` radial) entry channels, dual `-0.50 → +0.45 mm` helical cam rear pockets, tapered stow cam pockets, and a **`2.8 × 25.3 mm` `-X` curved cantilever snap-arm + thumb-lift tab** that clicks positively behind `RearHub`'s `-X` bayonet boss |
 | `FeedCover` | `feed_cover.3mf` | `42.4 × 71.7 × 41.0 mm` | 1 | 1-piece snap-on protective housing covering the driven element solder joints and entire hairpin match loop (`38.4 mm` lower width clears inner cross-arm zip ties, `0.10 mm` radial barrel fit, **`3.2 mm`-thick curved C-clip snap-wings** wrapping `9.5 mm` past equator for `2.68 mm`/side positive snap with `45°` lead-in bevels & thumb-release ledges, raised side blade skirts, and rear keyway notch around the RG-8X coax block) |
 | `HingePin` | `hinge_pin.3mf` | `39.0 × 13.0 × 9.7 mm` | 1 | Horizontal flat-backed `Ø8 mm` shear pin with flanged head and split (`1.7 mm` slot) revolved conical bullet-nose snap-barb (`Ø5.6 mm` lead-in tip tapering to `Ø9.3 mm` barb shoulder — slides cleanly into the `Ø8.4 mm` bore with zero trimming) |
 
 Also included:
-- `driven_hinge_hub.sc` — Complete parametric SolidCraft source design (all 5 bodies, 0 DOF on all sketches, 192 features with 0 warnings/errors)
+- `driven_hinge_hub.sc` — Complete parametric SolidCraft source design (all 5 bodies, 0 DOF on all sketches, 0 warnings/errors)
 - `driven_hinge_hub_all.3mf` — All 5 bodies arranged on one Bambu Studio X2D PETG plate at `Z = 0` with per-object slicer overrides (`HingePin` at `100%` `zig-zag` + `10` walls, support enabled on `RearHub`/`LockCollar` and disabled on `FrontHinge`/`FeedCover`/`HingePin`)
 - `driven_hinge_hub.step` — STEP CAD exchange file
 
@@ -67,6 +67,8 @@ Also included:
 | `cover_clear` | `0.10 mm` | 0.08–0.30 mm | Radial clearance inside `FeedCover` snap-wings |
 | `feed_gap` | `12.7 mm` | 8–20 mm | Insulating gap between the two driven blade inner tips (`0.5"`) |
 | `blade_arc_w` | `25.4 mm` | 12.7–32 mm | Tape measure blade width along the curved arc (`1"` = `25.4 mm`) |
+| `stow_loop_h` | `4.5 mm` | 3.5–8.0 mm | Blade-tip stowage loop inner height above cross-arm apex (`3.0 mm` retention gap above central crown) |
+| `stow_crown_h` | `1.5 mm` | 0.5–3.0 mm | Smooth central blade-stowage retention crown height above `RearHub` barrel top |
 | `coax_od` | `6.3 mm` | 3.0–8.0 mm | Coax OD for snap-in strain relief (RG-8X / Mini-8) |
 
 ## Print Settings (Baked into `.3mf` for Bambu Lab X2D 0.4 mm PETG)
