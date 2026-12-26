@@ -263,13 +263,13 @@
     },
     "parts/band-clips/band_clip.3mf": {
       "title": "Dual-Band Closed-Loop Sliding Tape Sleeve (1x)",
-      "plate_name": "Dual-Band Sliding Sleeve (PETG 100%)",
+      "plate_name": "Dual-Band Sliding Sleeve (PETG)",
       "global": {
-        "sparse_infill_density": "100%",
-        "sparse_infill_pattern": "zig-zag",
-        "wall_loops": "4",
+        "sparse_infill_density": "25%",
+        "sparse_infill_pattern": "gyroid",
+        "wall_loops": "6",
         "enable_support": "0",
-        "brim_type": "no_brim"
+        "brim_type": "outer_only"
       }
     },
     "parts/band-clips/clip_caddy.3mf": {
@@ -287,16 +287,18 @@
       "title": "Dual-Band Closed-Loop Sleeves (6x) + Twin-Fin Boom Caddy",
       "plate_name": "Dual-Band Sleeves 6x + Caddy (PETG)",
       "global": {
-        "sparse_infill_density": "100%",
-        "sparse_infill_pattern": "zig-zag",
-        "wall_loops": "4",
+        "sparse_infill_density": "25%",
+        "sparse_infill_pattern": "gyroid",
+        "wall_loops": "6",
         "enable_support": "0",
-        "brim_type": "no_brim"
+        "brim_type": "outer_only"
       },
       "objects": {
         "ClipCaddy": {
           "sparse_infill_density": "30%",
-          "sparse_infill_pattern": "gyroid"
+          "sparse_infill_pattern": "gyroid",
+          "wall_loops": "4",
+          "brim_type": "no_brim"
         }
       }
     },

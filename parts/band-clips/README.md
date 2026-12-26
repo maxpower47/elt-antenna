@@ -8,11 +8,11 @@ A **100% 3D-printed, support-free, zero-metal** dual-band conversion kit that le
 
 | Body | 3MF File | Print Size (X × Y × Z) | Qty | Purpose |
 |---|---|---|---|---|
-| `BandClip` | `band_clip.3mf` | `32.2 × 8.4 × 24.0 mm` | 6 | **Closed-loop `360°` contoured sliding sleeve (`~5.5 g` each)** engineered specifically for the opposing transverse curves (`()` lens spring) and `180°` fold torque of a folded 1" (`25.4 mm`) steel tape measure blade. Its continuous-perimeter closed ring (`2.6 mm` walls, `24.0 mm` axial length) turns the blades' outward spring force into self-locking clamping friction — impossible to pry open or pop off sideways. Features a smooth hourglass bore (`27.0 mm` wide, `3.2 mm` rounded edge pockets, `2.0 mm` center pinch pads), symmetric **`1.2 mm × 45°` internal funnel chamfers** on both mouths (widening entry to `4.4 mm` center / `5.6 mm` edges for effortless reversible loading), and `45°` tactile external thumb-grip V-grooves on both flat faces. |
+| `BandClip` | `band_clip.3mf` | `32.2 × 8.4 × 24.0 mm` | 6 | **Closed-loop `360°` contoured sliding sleeve (`~5.4 g` each)** engineered specifically for the opposing transverse curves (`()` lens spring) and `180°` fold torque of a folded 1" (`25.4 mm`) steel tape measure blade. Its continuous-perimeter closed ring (`2.6 mm` walls, `24.0 mm` axial length) turns the blades' outward spring force into self-locking clamping friction — impossible to pry open or pop off sideways. Features a smooth hourglass bore (`27.0 mm` wide, `3.2 mm` rounded edge pockets, `2.0 mm` center pinch pads), symmetric **steep `60°` (`1.2 mm × 2.1 mm`) internal funnel chamfers** on both mouths (widening entry to `4.4 mm` center / `5.6 mm` edges with low `27%` per-layer overhang), and full-height zero-overhang vertical tactile grip flutes on both flat faces. |
 | `ClipCaddy` | `clip_caddy.3mf` | `49.1 × 30.1 × 82.0 mm` | 1 | **Compact snap-on 3/4" Schedule 40 PVC twin-fin stowage rack** (`54.4 × 35.0 × 82.0 mm` fully loaded with all 6 sleeves). Combines a `238°` flexing PVC C-clip (`45°` flared entry lips, dual recessed `45°`-flanked `5.5 mm` zip-tie grooves) with twin free-standing vertical contoured stowage fins anchored exclusively to the rigid upper spine at `Z = 0..6 mm` (leaving the lower C-clip jaws 100% free to flex). Each fin mirrors `BandClip`'s hourglass bore (`2.7 mm` edge lobes, `2.12 mm` center pinch preload = `0.06 mm/side` gentle elastic grip, `0.75 mm` top lead-in chamfer) to hold **3 sleeves per side (`6` total)** rattle-free even upside down. |
 
 Also included:
-- [`band_clips_all.3mf`](band_clips_all.3mf) — Complete **100% support-free** Bambu Studio X2D PETG plate with **1× `ClipCaddy` (`30%` gyroid) + 6× `BandClip` (`100%` `zig-zag`)** pre-arranged at `Z = 0` (`~68 g` total filament)
+- [`band_clips_all.3mf`](band_clips_all.3mf) — Complete **100% support-free** Bambu Studio X2D PETG plate with **1× `ClipCaddy` (`30%` gyroid, `4` walls) + 6× `BandClip` (`6` walls, `25%` gyroid, `outer_only` brim)** pre-arranged at `Z = 0` (`~68 g` total filament)
 - [`band_clips.step`](band_clips.step) — STEP CAD exchange file
 - [`band_clips.sc`](band_clips.sc) — Parametric SolidCraft source design (`0 DOF` on all 10 sketches, `0` warnings/errors)
 
@@ -70,7 +70,7 @@ Because a `180°` folded-back steel tip creates a slight capacitive/parallel-stu
 | `bore_pinch` | `2.0 mm` | `1.4 – 2.8 mm` | `BandClip` center pinch gap flattening folded opposing blade curves |
 | `sleeve_wall` | `2.6 mm` | `2.0 – 3.5 mm` | `BandClip` closed-loop wall thickness |
 | `sleeve_len` | `24.0 mm` | `18 – 34 mm` | `BandClip` axial length along tape blade |
-| `mouth_chamfer` | `1.2 mm` | `0.6 – 1.5 mm` | `45°` internal entry funnel chamfer on both mouths |
+| `mouth_chamfer` | `1.2 mm` | `0.6 – 1.5 mm` | Steep `60°` (`1.2 × 2.1 mm`) internal entry funnel radial width on both mouths |
 | `caddy_base_h` | `6.0 mm` | `4.5 – 9.0 mm` | `ClipCaddy` bottom base flange height |
 | `caddy_fit_interf` | `0.12 mm` | `0.0 – 0.25 mm` | `ClipCaddy` stowage fin elastic retention preload at center pinch pads |
 | `sleeves_per_side` | `3` | `1 – 4` *(integer)* | Number of sleeves stacked per side (`2 × sleeves_per_side` total) |
@@ -78,6 +78,6 @@ Because a `180°` folded-back steel tip creates a slight capacitive/parallel-stu
 ## Print Settings (Pre-Baked for Bambu Lab X2D `0.4 mm` PETG)
 
 - **Orientation:** Both parts print upright flat on `Z = 0` so continuous `360°` `XY` extruded perimeters wrap around `BandClip`'s closed tension loop (putting the tape's outward spring force purely along continuous fibers, never across layer lines) and around `ClipCaddy`'s flexing PVC C-clip arms.
-- **Supports:** **None** (`enable_support: 0`) — 100% support-free (`45°` internal mouth funnels, `45°` tactile V-grooves, `45°` zip-tie grooves, and flat-on-bed base arms).
+- **Supports:** **None** (`enable_support: 0`) — 100% support-free (steep `60°` internal mouth funnels, zero-overhang full-height vertical grip flutes, `45°` zip-tie grooves, and flat-on-bed base arms).
 - **Material:** Plain **PETG** or **ASA** (non-conductive/RF-neutral on the tape tips; avoid carbon-fiber filament on the sleeves!). High-visibility **orange, yellow, or lime PETG** makes the sleeves easy to spot in grass.
-- **Settings:** `0.20 mm` layer height, `4` wall loops, `5` top/bottom shells, **`100%` `zig-zag`** infill on `BandClip` (`30%` gyroid on `ClipCaddy`), `no_brim`.
+- **Settings:** `0.20 mm` layer height, `5` top/bottom shells; **`BandClip`:** **`6` wall loops + `25%` gyroid** (keeps walls 100% solid continuous XY perimeters without `100%` zig-zag nozzle buildup) + **`outer_only` brim** (anchors the chamfered bottom rim while keeping the inside bore clear); **`ClipCaddy`:** `4` wall loops, `30%` gyroid, `no_brim`. *(When batch-printing multiple `BandClip` sleeves alone, `Print sequence: By object` eliminates inter-part travels completely.)*
