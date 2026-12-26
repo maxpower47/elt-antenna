@@ -12,7 +12,7 @@ A 1-piece, **100% support-free**, tool-free parametric backpack carrier clip des
   - Spaced on standard MIL-STD PALS **`1.50"` (`38.1 mm`)** horizontal column pitch with slim **`17.0 mm` high-clearance slats** (`4.5 mm` base thickness, chamfered vertical edges) for generous lateral wiggle room through tight stitched Cordura loops.
   - **`14.0 mm` staggered lead-in (`112.0 mm` lead slat / `98.0 mm` follow slat):** The longer left lead slat enters each PALS row first to self-align the clip one-handed, letting the second slat drop straight into the adjacent column with zero fumbling — while **both** slats still fully engage **2 complete `1"` (`25.4 mm`) PALS webbing rows**.
   - **Inward-ramped shoehorn wedge tips:** Each slat tapers over `16.0 mm` from `17.0 mm → 6.0 mm` wide and `4.5 mm → 1.8 mm` thick with the **main wedge ramp facing inward toward the PALS webbing** (while the rear face stays flat against the backpack fabric with a subtle `0.6 mm` anti-snag nose bevel), so the thin leading tip slips straight behind tight flat-stitched PALS loops and smoothly scoops them outward into the webbing channel.
-  - **Generous `8.0 mm` webbing clearance channel** behind the C-clip accommodates thick layered tactical pack webbing and recessed zip ties with low drag.
+  - **Generous `11.0 mm` webbing clearance channel** behind the C-clip stands the PVC boom comfortably off the backpack, accommodating thick layered tactical pack webbing, recessed zip-tie heads, and effortless insertion with low drag.
 - **Low-Drag Asymmetric Anti-Bounce Bumps:** Three subtle `1.2 mm` inward retention bumps (below Row 1 on both slats, plus below Row 2 on the lead slat) pair a shallow **`16°` insertion ramp** (glides down into webbing with minimal force) with a crisp **`45°` retention shoulder** (hooks cleanly under the PALS strap edge so the antenna won't bounce out while hiking).
 - **Paracord / Shock-Cord Retention Eyelet:** Centered `Ø5.5 mm` vertical through-hole in the top shoulder bar for an optional shock-cord retainer loop, carabiner lanyard, or dummy cord.
 - **Reinforced Root Geometry:** Outer `1.5 mm` tapered central stiffening spines along the upper root of both slats plus an underside `45°` center bridge gusset stiffen the load-bearing top shoulder without needing a single support.
@@ -25,8 +25,8 @@ A 1-piece, **100% support-free**, tool-free parametric backpack carrier clip des
 
 ## Overall Dimensions
 
-- **Overall Envelope:** `55.1 × 38.3 × 112.0 mm` (`2.17" × 1.51" × 4.41"`)
-- **Mass (PETG @ 30% infill):** `~42 g` (`32.6 cm³` solid volume)
+- **Overall Envelope:** `55.1 × 41.3 × 112.0 mm` (`2.17" × 1.62" × 4.41"`)
+- **Mass (PETG @ 30% infill):** `~44 g` (`33.8 cm³` solid volume)
 
 ## Driving Parameters ([`molle_mount.sc`](molle_mount.sc))
 
@@ -47,7 +47,7 @@ A 1-piece, **100% support-free**, tool-free parametric backpack carrier clip des
 | `tip_w` | `6.0 mm` | `4.5 – 9.0 mm` | Narrowed bullet-nose tip width for smooth loop entry |
 | `tip_edge_t` | `1.8 mm` | `1.4 – 2.8 mm` | Wedge-tapered spatula thickness at slat nose |
 | `bar_h` | `12.0 mm` | `9 – 16 mm` | Top shoulder crossbar height (flat on build plate at `Z = 0`) |
-| `web_gap` | `8.0 mm` | `6.0 – 10.5 mm` | Clearance channel between C-clip back and MOLLE slats |
+| `web_gap` | `11.0 mm` | `6.5 – 14.0 mm` | Clearance channel between C-clip back and MOLLE slats |
 | `bump_h` | `1.2 mm` | `0.8 – 2.0 mm` | Low-drag asymmetric retention bump height (`45°` hold, `16°` entry) |
 | `rib_t` | `1.5 mm` | `1.0 – 2.5 mm` | Outer longitudinal root stiffening spine thickness |
 
