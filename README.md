@@ -22,9 +22,11 @@
 
 ### Optional Field Accessories
 
-| [Folding 45° DF Handle](parts/folding-handle/) | [MOLLE Backpack Carrier Clip](parts/molle-mount/) | [Baseplate Compass Mount](parts/compass-mount/) | [Dual-Band Keeper Clips](parts/band-clips/) |
-| :---: | :---: | :---: | :---: |
-| [![Folding 45° DF Handle](parts/folding-handle/cover_1.png)](parts/folding-handle/) | [![MOLLE Backpack Carrier Clip](parts/molle-mount/cover_1.png)](parts/molle-mount/) | [![Baseplate Compass Mount](parts/compass-mount/cover_1.png)](parts/compass-mount/) | [![Dual-Band Keeper Clips](parts/band-clips/cover_1.png)](parts/band-clips/) |
+| [Folding 45° DF Handle](parts/folding-handle/) | [MOLLE Backpack Carrier Clip](parts/molle-mount/) | [Baseplate Compass Mount](parts/compass-mount/) |
+| :---: | :---: | :---: |
+| [![Folding 45° DF Handle](parts/folding-handle/cover_1.png)](parts/folding-handle/) | [![MOLLE Backpack Carrier Clip](parts/molle-mount/cover_1.png)](parts/molle-mount/) | [![Baseplate Compass Mount](parts/compass-mount/cover_1.png)](parts/compass-mount/) |
+| **[Dual-Band Keeper Clips](parts/band-clips/)** | **[Quick-Release Director Extension](parts/director-extension/)** | |
+| [![Dual-Band Keeper Clips](parts/band-clips/cover_1.png)](parts/band-clips/) | [![Quick-Release Director Extension](parts/director-extension/cover_1.png)](parts/director-extension/) | |
 
 ### Part Details
 
@@ -38,6 +40,7 @@
 | [molle-mount](parts/molle-mount/) | **Optional** | 1-piece support-free 3/4" PVC snap-on backpack MOLLE/PALS carrier with dual `1.5"`-pitch top-entry slats (2 full `1"` PALS rows), `45°` anti-bounce bumps, dual zip-tie grooves, and a `Ø5.5 mm` shock-cord eyelet |
 | [compass-mount](parts/compass-mount/) | **Optional** | 1-piece zero-metal, support-free elevated baseplate compass dock (`46 mm` PVC foot clearing folded `DirectorHub` + `45°` swept `84 mm` deck supporting the rotating bezel above `ReflectorHub`'s coax arch; fits `54–62 mm` Silva/Suunto baseplates) |
 | [band-clips](parts/band-clips/) | **Optional** | 100% support-free dual-band VHF comms kit: `6×` captive closed-loop `360°` contoured sliding `BandClip` sleeves that park inboard against the hubs on `121.5 MHz` and slide outward to self-lock `180°` folded tape tips for `144–151 MHz` VHF comms (no separate boom caddy needed) |
+| [director-extension](parts/director-extension/) | **Optional** | 6-part tool-free quick-release front coupling & carry kit (`QuickReleaseDirectorHub`, keyed `ExtensionCoupler`, protective `NoseEndCap`, horizontal-grain tethered `QuickReleasePin`, dual-position `ExtensionFoldClip` clearing the UV-K1 radio when folded with the extension installed, and parallel `ExtensionStowClip` to snap the detached extension along the rear boom) to convert the 3-element Yagi into a higher-gain 4-element Yagi in 5 seconds |
 
 ---
 
@@ -86,6 +89,7 @@ You can print the entire deluxe kit in **two `256 × 256 mm` plates** (or print 
 | **[all_parts_plate.3mf](all_parts_plate.3mf)** | All **9 core parts**: `RearHub`, `FrontHinge`, `LockCollar`, `FeedCover`, `HingePin`, `ReflectorHub`, `DirectorHub`, `FoldClip`, `RadioMount` | Tree (build plate only) on `RearHub`, `LockCollar`, `ReflectorHub`, `DirectorHub`; **none** on the other 5 | `~360–440 g` |
 | **[accessories_plate.3mf](accessories_plate.3mf)** | All **6 optional accessory parts**: `HandleBase`, `HandleGrip`, `GripLatch`, `PivotPin`, `MolleMount`, `CompassMount` | **100% Support-Free** (`enable_support: 0`) | `~240–295 g` |
 | [parts/folding-handle/folding_handle_all.3mf](parts/folding-handle/folding_handle_all.3mf) | Just the 4 `folding-handle` parts (`HandleBase`, `HandleGrip`, `GripLatch`, `PivotPin`) | **100% Support-Free** | `~135–165 g` |
+| [parts/director-extension/director_extension_all.3mf](parts/director-extension/director_extension_all.3mf) | Optional 6-part **4-element extension kit**: `QuickReleaseDirectorHub`, `ExtensionCoupler`, `NoseEndCap`, `QuickReleasePin`, `ExtensionFoldClip`, `ExtensionStowClip` | Tree (build plate only) on `QuickReleaseDirectorHub`; **none** on the other 5 | `~175–215 g` |
 
 ### Printing Notes (Bambu Studio & Other Slicers)
 - **Material:** Plain **PETG** or **ASA** is recommended for outdoor durability, RF transparency at `121.5 MHz`, and springy snap-fit retention. Avoid PLA (brittle snap clips, softens in hot vehicles).
@@ -109,10 +113,11 @@ Calculated directly from each hub's internal pipe-stop coordinates for **`19.5"`
 | **Rear Boom** (`ReflectorHub` → `RearHub`) | **`553.8 mm`** | **`21 13/16"`** (`21.80"`) | `43.5 mm` (`1.71"`) into `ReflectorHub` front flat stop + `106.5 mm` (`4.19"`) through `RearHub` (`60.5 mm` past driven CL) | `403.8 mm` (`15 7/8"`) |
 | **Front Boom** (`FrontHinge` → `DirectorHub`) | **`427.8 mm`** | **`16 13/16"`** (`16.84"`) | `64.0 mm` (`2.52"`) into `FrontHinge` stop (`77.5 mm` ahead of driven CL) + `55.5 mm` (`2.19"`) into `DirectorHub` (`10.0 mm` past director CL) | `308.3 mm` (`12 1/8"`) |
 | **Rear Handle** (`HandleBase` → `ReflectorHub`) | **`254–305 mm`** | **`10"–12"`** *(preference)* | `38.2 mm` (`1.50"`) into `ReflectorHub` rear stop + `50.0 mm` (`1.97"`) into `HandleBase` | `~6.5"–8.5"` *(for sliding `RadioMount`)* |
+| **Director Extension** *(optional 4-el, `ExtensionCoupler` → 2nd `DirectorHub`)* | **`445.3 mm`** | **`17 1/2"`** (`17.53"`) | `48.0 mm` (`1.89"`) into `ExtensionCoupler` stop + `55.5 mm` (`2.19"`) into 2nd `DirectorHub` (`10.0 mm` past D2 CL) | `341.8 mm` (`13 7/16"`) |
 
 - **If `ReflectorHub` is flipped 180°** (coax arch facing rearward toward the handle): cut the **Rear Boom** to **`550.0 mm` (`21 5/8"`)**.
-- **Custom spacing formulas (spacing $S$ in mm):** $\text{Rear Boom} = S + 58.5\text{ mm}$ (or $S + 54.7\text{ mm}$ if `ReflectorHub` is flipped); $\text{Front Boom} = S - 67.5\text{ mm}$.
-- **Assembled & folded lengths:** `42 3/8"` (`1076 mm`) tip-to-reflector-collet (plus rear handle); folded `180°` at the hinge, the `18.4"` (`467 mm`) front boom tucks cleanly inside the `24.0"` (`609 mm`) rear boom, leaving a **`52.5 mm` (`2.07"`)** clear exposed PVC zone right ahead of `ReflectorHub` for `CompassMount`.
+- **Custom spacing formulas (spacing $S$ in mm):** $\text{Rear Boom} = S + 58.5\text{ mm}$ (or $S + 54.7\text{ mm}$ if `ReflectorHub` is flipped); $\text{Front Boom} = S - 67.5\text{ mm}$; $\text{Extension PVC} = S - 50.0\text{ mm}$.
+- **Assembled & folded lengths:** `42 3/8"` (`1076 mm`) tip-to-reflector-collet in 3-element mode (`61 7/8"` / `1571 mm` with the 4-element extension attached, plus rear handle). Folded `180°` at the hinge in 3-element mode, the `18.4"` (`467 mm`) front boom tucks cleanly inside the `24.0"` (`609 mm`) rear boom, leaving a **`52.5 mm` (`2.07"`)** clear exposed PVC zone right ahead of `ReflectorHub` for `CompassMount`; the detached `~20.4"` extension stows beside the rear boom in `ExtensionStowClip`, or stays attached and folds clear over the UV-K1 radio via `ExtensionFoldClip` (see [parts/director-extension/](parts/director-extension/)).
 
 ---
 
@@ -124,8 +129,23 @@ These exact element and hairpin dimensions were **built and verified with a VNA 
 |---|---|---|---|
 | **Reflector** | `1` continuous blade | **`45.75"`** (`45 3/4"` / `1162 mm`) | Centered in `ReflectorHub` underside saddle, curved side up, secured with 2 zip ties |
 | **Driven Element** | `2` halves | **`21.5"` each** (`21 1/2"` / `546 mm` × 2) | `43.5"` (`1105 mm`) tip-to-tip across `RearHub`'s `0.5"` (`12.7 mm`) center divider; 2 zip ties per side |
-| **Director** | `1` continuous blade | **`40.25"`** (`40 1/4"` / `1022 mm`) | Centered in `DirectorHub` underside saddle, curved side up, secured with 2 zip ties |
+| **Director (D1)** | `1` continuous blade | **`40.25"`** (`40 1/4"` / `1022 mm`) | Centered in `DirectorHub` (or `QuickReleaseDirectorHub`) underside saddle, curved side up, secured with 2 zip ties |
+| **2nd Director (D2)** *(optional 4-el)* | `1` continuous blade | **`~38.5"`** (`978 mm`, start at `39.0"`) | Centered in 2nd `DirectorHub` at `+19.5"` ahead of D1 (see [parts/director-extension/](parts/director-extension/)); trim in `1/4"` steps on a VNA |
 | **Hairpin Match** | `1` wire loop (`14–16 AWG`) | **`5.0"`** (`127 mm`) | Snaps cleanly into `RearHub`'s molded underside clips; verified resonant on `121.5 MHz` with a NanoVNA |
+
+### Expected RF Performance (`121.5 MHz`, Free-Space Modeled)
+
+Calculated via Method of Moments on the exact element lengths and `19.5"` (`0.201 λ`) spacing above (curved 1" tape equivalent radius `a_eq ≈ 6.5–7.0 mm`):
+
+| Metric (`121.5 MHz`) | 3-Element Base (`0.40 λ` boom) | 4-Element Extension (`0.60 λ` boom, `D2 = 38.5"`) | Change |
+|---|---:|---:|---:|
+| **Forward Gain** | **`8.2 dBi`** (`6.0 dBd`) | **`9.2 dBi`** (`7.0 dBd`) | **`+1.0 dB`** |
+| **E-Plane `-3 dB` Beamwidth** *(plane of elements)* | **`62.4°`** | **`58.7°`** | **`-3.7°`** (`~6%` narrower) |
+| **H-Plane `-3 dB` Beamwidth** *(perp. to elements)* | **`95.5°`** | **`82.3°`** | **`-13.2°`** (`~14%` narrower) |
+| **Front-to-Back (F/B) Ratio** | **`~12.5 dB`** | **`~8.6 dB`** | `-3.9 dB` |
+| **SWR with Unchanged `5.0"` Hairpin** | `~1.15:1` (`0.02 dB` loss) | `~1.67:1` (`0.28 dB` loss) | `~+0.7 dB` net realized gain |
+
+*Tip:* When holding the elements **vertical** for a vertically polarized beacon, your horizontal sweeping plane is the **H-plane** (`95.5° → 82.3°`), making the 4-element beam noticeably sharper during walk-ins while deep side nulls remain at `±90°`.
 
 > [!CAUTION]
 > **Receive-Only Frequency:** `121.5 MHz` is the international aviation distress frequency — **never transmit with a radio on `121.5 MHz`**. If you want to verify tuning on your own build, sweep it on the bench with a milliwatt **VNA (e.g., NanoVNA)** or test receive null/front-to-back performance on a local aviation ATIS/AWOS or authorized practice beacon.
