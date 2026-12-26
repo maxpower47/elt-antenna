@@ -1,6 +1,9 @@
 {
   "base_profile": "scripts/profiles/bambu_x2d_04_petg.json",
-  "bed_size": [256.0, 256.0],
+  "bed_size": [
+    256.0,
+    256.0
+  ],
   "defaults": {
     "layer_height": "0.2",
     "initial_layer_print_height": "0.2",
@@ -362,6 +365,31 @@
           "enable_support": "0",
           "brim_type": "no_brim"
         }
+      }
+    },
+    "parts/band-clips/band_clip.3mf": {
+      "title": "Dual-Band Closed-Loop Sliding Tape Sleeve (1x)",
+      "plate_name": "Dual-Band Sliding Sleeve 1x (PETG)",
+      "global": {
+        "sparse_infill_density": "25%",
+        "sparse_infill_pattern": "gyroid",
+        "wall_loops": "6",
+        "enable_support": "0",
+        "brim_type": "outer_only",
+        "reduce_crossing_wall": "1"
+      }
+    },
+    "parts/band-clips/band_clips_all.3mf": {
+      "title": "Dual-Band Closed-Loop Sliding Tape Sleeves (6x Complete Set, By Object)",
+      "plate_name": "Dual-Band Sliding Sleeves 6x (By Object PETG)",
+      "global": {
+        "sparse_infill_density": "25%",
+        "sparse_infill_pattern": "gyroid",
+        "wall_loops": "6",
+        "enable_support": "0",
+        "brim_type": "outer_only",
+        "print_sequence": "by object",
+        "reduce_crossing_wall": "1"
       }
     },
     "all_parts_plate.3mf": {

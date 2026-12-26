@@ -22,11 +22,11 @@
 
 ### Optional Field Accessories
 
-| [Folding 45° DF Handle](parts/folding-handle/) | [MOLLE Backpack Carrier Clip](parts/molle-mount/) |
-| :---: | :---: |
-| [![Folding 45° DF Handle](parts/folding-handle/cover_1.png)](parts/folding-handle/) | [![MOLLE Backpack Carrier Clip](parts/molle-mount/cover_1.png)](parts/molle-mount/) |
-| **[Baseplate Compass Mount](parts/compass-mount/)** | **[Quick-Release Director Extension](parts/director-extension/)** |
-| [![Baseplate Compass Mount](parts/compass-mount/cover_1.png)](parts/compass-mount/) | [![Quick-Release Director Extension](parts/director-extension/cover_1.png)](parts/director-extension/) |
+| [Folding 45° DF Handle](parts/folding-handle/) | [MOLLE Backpack Carrier Clip](parts/molle-mount/) | [Baseplate Compass Mount](parts/compass-mount/) |
+| :---: | :---: | :---: |
+| [![Folding 45° DF Handle](parts/folding-handle/cover_1.png)](parts/folding-handle/) | [![MOLLE Backpack Carrier Clip](parts/molle-mount/cover_1.png)](parts/molle-mount/) | [![Baseplate Compass Mount](parts/compass-mount/cover_1.png)](parts/compass-mount/) |
+| **[Dual-Band Keeper Clips](parts/band-clips/)** | **[Quick-Release Director Extension](parts/director-extension/)** | |
+| [![Dual-Band Keeper Clips](parts/band-clips/cover_1.png)](parts/band-clips/) | [![Quick-Release Director Extension](parts/director-extension/cover_1.png)](parts/director-extension/) | |
 
 ### Part Details
 
@@ -39,6 +39,7 @@
 | [folding-handle](parts/folding-handle/) | **Optional** | 100% support-free ergonomic folding 45° pistol grip (`50 mm` 4-finger PVC collet, seamless single-loft clevis, flared pommel, and horizontal-grain click-detent `GripLatch` locking both deployed at `45°` and folded flat at `0°` under the rear pipe) |
 | [molle-mount](parts/molle-mount/) | **Optional** | 1-piece support-free 3/4" PVC snap-on backpack MOLLE/PALS carrier with dual `1.5"`-pitch top-entry slats (2 full `1"` PALS rows), `45°` anti-bounce bumps, dual zip-tie grooves, and a `Ø5.5 mm` shock-cord eyelet |
 | [compass-mount](parts/compass-mount/) | **Optional** | 1-piece zero-metal, support-free elevated baseplate compass dock (`46 mm` PVC foot clearing folded `DirectorHub` + `45°` swept `84 mm` deck supporting the rotating bezel above `ReflectorHub`'s coax arch; fits `54–62 mm` Silva/Suunto baseplates) |
+| [band-clips](parts/band-clips/) | **Optional** | 100% support-free dual-band VHF comms kit: `6×` captive closed-loop `360°` contoured sliding `BandClip` sleeves that park inboard against the hubs on `121.5 MHz` and slide outward to self-lock `180°` folded tape tips for `144–151 MHz` VHF comms (no separate boom caddy needed) |
 | [director-extension](parts/director-extension/) | **Optional** | 6-part tool-free quick-release front coupling & carry kit (`QuickReleaseDirectorHub`, keyed `ExtensionCoupler`, protective `NoseEndCap`, horizontal-grain tethered `QuickReleasePin`, dual-position `ExtensionFoldClip` clearing the UV-K1 radio when folded with the extension installed, and parallel `ExtensionStowClip` to snap the detached extension along the rear boom) to convert the 3-element Yagi into a higher-gain 4-element Yagi in 5 seconds |
 
 ---
@@ -92,7 +93,7 @@ You can print the entire deluxe kit in **two `256 × 256 mm` plates** (or print 
 
 ### Printing Notes (Bambu Studio & Other Slicers)
 - **Material:** Plain **PETG** or **ASA** is recommended for outdoor durability, RF transparency at `121.5 MHz`, and springy snap-fit retention. Avoid PLA (brittle snap clips, softens in hot vehicles).
-- **Using PETG-CF:** Works well on rigid parts (`FrontHinge`, `ReflectorHub`, `DirectorHub`, `HandleBase`, `HandleGrip`), but **avoid carbon-fiber filament on `RearHub` & `FeedCover`** (chopped carbon fibers are RF-lossy at VHF and can detune the feedpoint/hairpin match) and on flexing snap parts (**`LockCollar`, `HingePin`, `FoldClip`, `RadioMount`, `MolleMount`, `CompassMount`, `GripLatch`, `PivotPin`**).
+- **Using PETG-CF:** Works well on rigid parts (`FrontHinge`, `ReflectorHub`, `DirectorHub`, `HandleBase`, `HandleGrip`), but **avoid carbon-fiber filament on `RearHub` & `FeedCover`** (chopped carbon fibers are RF-lossy at VHF and can detune the feedpoint/hairpin match) and on flexing snap parts (**`LockCollar`, `HingePin`, `FoldClip`, `RadioMount`, `MolleMount`, `CompassMount`, `BandClip`, `GripLatch`, `PivotPin`**).
 - **Using PrusaSlicer / OrcaSlicer / Cura or another Bambu printer:** Every `.3mf` is pre-oriented at `Z = 0` with **Bambu Lab X2D (`0.4 mm` PETG)** settings baked in. In other slicers (or for P1S/X1C/A1), import geometry from the `.3mf` (or `.step`) and apply:
   - **Layer height:** `0.20 mm` | **Walls:** `4` loops | **Top/Bottom shells:** `5` layers
   - **Infill:** `30%` gyroid on structural hubs/handle/MOLLE (`25%` gyroid on `FeedCover`, `RadioMount`, `CompassMount`); **`100%` rectilinear (`zig-zag`)** on **`HingePin` (`10` walls)**, **`PivotPin` (`10` walls)**, and **`GripLatch` (`6` walls)**
