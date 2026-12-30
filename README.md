@@ -39,7 +39,7 @@
 | [folding-handle](parts/folding-handle/) | **Optional** | 100% support-free ergonomic folding 45° pistol grip (`50 mm` 4-finger PVC collet, seamless single-loft clevis, flared pommel, and horizontal-grain click-detent `GripLatch` locking both deployed at `45°` and folded flat at `0°` under the rear pipe) |
 | [molle-mount](parts/molle-mount/) | **Optional** | 1-piece support-free 3/4" PVC snap-on backpack MOLLE/PALS carrier with slim `17 mm` staggered-lead-in slats (`14 mm` offset, `1.5"` PALS pitch, 2 full rows), inward-ramped shoehorn wedge tips, `11 mm` flared webbing channel, low-drag asymmetric anti-bounce bumps, dual zip-tie grooves, and a `Ø5.5 mm` shock-cord eyelet |
 | [compass-mount](parts/compass-mount/) | **Optional** | 1-piece zero-metal, support-free elevated baseplate compass dock (`46 mm` PVC foot clearing folded `DirectorHub` + `45°` swept `84 mm` deck supporting the rotating bezel above `ReflectorHub`'s coax arch; fits `54–62 mm` Silva/Suunto baseplates) |
-| [band-clips](parts/band-clips/) | **Optional** | 100% support-free dual-band VHF comms kit: `6×` captive closed-loop `360°` contoured sliding `BandClip` sleeves that park inboard against the hubs on `121.5 MHz` and slide outward to self-lock `180°` folded tape tips for `144–151 MHz` VHF comms (no separate boom caddy needed) |
+| [band-clips](parts/band-clips/) | **Optional** | 100% support-free dual-band VHF comms kit: `6×` captive closed-loop `360°` contoured sliding `BandClip` sleeves that park inboard against the hubs on `121.5 MHz` and slide outward to self-lock `180°` folded tape tips for `140–151 MHz` VHF comms (no separate boom caddy needed) |
 | [director-extension](parts/director-extension/) | **Optional** | 6-part tool-free quick-release front coupling & carry kit (`QuickReleaseDirectorHub`, keyed `ExtensionCoupler`, protective `NoseEndCap`, horizontal-grain tethered `QuickReleasePin`, dual-position `ExtensionFoldClip` clearing the UV-K1 radio when folded with the extension installed, and parallel `ExtensionStowClip` to snap the detached extension along the rear boom) to convert the 3-element Yagi into a higher-gain 4-element Yagi in 5 seconds |
 
 ---
@@ -130,22 +130,30 @@ These exact element and hairpin dimensions were **built and verified with a VNA 
 | **Reflector** | `1` continuous blade | **`45.75"`** (`45 3/4"` / `1162 mm`) | Centered in `ReflectorHub` underside saddle, curved side up, secured with 2 zip ties |
 | **Driven Element** | `2` halves | **`21.5"` each** (`21 1/2"` / `546 mm` × 2) | `43.5"` (`1105 mm`) tip-to-tip across `RearHub`'s `0.5"` (`12.7 mm`) center divider; 2 zip ties per side |
 | **Director (D1)** | `1` continuous blade | **`40.25"`** (`40 1/4"` / `1022 mm`) | Centered in `DirectorHub` (or `QuickReleaseDirectorHub`) underside saddle, curved side up, secured with 2 zip ties |
-| **2nd Director (D2)** *(optional 4-el)* | `1` continuous blade | **`~38.5"`** (`978 mm`, start at `39.0"`) | Centered in 2nd `DirectorHub` at `+19.5"` ahead of D1 (see [parts/director-extension/](parts/director-extension/)); trim in `1/4"` steps on a VNA |
+| **2nd Director (D2)** *(optional 4-el)* | `1` continuous blade | **`38.0"`** (`965 mm`) | Centered in 2nd `DirectorHub` at `+19.5"` ahead of D1 (see [parts/director-extension/](parts/director-extension/)); VNA-verified alongside the unchanged `5.0"` hairpin |
 | **Hairpin Match** | `1` wire loop (`14–16 AWG`) | **`5.0"`** (`127 mm`) | Snaps cleanly into `RearHub`'s molded underside clips; verified resonant on `121.5 MHz` with a NanoVNA |
 
-### Expected RF Performance (`121.5 MHz`, Free-Space Modeled)
+### Dual-Band VHF Comms Fold-Back (`140–151 MHz`, Optional `BandClip`)
 
-Calculated via Method of Moments on the exact element lengths and `19.5"` (`0.201 λ`) spacing above (curved 1" tape equivalent radius `a_eq ≈ 6.5–7.0 mm`):
+With 6 captive [`BandClip`](parts/band-clips/) sleeves on the blades (keeping the `19.5"` boom and `5.0"` hairpin unchanged), folding the tips `180°` to **`15.5"` Reflector / `14.5"` Driven / `13.5"` Director** (measured from each hub exit to the outer fold crest) was verified on a **NanoVNA-H4** at **`1.60:1` min SWR (`145.9 MHz`, `95%` TX power delivered)** with **`< 2.0:1`** across `142.3–148.4 MHz` (`6.1 MHz` bandwidth) and **`≤ 2.63:1`** across `140.0–150.5 MHz`. See [parts/band-clips/README.md](parts/band-clips/README.md) for the full fold diagram and measured VSWR plot.
 
-| Metric (`121.5 MHz`) | 3-Element Base (`0.40 λ` boom) | 4-Element Extension (`0.60 λ` boom, `D2 = 38.5"`) | Change |
+### RF Performance & Measured NanoVNA-H4 Results (`121.500` & `121.775 MHz`)
+
+![Measured NanoVNA-H4 Sweeps: 121.5 MHz ELT and 121.775 MHz Training](vna_121_5_mhz.png)
+
+Gain, beamwidth, and F/B are modeled in free space via Method of Moments on the exact element lengths and `19.5"` (`0.201 λ`) spacing above (`a_eq ≈ 6.5–7.0 mm`); VSWR and transfer efficiency are **measured directly on a NanoVNA-H4** with the unchanged **`5.0"` hairpin match** (and all 6 PETG `BandClip` sleeves parked inboard):
+
+| Metric | 3-Element Base (`0.40 λ` boom) | 4-Element Extension (`0.60 λ` boom, `D2 = 38.0"`) | Change |
 |---|---:|---:|---:|
-| **Forward Gain** | **`8.2 dBi`** (`6.0 dBd`) | **`9.2 dBi`** (`7.0 dBd`) | **`+1.0 dB`** |
+| **Measured VSWR @ `121.500 MHz`** *(ELT distress)* | **`1.20:1`** (`99.1%` / `0.04 dB`) | **`1.68:1`** (`93.6%` / `0.29 dB`) | `+0.25 dB` mismatch |
+| **Measured VSWR @ `121.775 MHz`** *(ELT training)* | **`1.20:1`** (`99.2%` / `0.04 dB`) | **`1.85:1`** (`91.1%` / `0.40 dB`) | `+0.36 dB` mismatch |
+| **Measured Minimum Dip** | **`1.19:1`** @ `121.71 MHz` (`2.1 MHz` `< 1.5:1`) | **`1.13:1`** @ `120.21 MHz` | Shifted `-1.5 MHz` |
+| **Modeled Forward Gain** *(free space)* | **`8.2 dBi`** (`6.0 dBd`) | **`9.2 dBi`** (`7.0 dBd`) | **`+1.0 dB`** (`~+0.7 dB` net) |
 | **E-Plane `-3 dB` Beamwidth** *(plane of elements)* | **`62.4°`** | **`58.7°`** | **`-3.7°`** (`~6%` narrower) |
 | **H-Plane `-3 dB` Beamwidth** *(perp. to elements)* | **`95.5°`** | **`82.3°`** | **`-13.2°`** (`~14%` narrower) |
-| **Front-to-Back (F/B) Ratio** | **`~12.5 dB`** | **`~8.6 dB`** | `-3.9 dB` |
-| **SWR with Unchanged `5.0"` Hairpin** | `~1.15:1` (`0.02 dB` loss) | `~1.67:1` (`0.28 dB` loss) | `~+0.7 dB` net realized gain |
+| **Front-to-Back (F/B) Ratio** | **`~12.5 dB`** | **`~8.8–9.0 dB`** | `-3.5 dB` |
 
-*Tip:* When holding the elements **vertical** for a vertically polarized beacon, your horizontal sweeping plane is the **H-plane** (`95.5° → 82.3°`), making the 4-element beam noticeably sharper during walk-ins while deep side nulls remain at `±90°`.
+*Tip:* When holding the elements **vertical** for a vertically polarized beacon, your horizontal sweeping plane is the **H-plane** (`95.5° → 82.3°`), making the 4-element beam noticeably sharper during walk-ins while deep side nulls remain at `±90°`. Leaving all 6 PETG `BandClip` sleeves parked inboard against the hubs causes zero detuning at `121.500` or `121.775 MHz`.
 
 > [!CAUTION]
 > **Receive-Only Frequency:** `121.5 MHz` is the international aviation distress frequency — **never transmit with a radio on `121.5 MHz`**. If you want to verify tuning on your own build, sweep it on the bench with a milliwatt **VNA (e.g., NanoVNA)** or test receive null/front-to-back performance on a local aviation ATIS/AWOS or authorized practice beacon.
@@ -184,6 +192,7 @@ elt-antenna/
 ├── README.md                 # Complete build, cut-list, and field guide
 ├── boom_diagram.png          # Boom, spacing, and element cut diagram
 ├── feedpoint_wiring.png      # Driven feedpoint & 5.0" hairpin wiring diagram
+├── vna_121_5_mhz.png         # Measured 3-el vs. 4-el NanoVNA sweep (121.5 / 121.775 MHz)
 ├── LICENSE                   # CC BY-SA 4.0 license
 ├── all_parts_plate.3mf       # Single-plate 3MF with all 9 core antenna parts
 ├── accessories_plate.3mf     # Single-plate support-free 3MF with all 6 accessories
@@ -196,7 +205,9 @@ elt-antenna/
 │       └── preview.png       # Multi-view shaded engineering preview
 └── scripts/
     ├── bake_bambu_3mf.py     # Bakes Bambu Studio X2D PETG settings into 3MFs
+    ├── generate_airband_chart.py # Generates vna_121_5_mhz.png
     ├── generate_boom_diagram.py # Generates boom_diagram.png
+    ├── generate_dual_band_chart.py # Generates parts/band-clips/dual_band_tuning.png
     ├── generate_feedpoint_diagram.py # Generates feedpoint_wiring.png
     └── print_profiles.json   # Declarative global & per-object 3MF settings
 ```
